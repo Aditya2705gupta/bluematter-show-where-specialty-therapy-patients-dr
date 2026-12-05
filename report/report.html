@@ -2,28 +2,209 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Show where specialty-therapy patients drop out before their first fill</title>
+  <title>Find the stage where specialty-therapy patients are lost before their first fill</title>
   <style>
     @page { margin: 18mm; }
-    body { font: 11pt/1.5 Georgia, serif; color: #222; max-width: 680px; margin: 0 auto; }
-    h1 { font-size: 22pt; margin: 0 0 4px; }
-    h2 { font: 600 13pt Helvetica, Arial, sans-serif; margin: 24px 0 6px; }
-    .sub, .note { font: 9pt Helvetica, Arial, sans-serif; color: #666; }
-    table { border-collapse: collapse; width: 100%; font: 9.5pt Helvetica, Arial, sans-serif; }
+    body { font: 11pt/1.55 Georgia, serif; color: #222; max-width: 680px; margin: 0 auto; }
+    h1 { font-size: 22pt; line-height: 1.2; margin: 0 0 6px; }
+    h2 { font: 600 13pt Helvetica, Arial, sans-serif; margin: 26px 0 6px; break-after: avoid; }
+    h3 { font: 600 11pt Helvetica, Arial, sans-serif; margin: 16px 0 4px; break-after: avoid; }
+    .sub, .note, figcaption { font: 9pt Helvetica, Arial, sans-serif; color: #666; }
+    table { border-collapse: collapse; width: 100%; font: 9.5pt Helvetica, Arial, sans-serif; margin: 8px 0; break-inside: avoid; }
     th, td { border-bottom: 1px solid #ddd; padding: 5px 8px; text-align: left; }
+    td.n, th.n { text-align: right; }
+    tr.hl td { background: #fdf3e7; font-weight: 600; }
     img { max-width: 100%; }
+    figure { margin: 12px 0; break-inside: avoid; }
+    .headline { border-left: 3px solid #b45309; padding: 6px 12px; margin: 14px 0; font-size: 12pt; }
+    .page { break-before: page; }
   </style>
 </head>
 <body>
-  <h1>Show where specialty-therapy patients drop out before their first fill</h1>
-  <p class="sub">An independent project on BlueMatter by Aditya Gupta, NSUT. Synthetic data.</p>
-  <h2>Problem</h2><p>REPLACE: problem and public evidence.</p>
-  <h2>The customer</h2><p>REPLACE: who feels it, where in their journey, real quotes.</p>
-  <h2>Product thinking</h2><p>REPLACE: why this first, success and guardrail metrics, smallest version, trade-off.</p>
-  <h2>Approach</h2><p>REPLACE: data, SQL, model, prototype.</p>
-  <h2>Findings</h2><p>REPLACE: numbers from the code, with a table or chart.</p>
-  <h2>Recommendation</h2><p>REPLACE: what to change, who owns it, expected impact, how to test it.</p>
-  <h2>How I used AI</h2><p>REPLACE: what Claude generated, what was checked by hand, one correction.</p>
-  <p class="note">Not affiliated with or endorsed by BlueMatter.</p>
+  <h1>Find the stage where specialty-therapy patients are lost before their first fill</h1>
+  <p class="sub">An independent project on BlueMatter by Aditya Gupta, B.Tech, NSUT. Synthetic data for one fictional
+    oral oncology therapy, 2,400 patients enrolled January to August 2026. Not affiliated with or endorsed by BlueMatter.</p>
+
+  <p class="headline">Prior authorisation is the stage that loses the most patients: <b>504 of 2,400 enrolled (21.0%)</b> had a
+    prior auth submitted and never approved, after stalling a median <b>21.5 days</b>. One in three of them closed because no
+    appeal was filed.</p>
+
+  <h2>1. Problem</h2>
+  <p>A specialty patient's path from prescription to first dose runs through several hands. The patient is enrolled at a hub,
+    the hub verifies their insurance benefits, the prescriber's office submits a prior authorisation, the payer approves it,
+    and the specialty pharmacy ships the first fill. Every hand-off loses patients. A brand team sees only the two ends:
+    enrolments coming in and starts coming out below forecast.</p>
+  <p>The question "why are starts below forecast?" needs a stage-level answer: which step loses the most patients, how long
+    they wait there first, and whether it differs by payer or referral route. A single fill rate cannot give that.</p>
+
+  <h3>Public evidence</h3>
+  <ul>
+    <li>Blue Matter's Twine platform unifies 40+ data sources including "specialty pharmacy networks, hub services, claims
+      databases", the exact feeds this funnel needs
+      (<a href="http://www.businesswire.com/news/home/20251111395877/en/Blue-Matter-Enhances-Twine%E2%84%A2-Platform-Capabilities-in-Response-to-Growing-Demand">Business Wire, Nov 2025</a>;
+      <a href="https://www.twineanalytics.com/">twineanalytics.com</a>).</li>
+    <li>Twine began as an oncology data solution, and the firm focuses on complex markets such as oncology, CNS and rare
+      diseases (<a href="https://www.prnewswire.co.uk/news-releases/blue-matter-further-expands-analytics-team-opens-new-office-in-gurugram-india-302058410.html">PR Newswire</a>).</li>
+    <li>Patient analytics is listed among the commercial domains its analytics consultants must know
+      (<a href="https://ottoroles.com/job/bluematterconsulting/consultant-analytics-jazzhr%3Abluematterconsulting%3A3jUkd2b0QG">Consultant, Analytics posting</a>).</li>
+  </ul>
+
+  <h2>2. The customer</h2>
+  <p><b>Client side:</b> the brand's patient-services and market-access leads. They own the hub contract and the payer
+    strategy, and they have to explain the forecast miss. <b>Blue Matter side:</b> the Insights analyst, whose own job
+    description asks for work that runs "from raw data to boardroom-ready insights", with a "So What?" on every chart
+    (<a href="https://bluematterconsulting.applytojob.com/apply/0skyy4yQAc/Analytics-Associate-Analyst">Analytics Associate posting</a>).</p>
+  <table>
+    <tr><th>Step in the analyst's week</th><th>Where it hurts</th></tr>
+    <tr><td>Client asks why starts are below forecast</td><td>The question is about a step, the data is about totals</td></tr>
+    <tr><td>Hub and specialty pharmacy files are joined</td><td>Feed quality issues; Twine sells "full visibility into your data pipelines" for this reason</td></tr>
+    <tr><td>A fill rate is produced</td><td>It says how many, not where or how long</td></tr>
+    <tr><td>Client asks "which step, and what is fixing it worth?"</td><td>The analysis is rebuilt by hand, often late</td></tr>
+  </table>
+  <p>Insiders describe "some projects require long hours" and an "unpredictable working schedule"
+    (<a href="https://legacy.vault.com/company-profiles/management-strategy/blue-matter">Vault</a>). A reusable stage-level
+    view removes one recurring rebuild.</p>
+
+  <h2>3. Product thinking</h2>
+  <ul>
+    <li><b>Why this first:</b> patient analytics is a named domain, and a stage answer is directly actionable. The client
+      fixes one step instead of "the funnel".</li>
+    <li><b>Success metric:</b> the worst stage named with its patient count and median days stalled, for any payer or
+      channel cut, on one screen.</li>
+    <li><b>Guardrail:</b> median days from enrolment to first fill, 25 days today. A fix that recovers patients by adding
+      paperwork must not push it up.</li>
+    <li><b>Smallest version:</b> one therapy, five stages, three filters, one what-if slider, no predictive model.</li>
+    <li><b>Trade-off:</b> stage-level aggregates rather than patient-level case tracking. Less precise for any one patient,
+      but buildable in two days and enough to point at the right step.</li>
+  </ul>
+
+  <h2 class="page">4. Approach</h2>
+  <h3>Data (synthetic)</h3>
+  <p><code>generate_dataset.py</code> writes two tables with a fixed seed. <b>patients</b> has one row per enrolled patient:
+    payer type (50% Commercial, 35% Medicare, 15% Medicaid), referral channel (60% e-referral, 40% fax), prescriber setting,
+    age band, copay assistance, the last stage reached, outcome and exit reason. <b>stage_events</b> has one row per stage
+    reached with its date. Pass rates and wait times are assumptions chosen to be plausible, and they vary by payer, channel
+    and setting so the cuts have something to find. A patient not filled by 30 November 2026 counts as lost; every patient has
+    at least 90 days of follow-up.</p>
+  <table>
+    <tr><th>Stage</th><th>What happens</th><th>Typical exit reasons</th></tr>
+    <tr><td>1 Enrolled at hub</td><td>Referral received, patient contacted</td><td>Patient unreachable, missing insurance details</td></tr>
+    <tr><td>2 Benefits verified</td><td>Hub confirms coverage and PA need</td><td>Missing clinical documents, prescriber did not respond</td></tr>
+    <tr><td>3 Prior auth submitted</td><td>Payer reviews the request</td><td>Prior auth denied, appeal not filed</td></tr>
+    <tr><td>4 Prior auth approved</td><td>Specialty pharmacy arranges the fill</td><td>Out-of-pocket cost too high, patient declined, switched therapy</td></tr>
+    <tr><td>5 First fill shipped</td><td>Therapy starts</td><td>–</td></tr>
+  </table>
+
+  <h3>SQL on Postgres (Neon)</h3>
+  <p>Eight named queries in <code>sql/queries.sql</code>: the funnel with <code>LAG</code>, <code>LEAD</code> and
+    <code>FIRST_VALUE</code>; dwell days per stage from a per-patient <code>LEAD</code> with <code>PERCENTILE_CONT</code>;
+    the worst stage by <code>RANK</code> with days stalled for lost patients (<code>DISTINCT ON</code> for each patient's last
+    stage); the funnel by payer; exit reasons ranked within each stage; monthly enrolment cohorts with a running total of fills;
+    fill rate by channel and setting; and PA approval by payer.</p>
+
+  <h3>Python</h3>
+  <p><code>analysis.py</code> computes the same funnel in pandas (a test checks it matches SQL exactly), cuts it by payer
+    and channel, sizes the what-if, and writes the chart, the prototype's data and a Tableau extract.
+    <code>model/train.py</code> fits a logistic regression on day-one attributes to flag likely drop-outs, against a payer-only
+    baseline, on a 70/30 stratified split.</p>
+
+  <h3>Prototype</h3>
+  <p>One static screen: payer, channel and setting filters recompute the five-stage funnel in the browser, the worst stage
+    is shaded amber with its loss and stall time in the top row, and a slider shows how many more patients reach first fill
+    if that stage improves.</p>
+
+  <h2 class="page">5. Findings</h2>
+  <figure>
+    <img src="funnel.png" alt="Bar chart of patients reaching each stage: 2,400 enrolled, 2,212 benefits verified, 2,005 prior auth submitted, 1,501 approved, 1,288 first fill">
+    <figcaption>Patients reaching each stage. The amber bar follows the largest drop. Synthetic data.</figcaption>
+  </figure>
+  <table>
+    <tr><th>Stage</th><th class="n">Patients</th><th class="n">% of enrolled</th><th class="n">% of stage before</th><th class="n">Median days here</th><th class="n">Lost here</th><th class="n">Median days stalled (lost)</th></tr>
+    <tr><td>Enrolled at hub</td><td class="n">2,400</td><td class="n">100.0</td><td class="n">–</td><td class="n">5</td><td class="n">188</td><td class="n">20</td></tr>
+    <tr><td>Benefits verified</td><td class="n">2,212</td><td class="n">92.2</td><td class="n">92.2</td><td class="n">5</td><td class="n">207</td><td class="n">18</td></tr>
+    <tr class="hl"><td>Prior auth submitted</td><td class="n">2,005</td><td class="n">83.5</td><td class="n">90.6</td><td class="n">9</td><td class="n">504</td><td class="n">21.5</td></tr>
+    <tr><td>Prior auth approved</td><td class="n">1,501</td><td class="n">62.5</td><td class="n">74.9</td><td class="n">4</td><td class="n">213</td><td class="n">17</td></tr>
+    <tr><td>First fill shipped</td><td class="n">1,288</td><td class="n">53.7</td><td class="n">85.8</td><td class="n">–</td><td class="n">–</td><td class="n">–</td></tr>
+  </table>
+  <ol>
+    <li><b>53.7% of enrolled patients reach first fill</b>, a median 25 days after enrolment.</li>
+    <li><b>Prior auth is the worst stage</b>: 504 patients, 21.0% of everyone enrolled, more than the next two stages combined
+      (213 + 207). They stalled a median 21.5 days before the case closed. PA is also the slowest stage for patients who do
+      move on (median 9 days, p90 18).</li>
+    <li><b>162 of the 504 PA losses (32%) closed as "Appeal not filed"</b>, not as a denial. The other 342 were denied.</li>
+  </ol>
+
+  <h3>By payer</h3>
+  <table>
+    <tr><th>Payer</th><th class="n">Enrolled</th><th class="n">Fill rate</th><th class="n">PA approval</th><th class="n">% lost at PA</th><th class="n">Median days stalled</th></tr>
+    <tr class="hl"><td>Medicaid</td><td class="n">374</td><td class="n">42.2%</td><td class="n">59.5%</td><td class="n">30.7%</td><td class="n">24</td></tr>
+    <tr><td>Medicare</td><td class="n">841</td><td class="n">49.6%</td><td class="n">72.5%</td><td class="n">22.9%</td><td class="n">22</td></tr>
+    <tr><td>Commercial</td><td class="n">1,185</td><td class="n">60.2%</td><td class="n">80.7%</td><td class="n">16.5%</td><td class="n">20</td></tr>
+  </table>
+  <p>PA is the worst stage for every payer, so the fix is the same step everywhere; Medicaid needs it most.</p>
+
+  <h3>By referral channel and prescriber setting</h3>
+  <table>
+    <tr><th>Channel</th><th>Setting</th><th class="n">Enrolled</th><th class="n">Fill rate</th><th class="n">Lost before benefits check</th><th class="n">Median days to fill</th></tr>
+    <tr class="hl"><td>Fax</td><td>Community</td><td class="n">634</td><td class="n">47.5%</td><td class="n">10.9%</td><td class="n">27</td></tr>
+    <tr><td>E-referral</td><td>Community</td><td class="n">912</td><td class="n">55.5%</td><td class="n">5.2%</td><td class="n">24</td></tr>
+    <tr><td>Fax</td><td>Academic</td><td class="n">344</td><td class="n">55.8%</td><td class="n">11.9%</td><td class="n">27</td></tr>
+    <tr><td>E-referral</td><td>Academic</td><td class="n">510</td><td class="n">56.7%</td><td class="n">6.1%</td><td class="n">24</td></tr>
+  </table>
+  <p>Fax referrals lose about twice as many patients before benefits verification and take 3 days longer to fill.</p>
+
+  <h3>Cohorts</h3>
+  <p>Fill rate by enrolment month moved from 55.9% (January) to 51.7% (August), with median days to fill steady at 24–26.</p>
+
+  <h3>Can we flag at-risk patients on day one?</h3>
+  <table>
+    <tr><th>Flag the top 30% of 720 test patients by</th><th class="n">Drop-outs caught</th><th class="n">Precision</th><th class="n">AUC</th></tr>
+    <tr><td>Payer type only (baseline)</td><td class="n">35.3%</td><td class="n">54.6%</td><td class="n">0.567</td></tr>
+    <tr><td>Logistic regression, all day-one fields</td><td class="n">36.2%</td><td class="n">56.0%</td><td class="n">0.598</td></tr>
+  </table>
+  <p>The model adds about one point. With the same calling capacity, it catches barely more drop-outs than a payer rule.
+    The strongest signals are copay assistance (odds ratio 0.59, protective) and Medicaid (1.54). Losses depend on what happens
+    at each stage, not on who the patient is, which is why the recommendation targets the stage.</p>
+
+  <h2 class="page">6. Recommendation</h2>
+  <h3>File an appeal on every prior auth denial within 3 business days, by default</h3>
+  <ul>
+    <li><b>Owner:</b> the hub services lead, with the brand's market-access lead.</li>
+    <li><b>Why:</b> PA loses 504 patients, and 162 of them were lost to a missing appeal, a step the hub controls.</li>
+    <li><b>Expected impact:</b> raising PA-stage conversion by 10 points (74.9% to 84.9%) gives about <b>172 more first fills</b>
+      from this 2,400-patient cohort, assuming later stages keep converting at 85.8%. At an <i>assumed</i> $50,000 first-year
+      net revenue per patient started (an assumption for illustration, not a real figure) that is about $8.6M.</li>
+    <li><b>How to test:</b> randomise new PA denials 50/50 into auto-appeal or the current process for 8 weeks. Decide on
+      PA-stage conversion; stop if median days to first fill (guardrail, 25 today) rises by more than 3 days.</li>
+  </ul>
+  <h3>Next two changes</h3>
+  <ul>
+    <li><b>Medicaid PA checklist</b> (market access): required documents and step-therapy evidence for Medicaid plans, where
+      approval is 59.5% against 80.7% for Commercial. Track Medicaid approval monthly against Commercial.</li>
+    <li><b>Fax to e-referral for community practices</b> (field reimbursement): early losses near 11% on fax against about 6% on
+      e-referral. Shadow-mode test: compare each practice's early loss before and after it switches.</li>
+  </ul>
+  <h3>What not to build yet</h3>
+  <p>A patient-level risk model. It barely beats a payer rule on day-one fields. Revisit once stage signals such as days since
+    PA submission and denial codes are in the data.</p>
+
+  <h2>7. Limitations</h2>
+  <ul>
+    <li>All data is synthetic; pass rates, wait times and exit reasons are assumptions. Real numbers will differ.</li>
+    <li>Stage aggregates hide loops (resubmitted PAs, re-verified benefits) that real hub data contains.</li>
+    <li>There are no open cases at the cut-off; a live view must separate "lost" from "still in progress".</li>
+    <li>The what-if assumes recovered PA patients convert like today's approved patients.</li>
+  </ul>
+
+  <h2>8. How I used AI</h2>
+  <p>Claude (Claude Code) generated the data generator, SQL, pandas analysis, model script, prototype and first drafts of the
+    README and this report, from Muse's research notes. I checked by hand that the SQL and pandas funnels agree (now a test),
+    that a hand-built 10-patient cohort gives the counts worked out on paper, and that every number here matches the saved
+    outputs. One correction: the first model compared against "flag every Medicaid patient" at that rule's own flag count, where
+    the model picked the same patients and tied. I changed the baseline to a payer-only regression and compared both at the same
+    30% capacity, which shows the honest result: about one point better.</p>
+
+  <p class="note">Every number in this report comes from running <code>analysis.py</code>, <code>sql/queries.sql</code> and
+    <code>model/train.py</code> on synthetic data. Not affiliated with or endorsed by BlueMatter.</p>
 </body>
 </html>

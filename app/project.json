@@ -1,0 +1,13 @@
+{
+  "title": "Find the stage where specialty-therapy patients are lost before their first fill",
+  "summary": "Biopharma patient-services teams see starts below forecast but no stage-level reason. I built a synthetic hub-to-specialty-pharmacy funnel for one oncology therapy, with SQL on Postgres and a filterable funnel screen. Prior authorisation loses 21.0% of enrolled patients, who stall a median 21.5 days before the case closes.",
+  "pitch": "I built a funnel from hub enrolment to first fill on synthetic oncology data. Prior auth loses 21% of enrolled patients after a 21.5-day stall; 10 points better approval adds about 172 starts.",
+  "headlineMetric": "21.0% of enrolled patients lost at prior auth, median 21.5 days stalled",
+  "skills": ["SQL", "Python", "pandas", "Tableau", "Logistic regression", "Business analysis"],
+  "intro": {
+    "problem": "Therapy starts come in below forecast, and nobody can say at which step between hub enrolment and first fill patients are lost.",
+    "evidence": "Hub services and specialty pharmacy data are named sources in Blue Matter's Twine platform, and patient analytics is a named commercial domain for its analytics consultants.",
+    "solution": "Shows a five-stage funnel from hub enrolment to first fill, marks the stage that loses the most patients with how long they stalled, and sizes the gain from fixing it.",
+    "tryFirst": "Set payer type to Medicaid and watch the prior auth stage loss grow, then move the slider to see how many more patients would start."
+  }
+}

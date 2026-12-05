@@ -34,7 +34,10 @@ def load(eng=None) -> list[str]:
     with eng.begin() as con:
         con.execute(text(f'CREATE SCHEMA IF NOT EXISTS "{SCHEMA}"'))
         for path in sorted((ROOT / "data").glob("*.csv")):
-            pd.read_csv(path).to_sql(path.stem, con, schema=SCHEMA, if_exists="replace", index=False)
+            df = pd.read_csv(path)
+            for col in [c for c in df if c.endswith("_date")]:
+                df[col] = pd.to_datetime(df[col]).dt.date  # load as Postgres DATE, not text
+            df.to_sql(path.stem, con, schema=SCHEMA, if_exists="replace", index=False)
             tables.append(path.stem)
     return tables
 

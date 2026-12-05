@@ -1,0 +1,2401 @@
+patient_id,enrolled_date,payer_type,referral_channel,prescriber_setting,age_band,copay_assist,last_stage,outcome,exit_reason,closed_date
+1,2026-02-27,Medicare,e-referral,community,65+,0,5,filled,,2026-03-20
+2,2026-02-10,Commercial,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-02-22
+3,2026-07-06,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-07-27
+4,2026-08-07,Medicare,fax,academic,65+,0,5,filled,,2026-08-25
+5,2026-08-25,Medicare,e-referral,community,65+,0,5,filled,,2026-09-18
+6,2026-07-10,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-07-31
+7,2026-04-08,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-03
+8,2026-07-15,Commercial,e-referral,academic,45-64,0,5,filled,,2026-08-22
+9,2026-03-03,Medicaid,fax,academic,45-64,0,3,lost,Appeal not filed,2026-04-08
+10,2026-04-19,Medicare,e-referral,academic,65+,0,1,lost,Missing insurance details,2026-05-17
+11,2026-04-06,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-24
+12,2026-02-24,Medicaid,e-referral,community,45-64,0,5,filled,,2026-03-17
+13,2026-03-28,Commercial,fax,community,18-44,1,5,filled,,2026-04-27
+14,2026-05-05,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-07
+15,2026-05-30,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-06-29
+16,2026-02-22,Commercial,fax,community,45-64,0,3,lost,Appeal not filed,2026-03-10
+17,2026-05-10,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-06-25
+18,2026-03-18,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-14
+19,2026-01-14,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-21
+20,2026-02-07,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-02-15
+21,2026-05-24,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-07-19
+22,2026-03-10,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-05-15
+23,2026-07-17,Commercial,fax,community,45-64,0,2,lost,Missing clinical documents,2026-08-05
+24,2026-05-11,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-06-06
+25,2026-07-04,Medicaid,fax,community,18-44,0,1,lost,Patient unreachable,2026-08-01
+26,2026-06-20,Medicare,e-referral,community,65+,0,1,lost,Missing insurance details,2026-08-01
+27,2026-07-21,Commercial,e-referral,community,45-64,1,3,lost,Appeal not filed,2026-08-12
+28,2026-07-29,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-08-14
+29,2026-08-15,Commercial,e-referral,academic,18-44,1,5,filled,,2026-09-10
+30,2026-08-23,Medicaid,e-referral,community,18-44,0,5,filled,,2026-10-09
+31,2026-03-12,Commercial,e-referral,community,45-64,0,5,filled,,2026-04-01
+32,2026-08-31,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-10-15
+33,2026-04-22,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-29
+34,2026-04-20,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-06-04
+35,2026-03-31,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-04-19
+36,2026-02-12,Commercial,fax,community,45-64,0,2,lost,Missing clinical documents,2026-03-11
+37,2026-05-25,Commercial,fax,community,18-44,0,3,lost,Appeal not filed,2026-06-17
+38,2026-04-22,Medicare,fax,academic,65+,0,5,filled,,2026-06-06
+39,2026-05-07,Commercial,e-referral,academic,45-64,1,5,filled,,2026-06-03
+40,2026-03-04,Commercial,fax,community,18-44,1,5,filled,,2026-04-03
+41,2026-07-09,Commercial,e-referral,academic,18-44,1,5,filled,,2026-07-31
+42,2026-06-13,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-07-04
+43,2026-08-31,Commercial,fax,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-10-16
+44,2026-02-24,Medicare,fax,community,65+,0,5,filled,,2026-03-14
+45,2026-05-20,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-15
+46,2026-01-11,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-01-27
+47,2026-02-14,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-08
+48,2026-05-21,Commercial,fax,community,45-64,0,3,lost,Prior auth denied,2026-07-20
+49,2026-07-14,Commercial,e-referral,community,45-64,0,5,filled,,2026-08-06
+50,2026-06-15,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-07-18
+51,2026-03-12,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-04-20
+52,2026-08-11,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-09-25
+53,2026-08-11,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-09-13
+54,2026-03-26,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-05
+55,2026-03-18,Commercial,fax,academic,45-64,1,1,lost,Patient unreachable,2026-04-23
+56,2026-01-21,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-13
+57,2026-05-31,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-06-13
+58,2026-06-18,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-07-13
+59,2026-08-20,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-09-15
+60,2026-05-09,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-05-24
+61,2026-04-30,Commercial,fax,academic,45-64,0,1,lost,Patient unreachable,2026-05-31
+62,2026-01-04,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-02-17
+63,2026-06-06,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-06-26
+64,2026-03-02,Medicaid,e-referral,community,18-44,0,1,lost,Patient unreachable,2026-03-19
+65,2026-07-10,Medicare,fax,community,65+,0,5,filled,,2026-08-20
+66,2026-01-16,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-01-31
+67,2026-05-22,Commercial,e-referral,community,18-44,0,5,filled,,2026-06-02
+68,2026-04-18,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-21
+69,2026-08-21,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-13
+70,2026-08-16,Commercial,fax,academic,18-44,1,5,filled,,2026-09-03
+71,2026-05-31,Commercial,e-referral,academic,18-44,0,1,lost,Patient unreachable,2026-06-24
+72,2026-03-15,Medicaid,fax,community,18-44,0,5,filled,,2026-04-30
+73,2026-01-07,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-02-04
+74,2026-01-08,Medicare,e-referral,academic,65+,0,5,filled,,2026-01-25
+75,2026-06-23,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-21
+76,2026-08-09,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-04
+77,2026-04-12,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-28
+78,2026-07-17,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-15
+79,2026-08-01,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-19
+80,2026-07-27,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-08-26
+81,2026-06-06,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-02
+82,2026-08-12,Medicare,fax,academic,65+,0,5,filled,,2026-08-28
+83,2026-04-19,Commercial,e-referral,academic,18-44,0,2,lost,Missing clinical documents,2026-05-20
+84,2026-05-10,Medicaid,e-referral,community,18-44,0,5,filled,,2026-06-11
+85,2026-06-06,Commercial,e-referral,community,18-44,0,4,lost,Switched therapy,2026-07-23
+86,2026-02-05,Commercial,e-referral,academic,18-44,0,5,filled,,2026-03-02
+87,2026-05-09,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-06-03
+88,2026-04-25,Medicaid,e-referral,academic,45-64,0,2,lost,Prescriber did not respond,2026-05-15
+89,2026-08-03,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-30
+90,2026-04-10,Medicaid,e-referral,community,18-44,0,5,filled,,2026-05-05
+91,2026-06-25,Commercial,e-referral,community,18-44,0,5,filled,,2026-07-11
+92,2026-03-06,Medicare,fax,community,65+,0,5,filled,,2026-04-08
+93,2026-05-13,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-28
+94,2026-07-22,Commercial,fax,academic,45-64,1,1,lost,Patient unreachable,2026-08-17
+95,2026-02-06,Medicare,fax,academic,65+,0,5,filled,,2026-02-28
+96,2026-01-30,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-03-05
+97,2026-02-04,Commercial,fax,academic,45-64,1,3,lost,Prior auth denied,2026-03-04
+98,2026-07-02,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-08-08
+99,2026-02-03,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-02-25
+100,2026-06-14,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-07-23
+101,2026-08-05,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-09-05
+102,2026-07-31,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-08-29
+103,2026-01-19,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-02-14
+104,2026-02-01,Medicare,e-referral,community,65+,0,5,filled,,2026-02-23
+105,2026-01-06,Medicare,e-referral,community,65+,0,5,filled,,2026-01-29
+106,2026-05-26,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-07-02
+107,2026-02-20,Commercial,e-referral,academic,45-64,0,5,filled,,2026-03-13
+108,2026-05-11,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-29
+109,2026-06-17,Medicare,e-referral,community,65+,0,5,filled,,2026-07-13
+110,2026-07-08,Commercial,fax,community,45-64,0,5,filled,,2026-08-12
+111,2026-03-05,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-04-04
+112,2026-05-27,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-15
+113,2026-02-05,Medicare,fax,academic,65+,0,5,filled,,2026-03-19
+114,2026-02-21,Commercial,fax,academic,45-64,1,5,filled,,2026-03-31
+115,2026-08-12,Commercial,fax,academic,18-44,0,1,lost,Missing insurance details,2026-08-16
+116,2026-02-04,Commercial,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-03-19
+117,2026-01-23,Medicaid,fax,academic,45-64,0,5,filled,,2026-02-14
+118,2026-05-09,Commercial,fax,community,18-44,1,1,lost,Missing insurance details,2026-06-12
+119,2026-02-26,Medicare,fax,community,65+,0,5,filled,,2026-03-21
+120,2026-04-25,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-06-15
+121,2026-05-12,Commercial,fax,community,18-44,1,5,filled,,2026-06-01
+122,2026-04-15,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-05-05
+123,2026-04-29,Medicare,fax,academic,65+,0,5,filled,,2026-05-22
+124,2026-06-22,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-07-21
+125,2026-06-03,Medicare,fax,community,65+,0,5,filled,,2026-07-12
+126,2026-03-23,Commercial,e-referral,community,45-64,0,5,filled,,2026-04-15
+127,2026-08-05,Commercial,e-referral,community,18-44,0,5,filled,,2026-08-23
+128,2026-02-18,Commercial,fax,community,18-44,1,1,lost,Patient unreachable,2026-03-04
+129,2026-05-17,Commercial,fax,community,45-64,1,5,filled,,2026-06-15
+130,2026-03-17,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-05-17
+131,2026-07-23,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-09-05
+132,2026-06-20,Commercial,e-referral,community,18-44,0,5,filled,,2026-07-02
+133,2026-05-15,Commercial,fax,community,18-44,1,5,filled,,2026-05-31
+134,2026-06-15,Medicare,e-referral,academic,65+,0,5,filled,,2026-07-30
+135,2026-03-22,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-05-05
+136,2026-01-21,Medicare,fax,academic,65+,0,5,filled,,2026-02-16
+137,2026-03-17,Commercial,fax,academic,18-44,0,5,filled,,2026-04-08
+138,2026-04-01,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-03
+139,2026-03-19,Commercial,e-referral,academic,18-44,1,5,filled,,2026-04-07
+140,2026-08-09,Commercial,fax,community,45-64,0,5,filled,,2026-09-09
+141,2026-07-21,Medicare,e-referral,community,65+,0,5,filled,,2026-08-18
+142,2026-06-12,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-07-16
+143,2026-01-28,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-03-24
+144,2026-04-11,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-13
+145,2026-07-04,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-08-03
+146,2026-04-14,Medicare,fax,community,65+,0,5,filled,,2026-05-07
+147,2026-05-18,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-17
+148,2026-03-18,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-04-15
+149,2026-04-18,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-05-12
+150,2026-05-05,Commercial,fax,community,45-64,0,5,filled,,2026-06-13
+151,2026-05-25,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-07-07
+152,2026-03-18,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-04-18
+153,2026-07-26,Medicare,fax,academic,65+,0,4,lost,Patient declined therapy,2026-08-19
+154,2026-08-10,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-09-06
+155,2026-07-23,Medicare,e-referral,community,65+,0,5,filled,,2026-08-14
+156,2026-02-24,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-03-30
+157,2026-04-20,Commercial,fax,community,45-64,1,5,filled,,2026-05-19
+158,2026-06-30,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-08-03
+159,2026-02-05,Commercial,fax,community,45-64,0,5,filled,,2026-03-12
+160,2026-01-23,Medicaid,fax,community,18-44,0,1,lost,Patient unreachable,2026-02-03
+161,2026-01-22,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-24
+162,2026-03-03,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-04-15
+163,2026-01-18,Commercial,fax,academic,18-44,1,2,lost,Missing clinical documents,2026-02-05
+164,2026-06-13,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-07-14
+165,2026-06-28,Medicare,fax,community,65+,0,5,filled,,2026-07-27
+166,2026-04-06,Medicare,fax,community,65+,0,5,filled,,2026-05-17
+167,2026-08-17,Commercial,e-referral,community,45-64,0,5,filled,,2026-09-17
+168,2026-04-18,Medicare,fax,academic,65+,0,5,filled,,2026-05-22
+169,2026-05-22,Commercial,fax,academic,45-64,1,5,filled,,2026-07-26
+170,2026-01-07,Medicare,e-referral,academic,65+,0,5,filled,,2026-01-26
+171,2026-08-18,Medicaid,fax,community,18-44,0,1,lost,Patient unreachable,2026-09-19
+172,2026-06-01,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-07-16
+173,2026-02-12,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-19
+174,2026-04-12,Medicaid,e-referral,academic,45-64,0,2,lost,Missing clinical documents,2026-05-05
+175,2026-07-25,Medicare,e-referral,community,65+,0,5,filled,,2026-08-17
+176,2026-01-24,Commercial,fax,community,45-64,0,1,lost,Missing insurance details,2026-02-10
+177,2026-04-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-30
+178,2026-07-24,Commercial,e-referral,community,18-44,0,5,filled,,2026-08-14
+179,2026-05-16,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-25
+180,2026-01-08,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-01
+181,2026-02-15,Commercial,e-referral,community,18-44,1,2,lost,Prescriber did not respond,2026-03-25
+182,2026-05-31,Medicaid,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-07-22
+183,2026-06-26,Medicare,e-referral,community,65+,0,5,filled,,2026-07-24
+184,2026-02-12,Commercial,e-referral,community,45-64,0,5,filled,,2026-03-11
+185,2026-01-19,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-02-25
+186,2026-01-14,Medicare,fax,community,65+,0,5,filled,,2026-02-06
+187,2026-06-10,Commercial,e-referral,community,45-64,0,5,filled,,2026-06-25
+188,2026-06-28,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-07-31
+189,2026-08-07,Commercial,fax,community,18-44,1,4,lost,Switched therapy,2026-09-23
+190,2026-07-06,Commercial,fax,community,45-64,1,1,lost,Patient unreachable,2026-07-24
+191,2026-06-09,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-07-27
+192,2026-08-16,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-16
+193,2026-06-04,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-07-09
+194,2026-08-13,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-06
+195,2026-08-03,Commercial,fax,community,45-64,1,5,filled,,2026-09-05
+196,2026-08-22,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-10-03
+197,2026-06-19,Commercial,e-referral,community,18-44,1,1,lost,Missing insurance details,2026-07-09
+198,2026-06-13,Commercial,fax,community,45-64,0,2,lost,Prescriber did not respond,2026-06-29
+199,2026-06-24,Commercial,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-07-21
+200,2026-08-29,Medicare,fax,community,65+,0,5,filled,,2026-10-02
+201,2026-08-16,Commercial,e-referral,academic,45-64,1,5,filled,,2026-09-02
+202,2026-08-09,Commercial,e-referral,academic,45-64,1,5,filled,,2026-09-02
+203,2026-06-12,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-07-28
+204,2026-03-30,Commercial,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-05-18
+205,2026-07-06,Medicaid,fax,community,18-44,0,1,lost,Patient unreachable,2026-07-11
+206,2026-03-07,Commercial,fax,academic,45-64,0,5,filled,,2026-03-25
+207,2026-06-19,Commercial,fax,community,45-64,0,5,filled,,2026-07-23
+208,2026-06-26,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-22
+209,2026-07-28,Medicaid,e-referral,community,18-44,0,5,filled,,2026-09-06
+210,2026-07-28,Medicare,fax,community,65+,0,5,filled,,2026-08-21
+211,2026-07-25,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-09-05
+212,2026-06-23,Commercial,e-referral,academic,18-44,0,5,filled,,2026-07-20
+213,2026-08-28,Commercial,fax,academic,18-44,1,5,filled,,2026-09-24
+214,2026-04-25,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-05-31
+215,2026-03-29,Medicare,fax,community,65+,0,5,filled,,2026-04-26
+216,2026-04-06,Commercial,fax,academic,45-64,1,5,filled,,2026-05-02
+217,2026-04-17,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-06-05
+218,2026-02-14,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-03-09
+219,2026-06-04,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-07-10
+220,2026-06-27,Commercial,e-referral,academic,18-44,1,5,filled,,2026-07-26
+221,2026-02-07,Commercial,e-referral,academic,45-64,0,4,lost,Patient declined therapy,2026-03-28
+222,2026-06-20,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-08-05
+223,2026-05-31,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-06-20
+224,2026-03-13,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-30
+225,2026-03-23,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-21
+226,2026-03-30,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-05-07
+227,2026-05-05,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-06-02
+228,2026-06-15,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-07-10
+229,2026-06-08,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-07-03
+230,2026-03-17,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-04-14
+231,2026-01-03,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-02-21
+232,2026-02-26,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-22
+233,2026-06-21,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-07-12
+234,2026-04-20,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-17
+235,2026-08-08,Commercial,e-referral,community,18-44,0,5,filled,,2026-09-18
+236,2026-02-27,Commercial,fax,community,18-44,1,5,filled,,2026-04-25
+237,2026-07-07,Medicare,fax,community,65+,0,5,filled,,2026-07-24
+238,2026-03-09,Commercial,fax,community,45-64,0,5,filled,,2026-04-02
+239,2026-02-05,Commercial,fax,academic,18-44,1,5,filled,,2026-03-06
+240,2026-06-15,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-07-18
+241,2026-01-22,Medicare,fax,community,65+,0,5,filled,,2026-02-19
+242,2026-01-18,Medicare,fax,community,65+,0,5,filled,,2026-02-15
+243,2026-05-04,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-31
+244,2026-03-07,Commercial,fax,community,18-44,1,5,filled,,2026-04-01
+245,2026-05-18,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-12
+246,2026-04-25,Commercial,fax,academic,18-44,0,4,lost,Patient declined therapy,2026-06-05
+247,2026-08-27,Commercial,e-referral,community,18-44,0,1,lost,Missing insurance details,2026-09-15
+248,2026-06-13,Medicare,fax,academic,65+,0,2,lost,Missing clinical documents,2026-06-26
+249,2026-06-22,Medicare,fax,community,65+,0,5,filled,,2026-07-12
+250,2026-07-28,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-08-19
+251,2026-03-07,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-04-15
+252,2026-02-28,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-25
+253,2026-06-24,Commercial,e-referral,community,18-44,0,5,filled,,2026-07-22
+254,2026-04-06,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-05-09
+255,2026-05-03,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-29
+256,2026-03-02,Commercial,e-referral,academic,18-44,1,4,lost,Patient declined therapy,2026-04-24
+257,2026-02-20,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-03-28
+258,2026-06-11,Commercial,fax,community,45-64,1,5,filled,,2026-07-12
+259,2026-03-14,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-04
+260,2026-02-28,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-04-15
+261,2026-06-19,Commercial,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-07-09
+262,2026-06-08,Medicare,fax,community,65+,0,5,filled,,2026-07-02
+263,2026-02-04,Commercial,e-referral,academic,45-64,1,1,lost,Missing insurance details,2026-02-15
+264,2026-05-15,Medicare,fax,community,65+,0,5,filled,,2026-06-08
+265,2026-05-03,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-28
+266,2026-06-27,Medicare,fax,community,65+,0,5,filled,,2026-07-17
+267,2026-01-27,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-17
+268,2026-08-04,Commercial,e-referral,community,18-44,1,2,lost,Prescriber did not respond,2026-08-24
+269,2026-02-23,Commercial,fax,community,18-44,1,3,lost,Prior auth denied,2026-03-28
+270,2026-03-02,Commercial,fax,academic,18-44,0,5,filled,,2026-03-19
+271,2026-07-14,Commercial,e-referral,community,45-64,0,5,filled,,2026-08-06
+272,2026-05-24,Commercial,e-referral,academic,45-64,0,5,filled,,2026-06-24
+273,2026-05-10,Commercial,e-referral,community,18-44,0,5,filled,,2026-06-09
+274,2026-08-29,Commercial,fax,community,18-44,1,5,filled,,2026-10-05
+275,2026-04-30,Medicaid,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-05-18
+276,2026-01-19,Medicare,e-referral,community,65+,0,5,filled,,2026-02-02
+277,2026-06-29,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-07-27
+278,2026-05-21,Commercial,fax,community,18-44,1,1,lost,Patient unreachable,2026-06-08
+279,2026-01-02,Medicaid,e-referral,community,45-64,0,5,filled,,2026-02-02
+280,2026-07-27,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-18
+281,2026-08-24,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-28
+282,2026-06-28,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-13
+283,2026-01-22,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-02-23
+284,2026-04-19,Commercial,fax,community,18-44,0,5,filled,,2026-05-24
+285,2026-01-14,Commercial,fax,community,18-44,1,3,lost,Prior auth denied,2026-02-19
+286,2026-07-12,Medicare,e-referral,community,65+,0,5,filled,,2026-08-01
+287,2026-03-11,Medicare,e-referral,community,65+,0,5,filled,,2026-04-06
+288,2026-08-25,Commercial,fax,community,18-44,1,5,filled,,2026-09-18
+289,2026-08-30,Medicaid,fax,academic,18-44,0,5,filled,,2026-10-01
+290,2026-06-17,Medicaid,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-07-19
+291,2026-05-25,Commercial,fax,academic,18-44,0,1,lost,Patient unreachable,2026-06-17
+292,2026-08-14,Commercial,e-referral,academic,18-44,0,1,lost,Missing insurance details,2026-08-28
+293,2026-02-08,Medicare,fax,academic,65+,0,5,filled,,2026-02-28
+294,2026-04-10,Commercial,e-referral,community,45-64,1,4,lost,Patient declined therapy,2026-05-07
+295,2026-07-31,Commercial,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-09-02
+296,2026-05-13,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-06-04
+297,2026-03-17,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-04-12
+298,2026-01-24,Commercial,e-referral,community,18-44,0,5,filled,,2026-02-20
+299,2026-04-08,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-05-03
+300,2026-04-28,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-06-02
+301,2026-02-07,Commercial,fax,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-03-08
+302,2026-04-27,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-28
+303,2026-06-28,Medicaid,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-07-08
+304,2026-04-20,Medicare,fax,academic,65+,0,2,lost,Missing clinical documents,2026-05-05
+305,2026-02-16,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-03-10
+306,2026-02-21,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-12
+307,2026-06-15,Medicaid,e-referral,community,18-44,0,2,lost,Prescriber did not respond,2026-07-05
+308,2026-05-23,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-06-29
+309,2026-06-30,Medicare,fax,academic,65+,0,5,filled,,2026-07-25
+310,2026-07-07,Medicaid,e-referral,community,45-64,0,5,filled,,2026-07-18
+311,2026-01-12,Commercial,fax,academic,45-64,1,5,filled,,2026-02-14
+312,2026-03-31,Commercial,e-referral,community,18-44,1,5,filled,,2026-04-23
+313,2026-04-02,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-05-04
+314,2026-05-01,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-06-08
+315,2026-03-31,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-03
+316,2026-03-29,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-04-24
+317,2026-06-02,Commercial,fax,academic,45-64,1,5,filled,,2026-06-22
+318,2026-07-13,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-08-24
+319,2026-05-30,Commercial,fax,community,45-64,0,4,lost,Patient declined therapy,2026-07-08
+320,2026-02-24,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-27
+321,2026-08-17,Commercial,fax,community,45-64,0,5,filled,,2026-09-13
+322,2026-01-10,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-13
+323,2026-06-06,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-07-05
+324,2026-01-16,Medicaid,fax,academic,45-64,0,5,filled,,2026-02-20
+325,2026-07-09,Medicare,e-referral,community,65+,0,5,filled,,2026-08-01
+326,2026-07-17,Medicaid,e-referral,community,45-64,0,5,filled,,2026-08-11
+327,2026-06-30,Commercial,fax,academic,18-44,1,4,lost,Out-of-pocket cost too high,2026-08-04
+328,2026-03-11,Medicare,fax,academic,65+,0,3,lost,Appeal not filed,2026-04-17
+329,2026-08-01,Commercial,fax,community,18-44,0,5,filled,,2026-08-19
+330,2026-06-04,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-29
+331,2026-03-08,Commercial,fax,community,45-64,0,1,lost,Patient unreachable,2026-03-28
+332,2026-01-28,Medicaid,fax,community,45-64,0,5,filled,,2026-02-22
+333,2026-08-20,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-09-06
+334,2026-08-28,Commercial,fax,academic,18-44,0,1,lost,Patient unreachable,2026-09-13
+335,2026-01-21,Medicaid,fax,community,45-64,0,1,lost,Missing insurance details,2026-02-05
+336,2026-03-18,Medicare,fax,academic,65+,0,5,filled,,2026-04-17
+337,2026-01-05,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-02-09
+338,2026-06-08,Commercial,e-referral,academic,45-64,0,5,filled,,2026-06-29
+339,2026-06-25,Commercial,fax,community,45-64,1,5,filled,,2026-07-18
+340,2026-06-11,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-07-30
+341,2026-05-14,Medicare,e-referral,community,65+,0,5,filled,,2026-05-31
+342,2026-05-19,Commercial,fax,academic,45-64,0,5,filled,,2026-06-19
+343,2026-07-26,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-19
+344,2026-03-25,Commercial,fax,academic,18-44,0,5,filled,,2026-04-15
+345,2026-06-27,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-17
+346,2026-08-03,Commercial,e-referral,community,18-44,0,4,lost,Patient declined therapy,2026-09-22
+347,2026-05-16,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-06-29
+348,2026-03-20,Commercial,e-referral,academic,18-44,1,5,filled,,2026-04-19
+349,2026-03-11,Commercial,fax,community,45-64,1,5,filled,,2026-04-01
+350,2026-07-18,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-08-19
+351,2026-04-06,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-27
+352,2026-02-07,Commercial,fax,community,45-64,1,5,filled,,2026-03-10
+353,2026-03-29,Commercial,fax,community,45-64,1,5,filled,,2026-05-06
+354,2026-04-27,Commercial,e-referral,academic,18-44,1,1,lost,Missing insurance details,2026-05-07
+355,2026-01-30,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-17
+356,2026-08-31,Commercial,fax,community,45-64,0,5,filled,,2026-10-24
+357,2026-08-19,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-09-17
+358,2026-08-06,Medicare,e-referral,community,65+,0,5,filled,,2026-09-18
+359,2026-04-25,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-05-28
+360,2026-06-01,Commercial,e-referral,academic,45-64,1,5,filled,,2026-06-14
+361,2026-04-29,Medicare,e-referral,community,65+,0,5,filled,,2026-05-11
+362,2026-05-25,Commercial,fax,community,45-64,0,2,lost,Prescriber did not respond,2026-06-15
+363,2026-08-13,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-03
+364,2026-03-24,Medicare,e-referral,community,65+,0,5,filled,,2026-04-26
+365,2026-05-09,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-06
+366,2026-03-21,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-04-08
+367,2026-02-23,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-07
+368,2026-07-20,Commercial,e-referral,community,18-44,0,4,lost,Patient declined therapy,2026-08-30
+369,2026-03-14,Commercial,fax,academic,18-44,0,5,filled,,2026-04-19
+370,2026-01-29,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-25
+371,2026-08-29,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-09-18
+372,2026-02-13,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-23
+373,2026-05-11,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-06-13
+374,2026-07-12,Medicare,e-referral,community,65+,0,5,filled,,2026-08-15
+375,2026-04-24,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-05-22
+376,2026-05-06,Commercial,fax,community,18-44,0,5,filled,,2026-06-10
+377,2026-07-09,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-27
+378,2026-02-13,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-03-27
+379,2026-03-28,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-24
+380,2026-01-24,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-03-01
+381,2026-05-21,Commercial,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-06-19
+382,2026-04-22,Medicare,fax,academic,65+,0,1,lost,Missing insurance details,2026-04-30
+383,2026-04-16,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-07
+384,2026-03-11,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-03-23
+385,2026-06-21,Commercial,fax,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-07-25
+386,2026-02-25,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-16
+387,2026-05-02,Medicaid,fax,academic,45-64,0,2,lost,Prescriber did not respond,2026-06-18
+388,2026-04-03,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-05-01
+389,2026-03-12,Commercial,e-referral,community,45-64,0,4,lost,Patient declined therapy,2026-05-05
+390,2026-04-27,Medicare,fax,academic,65+,0,5,filled,,2026-05-21
+391,2026-02-03,Medicare,fax,community,65+,0,5,filled,,2026-03-06
+392,2026-01-06,Commercial,fax,academic,18-44,1,1,lost,Missing insurance details,2026-02-01
+393,2026-01-13,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-02-16
+394,2026-05-07,Commercial,fax,community,45-64,1,5,filled,,2026-06-02
+395,2026-05-01,Medicare,fax,community,65+,0,5,filled,,2026-05-24
+396,2026-01-02,Medicaid,fax,academic,18-44,0,5,filled,,2026-02-14
+397,2026-03-22,Commercial,e-referral,community,18-44,1,5,filled,,2026-04-27
+398,2026-05-23,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-06-11
+399,2026-08-05,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-09-06
+400,2026-01-20,Commercial,fax,community,18-44,1,5,filled,,2026-02-11
+401,2026-01-02,Commercial,fax,community,45-64,0,3,lost,Appeal not filed,2026-02-04
+402,2026-07-10,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-07-22
+403,2026-05-06,Commercial,fax,community,18-44,1,2,lost,Prescriber did not respond,2026-06-03
+404,2026-05-25,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-15
+405,2026-03-16,Medicaid,e-referral,community,18-44,0,5,filled,,2026-04-12
+406,2026-05-30,Commercial,e-referral,academic,45-64,1,5,filled,,2026-06-16
+407,2026-08-24,Medicare,fax,community,65+,0,5,filled,,2026-09-16
+408,2026-06-04,Medicare,fax,academic,65+,0,4,lost,Patient declined therapy,2026-07-02
+409,2026-07-17,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-09-08
+410,2026-01-27,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-23
+411,2026-07-02,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-08-05
+412,2026-04-23,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-13
+413,2026-06-09,Medicare,fax,academic,65+,0,5,filled,,2026-07-13
+414,2026-02-14,Medicaid,e-referral,community,18-44,0,5,filled,,2026-03-04
+415,2026-08-26,Medicare,fax,academic,65+,0,1,lost,Missing insurance details,2026-09-20
+416,2026-08-11,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-09-12
+417,2026-07-27,Commercial,e-referral,academic,18-44,1,5,filled,,2026-08-17
+418,2026-08-30,Medicaid,fax,community,45-64,0,5,filled,,2026-09-28
+419,2026-08-15,Commercial,fax,academic,45-64,1,3,lost,Appeal not filed,2026-09-18
+420,2026-06-28,Medicare,fax,academic,65+,0,5,filled,,2026-07-31
+421,2026-05-19,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-02
+422,2026-07-26,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-08-14
+423,2026-04-07,Medicare,e-referral,community,65+,0,5,filled,,2026-05-06
+424,2026-05-13,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-06-25
+425,2026-01-31,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-20
+426,2026-01-01,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-02-09
+427,2026-04-28,Medicare,fax,community,65+,0,5,filled,,2026-05-20
+428,2026-05-27,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-07-16
+429,2026-01-05,Medicare,fax,community,65+,0,5,filled,,2026-02-04
+430,2026-01-24,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-10
+431,2026-03-08,Commercial,e-referral,community,45-64,0,5,filled,,2026-03-24
+432,2026-05-31,Commercial,e-referral,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-07-09
+433,2026-08-01,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-08-29
+434,2026-04-12,Commercial,e-referral,community,18-44,1,2,lost,Prescriber did not respond,2026-05-03
+435,2026-06-12,Medicare,fax,academic,65+,0,5,filled,,2026-07-16
+436,2026-06-30,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-08-02
+437,2026-02-15,Medicaid,e-referral,community,45-64,0,5,filled,,2026-03-28
+438,2026-02-26,Medicare,fax,academic,65+,0,5,filled,,2026-04-03
+439,2026-02-02,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-07
+440,2026-03-12,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-04-08
+441,2026-08-23,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-10-01
+442,2026-07-30,Commercial,e-referral,community,45-64,0,5,filled,,2026-08-26
+443,2026-08-24,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-10-01
+444,2026-08-29,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-09-19
+445,2026-07-24,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-17
+446,2026-01-15,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-02-07
+447,2026-05-25,Commercial,fax,community,45-64,0,1,lost,Missing insurance details,2026-06-13
+448,2026-06-13,Commercial,fax,community,18-44,0,5,filled,,2026-07-13
+449,2026-02-20,Commercial,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-03-24
+450,2026-03-20,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-10
+451,2026-06-12,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-07-04
+452,2026-06-15,Commercial,fax,community,45-64,0,4,lost,Patient declined therapy,2026-07-21
+453,2026-05-27,Commercial,e-referral,community,45-64,0,5,filled,,2026-06-18
+454,2026-06-15,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-07
+455,2026-02-18,Medicare,fax,academic,65+,0,3,lost,Appeal not filed,2026-03-23
+456,2026-05-12,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-06-12
+457,2026-04-29,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-17
+458,2026-04-19,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-10
+459,2026-02-22,Commercial,fax,community,45-64,0,1,lost,Patient unreachable,2026-03-12
+460,2026-01-27,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-02-16
+461,2026-01-03,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-01-22
+462,2026-05-09,Commercial,fax,community,45-64,0,2,lost,Missing clinical documents,2026-06-20
+463,2026-05-28,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-07-05
+464,2026-08-19,Commercial,fax,academic,45-64,1,5,filled,,2026-09-12
+465,2026-04-16,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-04-26
+466,2026-01-19,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-11
+467,2026-07-30,Commercial,e-referral,academic,45-64,1,5,filled,,2026-08-12
+468,2026-01-13,Commercial,fax,academic,18-44,1,5,filled,,2026-02-20
+469,2026-06-24,Commercial,e-referral,academic,45-64,0,5,filled,,2026-07-10
+470,2026-03-24,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-04-25
+471,2026-07-22,Commercial,e-referral,community,18-44,0,1,lost,Missing insurance details,2026-08-01
+472,2026-06-23,Medicare,fax,academic,65+,0,1,lost,Missing insurance details,2026-07-04
+473,2026-06-20,Medicare,fax,academic,65+,0,5,filled,,2026-07-17
+474,2026-04-06,Commercial,fax,academic,18-44,1,3,lost,Prior auth denied,2026-05-01
+475,2026-02-28,Commercial,fax,community,45-64,0,5,filled,,2026-03-25
+476,2026-08-29,Medicaid,e-referral,community,18-44,0,5,filled,,2026-09-27
+477,2026-04-03,Commercial,fax,community,45-64,1,3,lost,Appeal not filed,2026-04-21
+478,2026-05-22,Medicaid,fax,academic,18-44,0,5,filled,,2026-06-12
+479,2026-03-20,Commercial,fax,academic,45-64,1,5,filled,,2026-04-15
+480,2026-08-26,Medicare,fax,academic,65+,0,5,filled,,2026-09-20
+481,2026-01-24,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-18
+482,2026-04-16,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-19
+483,2026-05-06,Medicare,e-referral,community,65+,0,5,filled,,2026-05-26
+484,2026-07-27,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-08-25
+485,2026-07-14,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-04
+486,2026-06-20,Commercial,fax,academic,18-44,0,4,lost,Patient declined therapy,2026-07-26
+487,2026-06-19,Medicare,fax,community,65+,0,5,filled,,2026-07-11
+488,2026-07-07,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-08-25
+489,2026-04-30,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-05-20
+490,2026-08-20,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-11
+491,2026-06-17,Medicaid,e-referral,community,45-64,0,4,lost,Patient declined therapy,2026-07-09
+492,2026-03-21,Medicaid,fax,community,18-44,0,2,lost,Missing clinical documents,2026-04-14
+493,2026-02-26,Medicare,e-referral,community,65+,0,5,filled,,2026-03-29
+494,2026-05-09,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-05-27
+495,2026-07-03,Commercial,fax,community,45-64,1,4,lost,Patient declined therapy,2026-08-29
+496,2026-03-31,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-04-24
+497,2026-07-01,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-08-27
+498,2026-01-25,Commercial,fax,academic,18-44,0,5,filled,,2026-02-14
+499,2026-07-23,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-08-24
+500,2026-06-15,Commercial,fax,community,18-44,1,5,filled,,2026-07-14
+501,2026-05-18,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-09
+502,2026-02-01,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-02
+503,2026-05-18,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-06-11
+504,2026-04-19,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-07
+505,2026-05-25,Medicaid,fax,community,45-64,0,5,filled,,2026-06-16
+506,2026-04-03,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-03
+507,2026-08-31,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-10-10
+508,2026-02-06,Medicare,fax,academic,65+,0,5,filled,,2026-03-03
+509,2026-08-08,Commercial,fax,academic,18-44,1,5,filled,,2026-08-27
+510,2026-06-23,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-09
+511,2026-02-13,Commercial,fax,academic,18-44,0,5,filled,,2026-03-09
+512,2026-06-11,Commercial,e-referral,community,18-44,1,2,lost,Prescriber did not respond,2026-07-02
+513,2026-01-28,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-13
+514,2026-03-10,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-30
+515,2026-05-06,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-22
+516,2026-08-01,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-03
+517,2026-05-09,Commercial,fax,community,18-44,0,5,filled,,2026-05-23
+518,2026-02-26,Medicaid,e-referral,community,18-44,0,5,filled,,2026-03-19
+519,2026-03-06,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-04-15
+520,2026-06-16,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-07-21
+521,2026-02-02,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-03-12
+522,2026-02-12,Medicaid,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-03-20
+523,2026-05-24,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-07-19
+524,2026-02-26,Medicare,e-referral,community,65+,0,5,filled,,2026-03-14
+525,2026-03-25,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-05-11
+526,2026-05-22,Medicare,fax,community,65+,0,5,filled,,2026-06-16
+527,2026-05-06,Commercial,e-referral,academic,18-44,1,5,filled,,2026-05-31
+528,2026-04-07,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-06-09
+529,2026-02-05,Medicare,fax,community,65+,0,5,filled,,2026-03-05
+530,2026-01-07,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-01-28
+531,2026-02-15,Commercial,fax,community,18-44,0,5,filled,,2026-03-16
+532,2026-02-08,Commercial,fax,academic,18-44,0,3,lost,Prior auth denied,2026-03-15
+533,2026-05-07,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-28
+534,2026-04-18,Medicare,e-referral,community,65+,0,5,filled,,2026-05-15
+535,2026-07-31,Commercial,e-referral,academic,45-64,1,5,filled,,2026-08-23
+536,2026-07-28,Commercial,e-referral,community,18-44,0,5,filled,,2026-08-26
+537,2026-04-12,Medicare,e-referral,community,65+,0,5,filled,,2026-05-16
+538,2026-04-30,Commercial,e-referral,academic,18-44,0,5,filled,,2026-05-22
+539,2026-07-13,Commercial,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-07-24
+540,2026-08-30,Commercial,fax,community,18-44,1,5,filled,,2026-09-25
+541,2026-01-21,Medicaid,e-referral,community,45-64,0,1,lost,Patient unreachable,2026-02-16
+542,2026-02-11,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-03-05
+543,2026-07-02,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-27
+544,2026-04-27,Medicaid,fax,community,18-44,0,5,filled,,2026-05-25
+545,2026-08-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-06
+546,2026-04-07,Medicare,e-referral,community,65+,0,5,filled,,2026-04-30
+547,2026-04-13,Medicaid,fax,academic,18-44,0,5,filled,,2026-05-06
+548,2026-05-02,Commercial,fax,community,45-64,0,5,filled,,2026-05-25
+549,2026-03-29,Medicaid,e-referral,community,45-64,0,1,lost,Patient unreachable,2026-04-09
+550,2026-06-27,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-20
+551,2026-08-28,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-18
+552,2026-04-04,Commercial,e-referral,academic,18-44,1,5,filled,,2026-05-01
+553,2026-08-05,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-02
+554,2026-05-09,Commercial,fax,community,18-44,0,5,filled,,2026-05-23
+555,2026-04-06,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-04-21
+556,2026-05-27,Commercial,e-referral,academic,45-64,1,1,lost,Patient unreachable,2026-06-19
+557,2026-06-12,Medicare,e-referral,community,65+,0,5,filled,,2026-06-30
+558,2026-02-22,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-03-08
+559,2026-03-03,Medicaid,fax,academic,18-44,0,5,filled,,2026-03-26
+560,2026-05-07,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-26
+561,2026-03-29,Commercial,fax,academic,18-44,1,1,lost,Patient unreachable,2026-04-24
+562,2026-05-18,Commercial,fax,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-06-22
+563,2026-08-31,Commercial,e-referral,community,45-64,1,4,lost,Out-of-pocket cost too high,2026-10-13
+564,2026-05-26,Medicare,fax,community,65+,0,4,lost,Switched therapy,2026-07-24
+565,2026-01-19,Commercial,fax,community,18-44,1,5,filled,,2026-02-04
+566,2026-08-31,Commercial,e-referral,community,45-64,0,5,filled,,2026-09-18
+567,2026-03-14,Commercial,fax,academic,18-44,0,3,lost,Prior auth denied,2026-04-09
+568,2026-04-11,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-11
+569,2026-06-26,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-07-16
+570,2026-06-21,Commercial,e-referral,academic,45-64,0,5,filled,,2026-07-21
+571,2026-05-07,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-06
+572,2026-04-04,Medicare,fax,community,65+,0,5,filled,,2026-05-01
+573,2026-01-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-01-31
+574,2026-04-14,Commercial,e-referral,academic,18-44,1,5,filled,,2026-04-28
+575,2026-06-29,Medicare,e-referral,academic,65+,0,5,filled,,2026-07-15
+576,2026-08-21,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-09-17
+577,2026-06-02,Medicaid,fax,community,18-44,0,2,lost,Missing clinical documents,2026-07-05
+578,2026-07-25,Commercial,e-referral,academic,18-44,1,2,lost,Missing clinical documents,2026-08-17
+579,2026-06-25,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-10
+580,2026-08-13,Commercial,fax,community,18-44,0,2,lost,Prescriber did not respond,2026-09-01
+581,2026-01-11,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-09
+582,2026-07-24,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-09
+583,2026-05-24,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-06-17
+584,2026-08-20,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-11
+585,2026-04-07,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-01
+586,2026-06-08,Medicare,e-referral,community,65+,0,5,filled,,2026-07-15
+587,2026-08-10,Commercial,e-referral,community,45-64,0,5,filled,,2026-09-09
+588,2026-06-09,Commercial,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-06-25
+589,2026-06-24,Commercial,fax,academic,45-64,0,5,filled,,2026-07-30
+590,2026-04-09,Medicare,e-referral,community,65+,0,5,filled,,2026-04-26
+591,2026-04-28,Commercial,fax,academic,45-64,0,5,filled,,2026-06-07
+592,2026-03-19,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-11
+593,2026-01-08,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-02-05
+594,2026-01-16,Commercial,fax,academic,45-64,0,3,lost,Appeal not filed,2026-02-15
+595,2026-05-06,Commercial,fax,community,18-44,1,5,filled,,2026-06-04
+596,2026-03-29,Medicaid,e-referral,community,18-44,0,5,filled,,2026-04-29
+597,2026-02-02,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-25
+598,2026-01-15,Commercial,e-referral,academic,45-64,1,5,filled,,2026-02-12
+599,2026-01-19,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-12
+600,2026-05-17,Medicaid,e-referral,community,18-44,0,5,filled,,2026-06-03
+601,2026-03-29,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-04-30
+602,2026-04-23,Commercial,fax,academic,18-44,1,5,filled,,2026-05-11
+603,2026-03-19,Commercial,fax,community,18-44,1,1,lost,Missing insurance details,2026-04-04
+604,2026-05-09,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-05-21
+605,2026-05-22,Medicare,e-referral,community,65+,0,5,filled,,2026-06-15
+606,2026-04-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-30
+607,2026-07-13,Medicaid,fax,academic,18-44,0,3,lost,Appeal not filed,2026-09-02
+608,2026-04-19,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-05-05
+609,2026-03-28,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-04-23
+610,2026-01-05,Medicare,fax,community,65+,0,5,filled,,2026-01-28
+611,2026-06-08,Commercial,fax,community,18-44,1,4,lost,Switched therapy,2026-08-03
+612,2026-01-28,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-06
+613,2026-08-18,Commercial,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-08-31
+614,2026-05-11,Medicare,e-referral,academic,65+,0,4,lost,Switched therapy,2026-07-06
+615,2026-05-14,Commercial,fax,academic,45-64,0,5,filled,,2026-06-01
+616,2026-04-01,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-06-09
+617,2026-03-29,Medicare,fax,academic,65+,0,2,lost,Missing clinical documents,2026-04-25
+618,2026-04-18,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-06-27
+619,2026-07-02,Medicaid,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-09-21
+620,2026-03-16,Medicaid,fax,academic,45-64,0,5,filled,,2026-04-22
+621,2026-03-01,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-19
+622,2026-05-13,Medicare,fax,community,65+,0,5,filled,,2026-06-07
+623,2026-06-03,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-25
+624,2026-03-09,Medicare,e-referral,community,65+,0,5,filled,,2026-04-01
+625,2026-08-27,Commercial,fax,academic,18-44,1,3,lost,Prior auth denied,2026-10-01
+626,2026-02-08,Medicaid,e-referral,community,45-64,0,5,filled,,2026-03-16
+627,2026-06-07,Medicare,e-referral,academic,65+,0,5,filled,,2026-07-03
+628,2026-08-18,Commercial,e-referral,community,18-44,0,5,filled,,2026-09-10
+629,2026-01-08,Commercial,fax,community,45-64,0,5,filled,,2026-01-29
+630,2026-04-15,Commercial,fax,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-05-23
+631,2026-05-13,Commercial,e-referral,academic,18-44,0,5,filled,,2026-06-02
+632,2026-07-22,Commercial,fax,academic,18-44,1,5,filled,,2026-08-10
+633,2026-07-10,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-04
+634,2026-01-24,Medicare,e-referral,community,65+,0,5,filled,,2026-02-20
+635,2026-07-27,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-09-13
+636,2026-01-10,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-05
+637,2026-01-21,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-01-30
+638,2026-01-30,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-19
+639,2026-04-06,Medicare,e-referral,community,65+,0,5,filled,,2026-05-02
+640,2026-01-03,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-02-03
+641,2026-01-18,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-12
+642,2026-07-07,Medicare,e-referral,community,65+,0,5,filled,,2026-08-01
+643,2026-07-25,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-19
+644,2026-08-03,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-09-11
+645,2026-03-31,Medicare,e-referral,community,65+,0,5,filled,,2026-05-10
+646,2026-01-02,Medicaid,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-01-29
+647,2026-05-27,Commercial,fax,academic,45-64,0,2,lost,Prescriber did not respond,2026-07-01
+648,2026-04-05,Medicaid,fax,academic,18-44,0,5,filled,,2026-05-16
+649,2026-02-13,Commercial,fax,community,45-64,0,1,lost,Patient unreachable,2026-03-25
+650,2026-04-24,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-06-05
+651,2026-08-24,Commercial,fax,community,45-64,1,5,filled,,2026-09-27
+652,2026-03-21,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-04-14
+653,2026-08-02,Commercial,fax,community,18-44,1,2,lost,Missing clinical documents,2026-08-30
+654,2026-07-17,Commercial,e-referral,academic,45-64,1,5,filled,,2026-08-10
+655,2026-05-02,Commercial,e-referral,community,18-44,1,2,lost,Missing clinical documents,2026-05-27
+656,2026-05-02,Commercial,fax,community,45-64,0,3,lost,Appeal not filed,2026-06-19
+657,2026-05-28,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-06-23
+658,2026-07-25,Medicaid,fax,community,18-44,0,5,filled,,2026-08-18
+659,2026-02-10,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-03-12
+660,2026-05-17,Commercial,fax,academic,45-64,0,4,lost,Patient declined therapy,2026-07-02
+661,2026-02-24,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-03-26
+662,2026-04-14,Commercial,fax,community,18-44,0,5,filled,,2026-05-12
+663,2026-05-02,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-30
+664,2026-04-29,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-06-02
+665,2026-01-10,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-06
+666,2026-03-25,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-01
+667,2026-02-19,Medicare,e-referral,community,65+,0,5,filled,,2026-03-13
+668,2026-04-17,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-18
+669,2026-05-23,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-15
+670,2026-01-22,Medicaid,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-02-27
+671,2026-01-25,Medicaid,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-03-12
+672,2026-06-20,Commercial,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-08-08
+673,2026-06-17,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-29
+674,2026-06-03,Commercial,fax,academic,45-64,1,5,filled,,2026-07-21
+675,2026-07-23,Commercial,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-09-11
+676,2026-04-17,Commercial,e-referral,community,45-64,1,1,lost,Missing insurance details,2026-05-07
+677,2026-04-23,Medicare,fax,academic,65+,0,5,filled,,2026-06-01
+678,2026-04-04,Commercial,e-referral,academic,18-44,0,5,filled,,2026-04-16
+679,2026-06-02,Commercial,e-referral,academic,45-64,0,5,filled,,2026-06-27
+680,2026-02-02,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-25
+681,2026-05-31,Commercial,fax,community,45-64,0,5,filled,,2026-06-18
+682,2026-04-28,Commercial,fax,academic,18-44,1,4,lost,Out-of-pocket cost too high,2026-06-08
+683,2026-07-24,Medicare,e-referral,community,65+,0,5,filled,,2026-08-13
+684,2026-08-01,Medicare,e-referral,community,65+,0,5,filled,,2026-08-24
+685,2026-04-21,Medicare,e-referral,community,65+,0,5,filled,,2026-05-14
+686,2026-08-11,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-08-28
+687,2026-07-14,Medicare,e-referral,community,65+,0,5,filled,,2026-08-14
+688,2026-06-06,Medicare,e-referral,community,65+,0,5,filled,,2026-07-04
+689,2026-08-08,Commercial,fax,community,45-64,1,5,filled,,2026-08-23
+690,2026-07-03,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-26
+691,2026-07-19,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-08-08
+692,2026-07-07,Commercial,e-referral,academic,45-64,0,5,filled,,2026-07-28
+693,2026-04-03,Commercial,fax,community,45-64,0,1,lost,Patient unreachable,2026-04-24
+694,2026-08-27,Commercial,fax,academic,45-64,0,5,filled,,2026-09-11
+695,2026-06-12,Medicare,e-referral,community,65+,0,5,filled,,2026-07-12
+696,2026-08-14,Commercial,fax,academic,45-64,1,1,lost,Patient unreachable,2026-08-31
+697,2026-07-09,Medicare,e-referral,academic,65+,0,5,filled,,2026-07-23
+698,2026-07-03,Commercial,e-referral,academic,45-64,0,5,filled,,2026-07-25
+699,2026-08-24,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-15
+700,2026-02-14,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-04
+701,2026-08-30,Medicare,e-referral,community,65+,0,5,filled,,2026-09-23
+702,2026-02-05,Commercial,e-referral,community,18-44,1,4,lost,Patient declined therapy,2026-03-04
+703,2026-01-08,Commercial,fax,academic,45-64,0,5,filled,,2026-02-07
+704,2026-03-21,Medicaid,e-referral,community,18-44,0,2,lost,Prescriber did not respond,2026-04-02
+705,2026-05-12,Medicare,e-referral,community,65+,0,5,filled,,2026-05-29
+706,2026-04-06,Medicaid,fax,community,45-64,0,5,filled,,2026-05-01
+707,2026-02-24,Medicare,e-referral,community,65+,0,5,filled,,2026-03-17
+708,2026-04-20,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-05-27
+709,2026-08-15,Commercial,fax,community,45-64,0,1,lost,Patient unreachable,2026-08-20
+710,2026-04-03,Commercial,fax,community,18-44,0,5,filled,,2026-04-30
+711,2026-08-17,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-10-03
+712,2026-07-15,Commercial,fax,community,45-64,0,1,lost,Missing insurance details,2026-07-27
+713,2026-02-27,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-03-26
+714,2026-01-31,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-03-08
+715,2026-01-11,Medicaid,fax,academic,45-64,0,3,lost,Prior auth denied,2026-02-08
+716,2026-08-11,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-09-20
+717,2026-03-06,Medicare,e-referral,academic,65+,0,1,lost,Patient unreachable,2026-03-14
+718,2026-07-19,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-08
+719,2026-07-03,Commercial,fax,community,45-64,0,3,lost,Appeal not filed,2026-08-13
+720,2026-01-07,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-12
+721,2026-04-28,Medicaid,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-06-22
+722,2026-07-09,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-08-15
+723,2026-05-29,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-15
+724,2026-01-22,Commercial,e-referral,academic,45-64,0,5,filled,,2026-02-06
+725,2026-04-16,Medicaid,e-referral,community,18-44,0,5,filled,,2026-05-27
+726,2026-06-29,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-07-24
+727,2026-06-15,Commercial,fax,community,45-64,0,1,lost,Missing insurance details,2026-06-29
+728,2026-06-01,Medicare,e-referral,community,65+,0,5,filled,,2026-06-28
+729,2026-06-30,Medicare,fax,community,65+,0,5,filled,,2026-07-18
+730,2026-07-02,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-07-18
+731,2026-04-14,Medicare,e-referral,community,65+,0,5,filled,,2026-05-09
+732,2026-01-25,Commercial,fax,community,45-64,1,2,lost,Missing clinical documents,2026-02-12
+733,2026-03-20,Medicaid,e-referral,community,45-64,0,5,filled,,2026-04-21
+734,2026-05-10,Medicaid,fax,academic,18-44,0,2,lost,Prescriber did not respond,2026-06-14
+735,2026-05-08,Commercial,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-05-24
+736,2026-01-16,Commercial,fax,community,45-64,1,1,lost,Missing insurance details,2026-02-22
+737,2026-05-14,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-06-18
+738,2026-04-14,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-05-22
+739,2026-07-09,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-08-05
+740,2026-01-12,Medicare,e-referral,academic,65+,0,5,filled,,2026-01-25
+741,2026-04-10,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-01
+742,2026-04-17,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-15
+743,2026-07-03,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-08-18
+744,2026-01-10,Medicaid,e-referral,community,18-44,0,5,filled,,2026-01-26
+745,2026-03-06,Commercial,e-referral,academic,45-64,0,5,filled,,2026-03-24
+746,2026-05-23,Medicaid,e-referral,community,45-64,0,5,filled,,2026-06-22
+747,2026-01-15,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-02-18
+748,2026-06-24,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-07-21
+749,2026-01-11,Medicare,e-referral,community,65+,0,5,filled,,2026-02-03
+750,2026-07-02,Commercial,e-referral,academic,18-44,1,5,filled,,2026-07-31
+751,2026-02-25,Commercial,fax,community,45-64,1,2,lost,Missing clinical documents,2026-03-27
+752,2026-05-28,Commercial,fax,academic,18-44,0,5,filled,,2026-06-13
+753,2026-05-30,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-16
+754,2026-03-05,Medicare,e-referral,academic,65+,0,1,lost,Missing insurance details,2026-03-15
+755,2026-04-08,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-05-03
+756,2026-01-22,Commercial,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-03-01
+757,2026-07-24,Commercial,fax,academic,18-44,1,2,lost,Missing clinical documents,2026-08-15
+758,2026-08-20,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-09-25
+759,2026-03-19,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-04-19
+760,2026-03-14,Medicaid,fax,community,45-64,0,5,filled,,2026-04-19
+761,2026-01-03,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-02-10
+762,2026-02-05,Medicare,fax,community,65+,0,5,filled,,2026-02-26
+763,2026-07-07,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-07-28
+764,2026-05-10,Commercial,fax,community,45-64,0,5,filled,,2026-06-08
+765,2026-07-10,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-08-07
+766,2026-04-02,Medicare,fax,community,65+,0,5,filled,,2026-04-28
+767,2026-08-11,Medicaid,fax,academic,45-64,0,1,lost,Patient unreachable,2026-08-22
+768,2026-08-11,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-29
+769,2026-05-05,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-23
+770,2026-05-06,Medicare,e-referral,community,65+,0,5,filled,,2026-05-29
+771,2026-03-05,Commercial,fax,community,45-64,1,3,lost,Appeal not filed,2026-04-10
+772,2026-05-27,Commercial,e-referral,community,45-64,0,1,lost,Patient unreachable,2026-06-17
+773,2026-01-05,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-01-21
+774,2026-01-16,Commercial,fax,academic,45-64,0,5,filled,,2026-02-10
+775,2026-07-22,Medicaid,e-referral,community,18-44,0,5,filled,,2026-08-26
+776,2026-01-28,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-21
+777,2026-08-03,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-27
+778,2026-03-28,Commercial,fax,community,45-64,0,5,filled,,2026-04-21
+779,2026-01-15,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-02-15
+780,2026-05-07,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-04
+781,2026-04-06,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-21
+782,2026-01-11,Medicare,e-referral,community,65+,0,5,filled,,2026-02-07
+783,2026-08-04,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-30
+784,2026-01-20,Medicaid,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-03-07
+785,2026-07-09,Commercial,e-referral,community,18-44,0,4,lost,Patient declined therapy,2026-08-06
+786,2026-08-27,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-09-06
+787,2026-06-29,Commercial,fax,academic,45-64,1,5,filled,,2026-07-16
+788,2026-07-01,Medicare,fax,academic,65+,0,5,filled,,2026-07-31
+789,2026-07-10,Commercial,fax,community,18-44,0,5,filled,,2026-08-05
+790,2026-02-07,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-26
+791,2026-08-06,Medicaid,fax,community,18-44,0,5,filled,,2026-08-26
+792,2026-07-07,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-08-13
+793,2026-01-01,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-02-06
+794,2026-03-19,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-04-18
+795,2026-04-06,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-25
+796,2026-06-25,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-26
+797,2026-02-25,Medicaid,e-referral,community,45-64,0,5,filled,,2026-03-20
+798,2026-03-17,Commercial,e-referral,community,18-44,0,5,filled,,2026-04-11
+799,2026-06-24,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-07-07
+800,2026-08-18,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-09-16
+801,2026-01-23,Medicaid,fax,community,18-44,0,2,lost,Missing clinical documents,2026-02-15
+802,2026-05-24,Medicare,e-referral,community,65+,0,5,filled,,2026-06-08
+803,2026-05-03,Medicare,e-referral,community,65+,0,5,filled,,2026-05-20
+804,2026-05-25,Medicaid,e-referral,community,18-44,0,5,filled,,2026-06-23
+805,2026-07-22,Commercial,fax,community,18-44,1,5,filled,,2026-08-08
+806,2026-03-13,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-04-10
+807,2026-08-03,Commercial,fax,community,45-64,0,5,filled,,2026-08-30
+808,2026-02-28,Commercial,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-04-06
+809,2026-06-26,Commercial,fax,academic,18-44,0,4,lost,Patient declined therapy,2026-07-26
+810,2026-05-08,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-05-27
+811,2026-02-18,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-03-27
+812,2026-05-02,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-19
+813,2026-06-19,Medicare,e-referral,community,65+,0,5,filled,,2026-07-11
+814,2026-07-31,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-08-23
+815,2026-03-13,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-30
+816,2026-06-22,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-07-29
+817,2026-07-21,Medicare,fax,community,65+,0,5,filled,,2026-08-29
+818,2026-01-06,Commercial,fax,community,45-64,1,5,filled,,2026-01-31
+819,2026-07-14,Medicare,fax,community,65+,0,5,filled,,2026-08-10
+820,2026-01-24,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-20
+821,2026-03-10,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-29
+822,2026-01-13,Medicare,e-referral,community,65+,0,5,filled,,2026-02-07
+823,2026-04-12,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-10
+824,2026-06-03,Commercial,fax,community,18-44,1,1,lost,Missing insurance details,2026-06-13
+825,2026-01-05,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-15
+826,2026-04-29,Commercial,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-05-22
+827,2026-08-05,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-29
+828,2026-03-25,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-09
+829,2026-07-07,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-07-28
+830,2026-02-19,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-15
+831,2026-05-15,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-05-31
+832,2026-06-01,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-02
+833,2026-08-26,Commercial,fax,academic,18-44,0,3,lost,Prior auth denied,2026-09-22
+834,2026-03-02,Commercial,fax,community,45-64,1,5,filled,,2026-03-24
+835,2026-01-01,Commercial,fax,academic,18-44,0,5,filled,,2026-01-26
+836,2026-07-30,Medicaid,e-referral,community,18-44,0,1,lost,Missing insurance details,2026-09-09
+837,2026-03-14,Commercial,e-referral,community,18-44,0,5,filled,,2026-04-05
+838,2026-06-30,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-26
+839,2026-03-27,Commercial,fax,community,18-44,1,3,lost,Prior auth denied,2026-05-05
+840,2026-03-30,Commercial,e-referral,community,18-44,1,5,filled,,2026-04-13
+841,2026-01-02,Medicaid,e-referral,community,18-44,0,5,filled,,2026-01-23
+842,2026-01-27,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-23
+843,2026-05-18,Medicaid,fax,community,45-64,0,1,lost,Patient unreachable,2026-06-02
+844,2026-08-01,Medicare,fax,community,65+,0,5,filled,,2026-09-06
+845,2026-01-11,Medicaid,e-referral,community,18-44,0,5,filled,,2026-03-09
+846,2026-05-17,Medicare,e-referral,community,65+,0,5,filled,,2026-06-08
+847,2026-04-20,Commercial,fax,academic,45-64,1,5,filled,,2026-05-04
+848,2026-01-30,Medicare,fax,academic,65+,0,5,filled,,2026-02-25
+849,2026-01-05,Medicare,e-referral,community,65+,0,5,filled,,2026-01-23
+850,2026-02-18,Commercial,fax,community,45-64,1,5,filled,,2026-03-22
+851,2026-08-28,Commercial,e-referral,community,18-44,0,5,filled,,2026-09-13
+852,2026-01-31,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-15
+853,2026-04-04,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-05-30
+854,2026-02-24,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-05-01
+855,2026-04-18,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-13
+856,2026-06-16,Medicaid,e-referral,community,18-44,0,1,lost,Missing insurance details,2026-06-24
+857,2026-01-02,Commercial,fax,community,18-44,0,5,filled,,2026-02-09
+858,2026-03-07,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-25
+859,2026-02-04,Commercial,fax,academic,18-44,0,1,lost,Patient unreachable,2026-02-17
+860,2026-04-25,Medicare,e-referral,community,65+,0,5,filled,,2026-05-25
+861,2026-08-31,Commercial,fax,academic,18-44,1,5,filled,,2026-09-20
+862,2026-06-14,Commercial,fax,community,45-64,1,5,filled,,2026-07-15
+863,2026-06-18,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-07-21
+864,2026-02-08,Medicaid,fax,academic,18-44,0,1,lost,Patient unreachable,2026-03-09
+865,2026-01-28,Medicare,e-referral,community,65+,0,5,filled,,2026-03-02
+866,2026-07-14,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-07-25
+867,2026-07-09,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-26
+868,2026-01-24,Medicare,fax,academic,65+,0,5,filled,,2026-03-02
+869,2026-02-28,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-21
+870,2026-02-23,Medicare,fax,community,65+,0,5,filled,,2026-03-28
+871,2026-01-02,Commercial,fax,academic,18-44,1,5,filled,,2026-01-18
+872,2026-05-16,Medicare,fax,academic,65+,0,1,lost,Missing insurance details,2026-07-03
+873,2026-04-25,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-05-15
+874,2026-02-02,Commercial,e-referral,academic,18-44,0,2,lost,Missing clinical documents,2026-02-24
+875,2026-05-13,Medicare,fax,community,65+,0,5,filled,,2026-06-09
+876,2026-08-06,Commercial,e-referral,academic,18-44,1,5,filled,,2026-08-25
+877,2026-01-09,Medicare,fax,community,65+,0,5,filled,,2026-02-10
+878,2026-06-11,Commercial,fax,community,45-64,1,2,lost,Missing clinical documents,2026-07-15
+879,2026-02-10,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-08
+880,2026-05-01,Medicare,fax,community,65+,0,5,filled,,2026-05-23
+881,2026-04-05,Commercial,e-referral,community,18-44,0,5,filled,,2026-04-29
+882,2026-01-05,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-03-01
+883,2026-08-08,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-08-28
+884,2026-01-17,Commercial,fax,community,18-44,1,5,filled,,2026-02-15
+885,2026-03-21,Commercial,fax,academic,45-64,1,1,lost,Patient unreachable,2026-04-10
+886,2026-07-12,Commercial,fax,community,18-44,1,5,filled,,2026-08-16
+887,2026-07-22,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-08-19
+888,2026-03-26,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-19
+889,2026-05-31,Medicaid,fax,community,45-64,0,5,filled,,2026-07-09
+890,2026-06-11,Medicare,e-referral,community,65+,0,5,filled,,2026-06-28
+891,2026-07-19,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-08-14
+892,2026-04-07,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-06-19
+893,2026-03-30,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-04-29
+894,2026-04-15,Commercial,e-referral,academic,18-44,0,5,filled,,2026-05-01
+895,2026-06-11,Commercial,e-referral,academic,18-44,0,5,filled,,2026-07-08
+896,2026-05-14,Medicaid,fax,academic,18-44,0,1,lost,Patient unreachable,2026-06-01
+897,2026-06-25,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-08-14
+898,2026-05-24,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-10
+899,2026-02-24,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-23
+900,2026-01-05,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-02-28
+901,2026-07-14,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-08-06
+902,2026-03-17,Commercial,fax,community,45-64,0,5,filled,,2026-04-15
+903,2026-01-06,Commercial,e-referral,academic,45-64,0,1,lost,Patient unreachable,2026-01-22
+904,2026-04-24,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-05-21
+905,2026-08-19,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-10-06
+906,2026-08-18,Medicare,fax,academic,65+,0,2,lost,Prescriber did not respond,2026-09-15
+907,2026-04-02,Commercial,fax,academic,45-64,0,5,filled,,2026-04-29
+908,2026-03-22,Commercial,fax,academic,18-44,0,5,filled,,2026-04-18
+909,2026-07-15,Commercial,fax,community,18-44,1,3,lost,Prior auth denied,2026-08-03
+910,2026-04-15,Commercial,fax,community,45-64,1,5,filled,,2026-05-24
+911,2026-07-15,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-09-07
+912,2026-07-16,Medicaid,fax,community,18-44,0,5,filled,,2026-08-08
+913,2026-01-21,Commercial,e-referral,academic,18-44,0,5,filled,,2026-02-18
+914,2026-01-13,Medicare,e-referral,community,65+,0,5,filled,,2026-01-29
+915,2026-05-08,Commercial,e-referral,academic,45-64,0,5,filled,,2026-06-06
+916,2026-07-08,Medicaid,e-referral,community,45-64,0,5,filled,,2026-08-03
+917,2026-08-26,Commercial,fax,community,45-64,1,1,lost,Patient unreachable,2026-09-24
+918,2026-08-09,Medicaid,e-referral,community,18-44,0,5,filled,,2026-08-27
+919,2026-07-07,Medicaid,fax,community,18-44,0,5,filled,,2026-08-10
+920,2026-08-11,Commercial,e-referral,community,45-64,0,5,filled,,2026-09-07
+921,2026-06-06,Commercial,e-referral,academic,45-64,0,5,filled,,2026-07-09
+922,2026-05-19,Commercial,fax,community,45-64,1,5,filled,,2026-06-20
+923,2026-08-02,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-09-03
+924,2026-06-10,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-07-25
+925,2026-05-19,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-11
+926,2026-08-01,Commercial,fax,academic,45-64,0,5,filled,,2026-08-19
+927,2026-08-09,Commercial,e-referral,academic,45-64,1,1,lost,Patient unreachable,2026-08-29
+928,2026-08-06,Commercial,fax,community,45-64,0,5,filled,,2026-08-27
+929,2026-05-04,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-05-31
+930,2026-02-25,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-14
+931,2026-07-17,Commercial,fax,academic,18-44,1,5,filled,,2026-08-13
+932,2026-08-16,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-13
+933,2026-07-09,Commercial,e-referral,community,45-64,1,3,lost,Appeal not filed,2026-08-10
+934,2026-06-27,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-08-29
+935,2026-01-18,Medicare,fax,academic,65+,0,5,filled,,2026-02-18
+936,2026-08-06,Commercial,fax,academic,18-44,1,4,lost,Patient declined therapy,2026-09-14
+937,2026-02-04,Medicare,fax,community,65+,0,5,filled,,2026-02-24
+938,2026-02-15,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-23
+939,2026-08-19,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-09-18
+940,2026-06-17,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-07-08
+941,2026-05-30,Commercial,e-referral,community,45-64,0,5,filled,,2026-06-28
+942,2026-03-16,Commercial,fax,community,18-44,0,4,lost,Patient declined therapy,2026-05-12
+943,2026-03-05,Commercial,e-referral,community,18-44,1,2,lost,Prescriber did not respond,2026-03-22
+944,2026-08-31,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-10-08
+945,2026-05-13,Medicaid,e-referral,community,45-64,0,5,filled,,2026-06-18
+946,2026-01-05,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-02-04
+947,2026-06-14,Medicaid,fax,community,18-44,0,5,filled,,2026-07-18
+948,2026-06-25,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-10
+949,2026-04-08,Commercial,fax,community,18-44,1,5,filled,,2026-05-08
+950,2026-01-04,Commercial,e-referral,community,45-64,1,5,filled,,2026-01-29
+951,2026-03-15,Commercial,e-referral,academic,18-44,1,5,filled,,2026-04-09
+952,2026-07-18,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-08-01
+953,2026-05-03,Medicaid,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-05-27
+954,2026-08-10,Commercial,fax,academic,45-64,1,4,lost,Out-of-pocket cost too high,2026-10-11
+955,2026-06-23,Commercial,fax,community,45-64,1,5,filled,,2026-07-16
+956,2026-04-26,Medicare,e-referral,community,65+,0,5,filled,,2026-05-20
+957,2026-01-11,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-09
+958,2026-02-16,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-17
+959,2026-08-16,Commercial,fax,academic,45-64,0,5,filled,,2026-09-15
+960,2026-06-20,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-08-07
+961,2026-06-20,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-07-12
+962,2026-07-30,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-29
+963,2026-01-26,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-02-26
+964,2026-03-16,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-04-19
+965,2026-05-12,Medicare,e-referral,community,65+,0,5,filled,,2026-06-13
+966,2026-03-02,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-04-25
+967,2026-03-16,Medicare,e-referral,community,65+,0,5,filled,,2026-04-07
+968,2026-01-12,Commercial,e-referral,community,18-44,1,5,filled,,2026-01-31
+969,2026-03-11,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-10
+970,2026-07-22,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-15
+971,2026-06-13,Commercial,fax,community,45-64,1,5,filled,,2026-07-20
+972,2026-02-06,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-08
+973,2026-01-18,Commercial,e-referral,academic,45-64,0,5,filled,,2026-02-18
+974,2026-07-02,Medicare,fax,academic,65+,0,5,filled,,2026-07-27
+975,2026-02-01,Commercial,fax,academic,45-64,1,5,filled,,2026-03-03
+976,2026-06-02,Medicaid,e-referral,community,45-64,0,4,lost,Patient declined therapy,2026-07-28
+977,2026-06-07,Medicaid,fax,academic,45-64,0,5,filled,,2026-07-08
+978,2026-06-07,Commercial,e-referral,academic,18-44,1,5,filled,,2026-07-22
+979,2026-03-22,Commercial,fax,community,45-64,1,5,filled,,2026-04-10
+980,2026-04-07,Medicaid,e-referral,community,45-64,0,2,lost,Prescriber did not respond,2026-04-28
+981,2026-08-10,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-01
+982,2026-02-17,Commercial,fax,academic,18-44,0,5,filled,,2026-03-11
+983,2026-06-06,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-08-04
+984,2026-01-28,Medicaid,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-03-20
+985,2026-08-24,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-26
+986,2026-02-01,Commercial,fax,academic,18-44,1,3,lost,Prior auth denied,2026-02-23
+987,2026-02-07,Commercial,fax,community,45-64,1,2,lost,Prescriber did not respond,2026-02-25
+988,2026-08-29,Medicare,fax,community,65+,0,5,filled,,2026-10-04
+989,2026-01-04,Commercial,e-referral,community,45-64,1,5,filled,,2026-01-23
+990,2026-08-17,Commercial,fax,community,18-44,1,5,filled,,2026-10-03
+991,2026-03-13,Commercial,fax,academic,45-64,0,5,filled,,2026-04-23
+992,2026-06-25,Medicare,e-referral,community,65+,0,5,filled,,2026-07-25
+993,2026-03-20,Medicaid,e-referral,academic,18-44,0,1,lost,Patient unreachable,2026-04-10
+994,2026-03-01,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-24
+995,2026-01-29,Commercial,e-referral,community,18-44,1,1,lost,Missing insurance details,2026-02-16
+996,2026-02-14,Medicare,fax,community,65+,0,5,filled,,2026-03-09
+997,2026-02-01,Commercial,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-03-10
+998,2026-05-11,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-07-03
+999,2026-04-14,Commercial,fax,academic,45-64,0,1,lost,Patient unreachable,2026-05-22
+1000,2026-08-20,Commercial,fax,community,18-44,1,5,filled,,2026-09-15
+1001,2026-03-14,Medicare,fax,community,65+,0,5,filled,,2026-04-16
+1002,2026-07-05,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-31
+1003,2026-01-19,Medicare,fax,academic,65+,0,5,filled,,2026-02-11
+1004,2026-04-08,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-05-01
+1005,2026-06-04,Medicare,e-referral,community,65+,0,5,filled,,2026-06-30
+1006,2026-01-20,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-02-25
+1007,2026-08-02,Commercial,fax,community,45-64,1,5,filled,,2026-08-30
+1008,2026-05-09,Commercial,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-05-30
+1009,2026-04-18,Medicare,e-referral,community,65+,0,4,lost,Switched therapy,2026-05-28
+1010,2026-07-29,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-08-30
+1011,2026-05-27,Medicare,fax,academic,65+,0,5,filled,,2026-06-23
+1012,2026-06-09,Medicaid,fax,community,18-44,0,5,filled,,2026-08-07
+1013,2026-01-18,Commercial,e-referral,community,18-44,0,5,filled,,2026-02-13
+1014,2026-08-27,Commercial,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-09-27
+1015,2026-04-11,Medicare,fax,academic,65+,0,5,filled,,2026-05-16
+1016,2026-06-03,Commercial,e-referral,academic,18-44,0,2,lost,Missing clinical documents,2026-06-26
+1017,2026-07-26,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-08-12
+1018,2026-07-20,Commercial,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-08-07
+1019,2026-06-17,Commercial,fax,community,45-64,0,5,filled,,2026-07-14
+1020,2026-06-20,Commercial,fax,academic,18-44,0,5,filled,,2026-08-02
+1021,2026-06-10,Medicare,e-referral,community,65+,0,5,filled,,2026-07-08
+1022,2026-05-28,Commercial,e-referral,community,45-64,0,2,lost,Prescriber did not respond,2026-06-19
+1023,2026-05-09,Commercial,e-referral,community,18-44,0,2,lost,Prescriber did not respond,2026-06-06
+1024,2026-02-27,Medicare,fax,community,65+,0,5,filled,,2026-03-17
+1025,2026-05-27,Medicare,fax,academic,65+,0,5,filled,,2026-06-22
+1026,2026-08-15,Medicaid,e-referral,community,18-44,0,1,lost,Patient unreachable,2026-08-31
+1027,2026-08-25,Commercial,fax,community,45-64,0,1,lost,Patient unreachable,2026-10-09
+1028,2026-05-25,Medicare,e-referral,community,65+,0,5,filled,,2026-06-18
+1029,2026-02-02,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-03-17
+1030,2026-08-21,Commercial,e-referral,academic,18-44,1,5,filled,,2026-09-12
+1031,2026-05-23,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-06-22
+1032,2026-03-21,Commercial,e-referral,community,45-64,0,5,filled,,2026-04-11
+1033,2026-03-06,Medicaid,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-03-28
+1034,2026-06-22,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-07-08
+1035,2026-07-23,Commercial,e-referral,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-09-10
+1036,2026-08-09,Medicaid,e-referral,community,18-44,0,1,lost,Patient unreachable,2026-08-21
+1037,2026-04-11,Medicare,e-referral,community,65+,0,5,filled,,2026-05-06
+1038,2026-04-09,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-05-13
+1039,2026-06-04,Medicaid,e-referral,community,45-64,0,5,filled,,2026-06-27
+1040,2026-08-24,Commercial,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-10-11
+1041,2026-02-07,Medicaid,fax,academic,45-64,0,5,filled,,2026-03-16
+1042,2026-08-16,Medicaid,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-09-10
+1043,2026-04-14,Medicare,fax,community,65+,0,5,filled,,2026-06-01
+1044,2026-03-27,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-04-10
+1045,2026-01-17,Commercial,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-02-17
+1046,2026-03-12,Commercial,e-referral,academic,18-44,1,2,lost,Missing clinical documents,2026-04-01
+1047,2026-08-18,Commercial,fax,academic,18-44,1,5,filled,,2026-09-29
+1048,2026-07-30,Commercial,fax,academic,45-64,0,3,lost,Prior auth denied,2026-08-29
+1049,2026-02-15,Medicare,fax,academic,65+,0,5,filled,,2026-03-23
+1050,2026-07-23,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-08-09
+1051,2026-01-01,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-12
+1052,2026-01-17,Commercial,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-01-25
+1053,2026-07-15,Medicaid,fax,community,18-44,0,5,filled,,2026-08-18
+1054,2026-07-20,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-08-17
+1055,2026-06-07,Medicare,fax,community,65+,0,5,filled,,2026-07-16
+1056,2026-08-21,Commercial,e-referral,academic,45-64,1,5,filled,,2026-09-02
+1057,2026-06-30,Medicaid,fax,community,18-44,0,5,filled,,2026-08-25
+1058,2026-02-09,Commercial,e-referral,academic,18-44,0,5,filled,,2026-02-25
+1059,2026-02-17,Medicare,fax,community,65+,0,5,filled,,2026-04-01
+1060,2026-01-02,Commercial,fax,community,18-44,0,2,lost,Prescriber did not respond,2026-02-01
+1061,2026-06-19,Commercial,fax,community,45-64,1,5,filled,,2026-07-18
+1062,2026-06-18,Medicare,fax,academic,65+,0,5,filled,,2026-07-06
+1063,2026-04-02,Commercial,fax,community,45-64,1,5,filled,,2026-04-13
+1064,2026-05-26,Commercial,fax,academic,45-64,1,5,filled,,2026-06-19
+1065,2026-04-18,Commercial,fax,academic,45-64,0,2,lost,Prescriber did not respond,2026-06-16
+1066,2026-02-18,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-05
+1067,2026-06-13,Medicare,e-referral,community,65+,0,5,filled,,2026-07-12
+1068,2026-01-09,Commercial,fax,community,45-64,1,5,filled,,2026-02-03
+1069,2026-06-28,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-16
+1070,2026-06-08,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-07
+1071,2026-03-20,Commercial,e-referral,academic,18-44,0,4,lost,Patient declined therapy,2026-04-24
+1072,2026-02-07,Medicare,fax,community,65+,0,5,filled,,2026-03-17
+1073,2026-08-17,Medicaid,e-referral,community,18-44,0,5,filled,,2026-09-15
+1074,2026-02-02,Commercial,e-referral,academic,18-44,0,5,filled,,2026-03-09
+1075,2026-05-16,Medicaid,e-referral,community,45-64,0,5,filled,,2026-07-19
+1076,2026-03-25,Commercial,fax,community,18-44,1,2,lost,Missing clinical documents,2026-04-05
+1077,2026-01-09,Medicaid,e-referral,community,18-44,0,5,filled,,2026-01-31
+1078,2026-08-01,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-09-02
+1079,2026-02-09,Medicaid,e-referral,community,18-44,0,1,lost,Missing insurance details,2026-03-04
+1080,2026-03-19,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-04-20
+1081,2026-02-04,Commercial,fax,academic,18-44,1,5,filled,,2026-02-14
+1082,2026-04-20,Commercial,e-referral,academic,18-44,0,5,filled,,2026-05-13
+1083,2026-08-20,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-09-02
+1084,2026-07-03,Commercial,fax,academic,18-44,1,3,lost,Prior auth denied,2026-08-18
+1085,2026-01-13,Commercial,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-02-12
+1086,2026-07-14,Medicaid,fax,community,45-64,0,4,lost,Patient declined therapy,2026-08-13
+1087,2026-03-02,Medicaid,e-referral,community,18-44,0,5,filled,,2026-05-01
+1088,2026-06-27,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-07-11
+1089,2026-02-26,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-04-08
+1090,2026-03-20,Medicaid,e-referral,community,18-44,0,5,filled,,2026-04-09
+1091,2026-04-25,Commercial,fax,academic,18-44,0,3,lost,Prior auth denied,2026-05-29
+1092,2026-04-02,Commercial,fax,community,18-44,1,5,filled,,2026-05-01
+1093,2026-02-08,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-03-24
+1094,2026-02-16,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-08
+1095,2026-02-10,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-02
+1096,2026-03-09,Commercial,fax,community,18-44,1,5,filled,,2026-04-19
+1097,2026-04-10,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-27
+1098,2026-02-11,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-04-11
+1099,2026-06-02,Commercial,fax,community,45-64,0,1,lost,Patient unreachable,2026-07-01
+1100,2026-08-13,Commercial,fax,community,18-44,1,5,filled,,2026-09-01
+1101,2026-01-01,Commercial,fax,community,18-44,1,1,lost,Patient unreachable,2026-01-13
+1102,2026-07-16,Medicare,e-referral,academic,65+,0,4,lost,Switched therapy,2026-08-07
+1103,2026-02-22,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-03-28
+1104,2026-02-18,Commercial,e-referral,academic,18-44,0,5,filled,,2026-03-28
+1105,2026-07-08,Medicare,e-referral,academic,65+,0,1,lost,Patient unreachable,2026-07-24
+1106,2026-08-19,Commercial,fax,community,18-44,1,1,lost,Patient unreachable,2026-09-30
+1107,2026-01-30,Commercial,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-03-13
+1108,2026-02-15,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-19
+1109,2026-03-20,Medicare,e-referral,community,65+,0,5,filled,,2026-04-10
+1110,2026-03-19,Medicare,e-referral,community,65+,0,5,filled,,2026-04-09
+1111,2026-05-11,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-19
+1112,2026-04-08,Medicare,e-referral,community,65+,0,5,filled,,2026-04-28
+1113,2026-05-20,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-26
+1114,2026-04-17,Commercial,e-referral,community,18-44,0,1,lost,Patient unreachable,2026-04-27
+1115,2026-02-24,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-03-18
+1116,2026-07-16,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-10-06
+1117,2026-07-25,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-16
+1118,2026-04-06,Medicare,fax,academic,65+,0,5,filled,,2026-04-25
+1119,2026-06-03,Commercial,e-referral,academic,45-64,0,5,filled,,2026-06-19
+1120,2026-01-01,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-01-15
+1121,2026-04-19,Commercial,fax,community,45-64,1,5,filled,,2026-05-14
+1122,2026-05-09,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-06-05
+1123,2026-04-02,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-05-10
+1124,2026-05-11,Medicare,e-referral,community,65+,0,4,lost,Switched therapy,2026-06-08
+1125,2026-02-14,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-03
+1126,2026-01-26,Medicaid,fax,community,18-44,0,5,filled,,2026-03-09
+1127,2026-05-31,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-06-29
+1128,2026-06-30,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-29
+1129,2026-04-05,Medicare,fax,community,65+,0,5,filled,,2026-05-03
+1130,2026-03-18,Medicaid,fax,academic,18-44,0,5,filled,,2026-04-15
+1131,2026-07-05,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-08-15
+1132,2026-03-28,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-05-08
+1133,2026-02-26,Commercial,e-referral,academic,45-64,0,5,filled,,2026-03-27
+1134,2026-07-21,Medicare,e-referral,community,65+,0,5,filled,,2026-08-16
+1135,2026-07-03,Medicare,fax,academic,65+,0,5,filled,,2026-08-10
+1136,2026-02-25,Medicare,e-referral,community,65+,0,5,filled,,2026-03-28
+1137,2026-03-27,Commercial,fax,community,18-44,1,5,filled,,2026-04-13
+1138,2026-06-16,Commercial,fax,community,45-64,0,5,filled,,2026-06-29
+1139,2026-03-09,Medicare,fax,community,65+,0,5,filled,,2026-04-07
+1140,2026-05-29,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-20
+1141,2026-05-10,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-07-26
+1142,2026-02-01,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-03-16
+1143,2026-05-07,Medicare,e-referral,community,65+,0,5,filled,,2026-05-26
+1144,2026-07-31,Commercial,e-referral,academic,45-64,1,5,filled,,2026-08-15
+1145,2026-07-14,Commercial,fax,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-08-17
+1146,2026-06-12,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-06-27
+1147,2026-03-07,Commercial,fax,community,18-44,0,5,filled,,2026-04-03
+1148,2026-03-20,Commercial,e-referral,community,18-44,1,5,filled,,2026-04-13
+1149,2026-08-17,Medicare,fax,community,65+,0,5,filled,,2026-09-03
+1150,2026-02-25,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-19
+1151,2026-01-07,Medicare,e-referral,community,65+,0,5,filled,,2026-02-01
+1152,2026-07-14,Commercial,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-08-09
+1153,2026-03-20,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-04-01
+1154,2026-05-01,Commercial,fax,community,18-44,0,5,filled,,2026-05-28
+1155,2026-08-27,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-27
+1156,2026-04-08,Medicaid,fax,community,45-64,0,1,lost,Missing insurance details,2026-04-30
+1157,2026-05-23,Commercial,e-referral,academic,45-64,0,1,lost,Missing insurance details,2026-06-05
+1158,2026-07-05,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-25
+1159,2026-02-07,Medicaid,e-referral,community,18-44,0,5,filled,,2026-02-19
+1160,2026-06-01,Commercial,e-referral,academic,45-64,1,5,filled,,2026-06-19
+1161,2026-05-07,Medicare,fax,community,65+,0,5,filled,,2026-05-26
+1162,2026-03-08,Commercial,fax,academic,45-64,1,5,filled,,2026-04-17
+1163,2026-06-04,Medicare,e-referral,community,65+,0,5,filled,,2026-06-27
+1164,2026-05-28,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-15
+1165,2026-08-24,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-08-29
+1166,2026-06-26,Commercial,e-referral,community,18-44,1,2,lost,Prescriber did not respond,2026-07-10
+1167,2026-01-03,Medicaid,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-02-13
+1168,2026-01-30,Medicaid,e-referral,community,45-64,0,1,lost,Patient unreachable,2026-02-21
+1169,2026-05-14,Commercial,e-referral,community,18-44,0,5,filled,,2026-06-13
+1170,2026-07-05,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-29
+1171,2026-03-08,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-05-03
+1172,2026-08-05,Commercial,fax,community,18-44,1,2,lost,Prescriber did not respond,2026-09-02
+1173,2026-08-07,Medicaid,fax,academic,45-64,0,5,filled,,2026-08-27
+1174,2026-03-19,Medicaid,fax,community,45-64,0,1,lost,Patient unreachable,2026-04-04
+1175,2026-08-31,Commercial,e-referral,academic,45-64,1,5,filled,,2026-09-16
+1176,2026-07-01,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-08-03
+1177,2026-05-09,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-07-09
+1178,2026-03-21,Medicaid,e-referral,community,45-64,0,5,filled,,2026-04-16
+1179,2026-04-25,Commercial,e-referral,academic,18-44,1,2,lost,Missing clinical documents,2026-05-04
+1180,2026-07-11,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-09-05
+1181,2026-08-05,Medicaid,fax,community,45-64,0,1,lost,Patient unreachable,2026-08-27
+1182,2026-03-29,Medicaid,fax,community,45-64,0,5,filled,,2026-05-01
+1183,2026-05-01,Commercial,e-referral,academic,18-44,0,1,lost,Patient unreachable,2026-06-11
+1184,2026-05-04,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-06-18
+1185,2026-04-01,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-05-07
+1186,2026-03-08,Commercial,fax,community,45-64,0,4,lost,Switched therapy,2026-04-21
+1187,2026-08-03,Medicaid,e-referral,community,18-44,0,5,filled,,2026-08-20
+1188,2026-07-11,Medicare,e-referral,community,65+,0,5,filled,,2026-08-23
+1189,2026-04-07,Commercial,e-referral,community,45-64,0,4,lost,Patient declined therapy,2026-05-04
+1190,2026-04-18,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-14
+1191,2026-03-29,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-23
+1192,2026-04-19,Medicare,fax,academic,65+,0,5,filled,,2026-05-11
+1193,2026-06-20,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-07-21
+1194,2026-07-17,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-08-19
+1195,2026-08-31,Commercial,e-referral,academic,18-44,1,2,lost,Missing clinical documents,2026-09-20
+1196,2026-07-04,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-08-09
+1197,2026-02-15,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-03-27
+1198,2026-04-26,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-13
+1199,2026-05-03,Commercial,fax,community,18-44,0,4,lost,Patient declined therapy,2026-06-08
+1200,2026-02-12,Medicare,fax,community,65+,0,5,filled,,2026-03-07
+1201,2026-08-16,Commercial,fax,academic,18-44,1,3,lost,Prior auth denied,2026-10-17
+1202,2026-04-25,Medicaid,fax,community,18-44,0,1,lost,Patient unreachable,2026-05-12
+1203,2026-02-16,Commercial,e-referral,community,45-64,0,5,filled,,2026-03-07
+1204,2026-06-04,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-07-05
+1205,2026-08-01,Commercial,fax,community,45-64,1,5,filled,,2026-08-21
+1206,2026-05-10,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-06-04
+1207,2026-03-02,Commercial,e-referral,academic,45-64,0,5,filled,,2026-03-18
+1208,2026-08-15,Commercial,fax,community,18-44,1,3,lost,Appeal not filed,2026-09-26
+1209,2026-08-13,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-09-21
+1210,2026-01-24,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-02-20
+1211,2026-03-21,Commercial,fax,community,18-44,1,5,filled,,2026-04-07
+1212,2026-06-29,Medicare,e-referral,community,65+,0,5,filled,,2026-07-19
+1213,2026-04-25,Medicare,fax,community,65+,0,5,filled,,2026-05-13
+1214,2026-03-18,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-04
+1215,2026-06-22,Commercial,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-07-18
+1216,2026-08-14,Commercial,fax,academic,18-44,0,5,filled,,2026-08-31
+1217,2026-05-16,Commercial,fax,community,45-64,0,5,filled,,2026-06-16
+1218,2026-08-25,Medicare,fax,community,65+,0,5,filled,,2026-09-21
+1219,2026-08-15,Commercial,fax,academic,45-64,1,1,lost,Patient unreachable,2026-09-07
+1220,2026-01-24,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-02-19
+1221,2026-08-01,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-09-13
+1222,2026-03-01,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-14
+1223,2026-08-27,Commercial,fax,academic,45-64,0,5,filled,,2026-09-19
+1224,2026-05-27,Commercial,fax,academic,45-64,1,4,lost,Patient declined therapy,2026-07-07
+1225,2026-02-21,Commercial,fax,academic,45-64,1,5,filled,,2026-03-15
+1226,2026-07-22,Medicaid,fax,community,18-44,0,5,filled,,2026-08-15
+1227,2026-02-18,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-12
+1228,2026-07-14,Commercial,e-referral,academic,45-64,1,1,lost,Patient unreachable,2026-08-21
+1229,2026-05-26,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-20
+1230,2026-02-26,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-12
+1231,2026-08-04,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-03
+1232,2026-07-29,Commercial,fax,academic,18-44,1,5,filled,,2026-08-28
+1233,2026-04-20,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-15
+1234,2026-07-08,Medicaid,e-referral,academic,18-44,0,2,lost,Prescriber did not respond,2026-08-12
+1235,2026-04-21,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-21
+1236,2026-01-07,Commercial,e-referral,community,45-64,0,5,filled,,2026-01-17
+1237,2026-05-20,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-06-15
+1238,2026-08-30,Medicare,fax,community,65+,0,5,filled,,2026-09-27
+1239,2026-04-29,Medicaid,fax,academic,18-44,0,5,filled,,2026-06-09
+1240,2026-01-23,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-02-18
+1241,2026-06-05,Medicare,e-referral,community,65+,0,5,filled,,2026-06-29
+1242,2026-08-26,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-10-21
+1243,2026-08-14,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-09-14
+1244,2026-04-17,Commercial,e-referral,community,18-44,0,5,filled,,2026-05-13
+1245,2026-01-29,Medicare,e-referral,community,65+,0,5,filled,,2026-02-10
+1246,2026-07-25,Commercial,fax,community,45-64,1,5,filled,,2026-08-19
+1247,2026-04-28,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-06-01
+1248,2026-02-04,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-05
+1249,2026-05-20,Medicare,fax,academic,65+,0,4,lost,Switched therapy,2026-06-26
+1250,2026-01-19,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-02-16
+1251,2026-04-16,Medicare,e-referral,community,65+,0,5,filled,,2026-05-12
+1252,2026-07-22,Medicare,e-referral,academic,65+,0,1,lost,Patient unreachable,2026-08-03
+1253,2026-05-12,Medicare,fax,community,65+,0,5,filled,,2026-06-06
+1254,2026-02-02,Commercial,fax,academic,18-44,1,5,filled,,2026-02-26
+1255,2026-07-07,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-07-23
+1256,2026-08-19,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-09-12
+1257,2026-06-08,Medicaid,e-referral,academic,45-64,0,1,lost,Missing insurance details,2026-06-15
+1258,2026-04-20,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-30
+1259,2026-08-28,Medicaid,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-09-30
+1260,2026-06-18,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-07-19
+1261,2026-02-07,Medicare,fax,academic,65+,0,5,filled,,2026-03-14
+1262,2026-05-21,Medicaid,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-06-28
+1263,2026-03-24,Medicaid,e-referral,academic,45-64,0,2,lost,Missing clinical documents,2026-04-28
+1264,2026-04-01,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-05-21
+1265,2026-08-24,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-10-06
+1266,2026-07-21,Commercial,e-referral,academic,18-44,0,5,filled,,2026-08-08
+1267,2026-03-13,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-06
+1268,2026-02-18,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-03-31
+1269,2026-06-02,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-07-03
+1270,2026-04-07,Medicare,fax,academic,65+,0,5,filled,,2026-04-24
+1271,2026-02-27,Commercial,fax,academic,18-44,1,5,filled,,2026-03-29
+1272,2026-01-21,Medicare,fax,academic,65+,0,5,filled,,2026-02-10
+1273,2026-08-25,Medicaid,e-referral,community,45-64,0,5,filled,,2026-09-16
+1274,2026-08-16,Commercial,fax,community,18-44,0,5,filled,,2026-09-10
+1275,2026-03-28,Commercial,e-referral,community,18-44,0,4,lost,Switched therapy,2026-05-03
+1276,2026-04-29,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-05-23
+1277,2026-03-15,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-03-24
+1278,2026-04-10,Medicare,e-referral,community,65+,0,5,filled,,2026-05-09
+1279,2026-03-02,Commercial,e-referral,community,45-64,1,1,lost,Patient unreachable,2026-04-03
+1280,2026-06-13,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-04
+1281,2026-01-25,Medicare,e-referral,community,65+,0,5,filled,,2026-02-10
+1282,2026-07-27,Commercial,e-referral,academic,18-44,1,5,filled,,2026-09-04
+1283,2026-04-20,Commercial,fax,community,45-64,0,5,filled,,2026-05-10
+1284,2026-01-23,Commercial,fax,community,45-64,0,5,filled,,2026-02-19
+1285,2026-08-09,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-09-28
+1286,2026-05-17,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-12
+1287,2026-01-03,Commercial,e-referral,academic,18-44,0,5,filled,,2026-01-27
+1288,2026-02-24,Commercial,fax,community,45-64,0,2,lost,Prescriber did not respond,2026-03-10
+1289,2026-07-05,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-04
+1290,2026-07-22,Commercial,e-referral,academic,18-44,0,5,filled,,2026-08-19
+1291,2026-08-01,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-08-30
+1292,2026-06-15,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-07-09
+1293,2026-06-03,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-07-10
+1294,2026-02-03,Commercial,e-referral,academic,45-64,1,3,lost,Appeal not filed,2026-02-22
+1295,2026-01-05,Commercial,fax,community,45-64,1,4,lost,Patient declined therapy,2026-02-25
+1296,2026-04-29,Commercial,fax,community,45-64,1,5,filled,,2026-05-22
+1297,2026-04-05,Commercial,e-referral,academic,45-64,0,5,filled,,2026-04-29
+1298,2026-02-09,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-03-05
+1299,2026-03-24,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-04-25
+1300,2026-04-17,Medicaid,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-06-09
+1301,2026-07-18,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-08-09
+1302,2026-07-08,Commercial,e-referral,academic,18-44,1,5,filled,,2026-07-28
+1303,2026-03-11,Commercial,fax,academic,45-64,1,5,filled,,2026-04-03
+1304,2026-01-04,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-11
+1305,2026-01-24,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-02-22
+1306,2026-06-06,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-01
+1307,2026-06-15,Medicaid,e-referral,community,18-44,0,5,filled,,2026-07-17
+1308,2026-02-16,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-02-28
+1309,2026-03-17,Medicaid,fax,community,18-44,0,5,filled,,2026-05-13
+1310,2026-08-15,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-09-15
+1311,2026-08-16,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-10-04
+1312,2026-01-17,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-10
+1313,2026-06-25,Commercial,e-referral,community,18-44,0,5,filled,,2026-07-24
+1314,2026-07-16,Medicare,fax,community,65+,0,5,filled,,2026-08-16
+1315,2026-03-01,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-03-19
+1316,2026-02-18,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-03-15
+1317,2026-06-14,Commercial,fax,community,18-44,1,3,lost,Prior auth denied,2026-07-12
+1318,2026-01-17,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-01-31
+1319,2026-04-13,Medicare,e-referral,community,65+,0,5,filled,,2026-05-22
+1320,2026-06-13,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-07-09
+1321,2026-05-28,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-18
+1322,2026-05-30,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-06-25
+1323,2026-01-27,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-03-09
+1324,2026-03-30,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-05-16
+1325,2026-03-30,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-22
+1326,2026-01-26,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-21
+1327,2026-08-09,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-08-23
+1328,2026-05-28,Medicare,fax,academic,65+,0,5,filled,,2026-06-25
+1329,2026-03-13,Commercial,e-referral,community,45-64,0,4,lost,Patient declined therapy,2026-04-30
+1330,2026-03-12,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-04-09
+1331,2026-02-02,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-03-03
+1332,2026-08-06,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-09-04
+1333,2026-07-04,Medicare,e-referral,community,65+,0,1,lost,Missing insurance details,2026-08-03
+1334,2026-02-16,Commercial,fax,academic,45-64,1,5,filled,,2026-03-24
+1335,2026-04-30,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-22
+1336,2026-05-18,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-04
+1337,2026-06-21,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-19
+1338,2026-02-15,Commercial,fax,academic,45-64,0,5,filled,,2026-03-19
+1339,2026-03-15,Medicare,fax,community,65+,0,5,filled,,2026-03-30
+1340,2026-08-07,Commercial,fax,community,18-44,1,5,filled,,2026-09-02
+1341,2026-05-28,Commercial,fax,community,45-64,1,5,filled,,2026-06-21
+1342,2026-07-25,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-16
+1343,2026-05-21,Commercial,fax,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-07-15
+1344,2026-03-05,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-28
+1345,2026-04-22,Medicaid,fax,academic,45-64,0,5,filled,,2026-06-14
+1346,2026-06-01,Commercial,e-referral,academic,45-64,1,3,lost,Appeal not filed,2026-07-13
+1347,2026-03-26,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-20
+1348,2026-01-25,Medicare,fax,community,65+,0,5,filled,,2026-02-21
+1349,2026-03-12,Commercial,e-referral,academic,18-44,0,5,filled,,2026-04-12
+1350,2026-02-17,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-03-25
+1351,2026-03-18,Medicare,fax,community,65+,0,5,filled,,2026-04-15
+1352,2026-04-16,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-30
+1353,2026-01-21,Commercial,fax,academic,18-44,0,3,lost,Prior auth denied,2026-03-11
+1354,2026-01-23,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-07
+1355,2026-08-19,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-09-26
+1356,2026-08-18,Commercial,e-referral,academic,18-44,1,5,filled,,2026-09-07
+1357,2026-01-30,Commercial,e-referral,community,18-44,0,5,filled,,2026-02-10
+1358,2026-01-24,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-03-05
+1359,2026-03-03,Commercial,e-referral,academic,18-44,0,2,lost,Prescriber did not respond,2026-03-25
+1360,2026-03-31,Medicaid,e-referral,community,18-44,0,5,filled,,2026-04-27
+1361,2026-02-14,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-16
+1362,2026-03-14,Commercial,e-referral,academic,45-64,1,3,lost,Appeal not filed,2026-04-03
+1363,2026-02-17,Medicare,fax,academic,65+,0,5,filled,,2026-03-08
+1364,2026-05-11,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-06-14
+1365,2026-02-06,Commercial,fax,academic,45-64,1,5,filled,,2026-02-21
+1366,2026-04-02,Commercial,e-referral,community,18-44,1,1,lost,Patient unreachable,2026-04-10
+1367,2026-02-28,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-03-14
+1368,2026-08-30,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-09-15
+1369,2026-01-11,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-02-14
+1370,2026-07-15,Medicare,fax,community,65+,0,5,filled,,2026-08-27
+1371,2026-04-09,Medicare,fax,community,65+,0,5,filled,,2026-05-04
+1372,2026-03-23,Medicaid,e-referral,academic,18-44,0,2,lost,Prescriber did not respond,2026-04-19
+1373,2026-05-28,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-07-02
+1374,2026-03-01,Commercial,fax,community,45-64,1,5,filled,,2026-03-24
+1375,2026-07-05,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-07-31
+1376,2026-03-19,Medicare,fax,community,65+,0,5,filled,,2026-04-12
+1377,2026-08-02,Commercial,fax,community,18-44,1,5,filled,,2026-08-30
+1378,2026-08-22,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-09-19
+1379,2026-01-07,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-02-06
+1380,2026-05-09,Commercial,e-referral,community,18-44,0,5,filled,,2026-05-31
+1381,2026-06-15,Commercial,fax,community,18-44,1,5,filled,,2026-07-16
+1382,2026-06-09,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-06
+1383,2026-04-24,Commercial,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-05-27
+1384,2026-04-18,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-08
+1385,2026-03-04,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-24
+1386,2026-07-29,Medicare,e-referral,community,65+,0,5,filled,,2026-08-29
+1387,2026-05-18,Commercial,fax,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-06-22
+1388,2026-05-06,Medicare,e-referral,community,65+,0,5,filled,,2026-05-22
+1389,2026-06-29,Medicaid,fax,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-08-28
+1390,2026-03-22,Medicaid,e-referral,academic,45-64,0,1,lost,Patient unreachable,2026-04-09
+1391,2026-02-10,Medicare,e-referral,community,65+,0,5,filled,,2026-03-06
+1392,2026-07-16,Commercial,e-referral,academic,18-44,0,5,filled,,2026-07-31
+1393,2026-04-22,Medicaid,e-referral,community,45-64,0,4,lost,Patient declined therapy,2026-07-06
+1394,2026-04-06,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-25
+1395,2026-06-27,Medicaid,fax,community,18-44,0,5,filled,,2026-07-30
+1396,2026-01-18,Medicare,e-referral,community,65+,0,1,lost,Missing insurance details,2026-02-27
+1397,2026-08-11,Commercial,fax,community,45-64,0,5,filled,,2026-09-03
+1398,2026-08-17,Medicaid,fax,community,45-64,0,5,filled,,2026-09-18
+1399,2026-01-20,Medicaid,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-02-11
+1400,2026-06-13,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-10
+1401,2026-03-23,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-04-10
+1402,2026-08-22,Medicare,e-referral,community,65+,0,5,filled,,2026-09-15
+1403,2026-05-27,Medicare,e-referral,community,65+,0,5,filled,,2026-06-24
+1404,2026-04-02,Medicaid,e-referral,community,45-64,0,5,filled,,2026-06-10
+1405,2026-08-20,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-09-20
+1406,2026-03-29,Commercial,fax,community,18-44,0,3,lost,Appeal not filed,2026-04-22
+1407,2026-03-03,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-04-27
+1408,2026-02-27,Commercial,fax,community,45-64,0,5,filled,,2026-04-06
+1409,2026-06-04,Medicare,e-referral,community,65+,0,5,filled,,2026-07-05
+1410,2026-01-25,Commercial,fax,academic,45-64,0,5,filled,,2026-03-05
+1411,2026-03-02,Commercial,fax,academic,45-64,1,5,filled,,2026-03-31
+1412,2026-01-04,Medicare,e-referral,community,65+,0,5,filled,,2026-02-03
+1413,2026-05-24,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-11
+1414,2026-04-09,Commercial,e-referral,community,18-44,0,5,filled,,2026-04-26
+1415,2026-05-08,Commercial,e-referral,community,18-44,0,5,filled,,2026-06-09
+1416,2026-07-30,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-10
+1417,2026-08-21,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-10-16
+1418,2026-03-13,Commercial,fax,academic,45-64,0,5,filled,,2026-04-04
+1419,2026-07-27,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-14
+1420,2026-01-10,Medicaid,e-referral,academic,18-44,0,1,lost,Missing insurance details,2026-02-01
+1421,2026-05-30,Commercial,e-referral,community,18-44,1,1,lost,Missing insurance details,2026-06-09
+1422,2026-07-13,Commercial,fax,academic,45-64,0,5,filled,,2026-08-15
+1423,2026-04-13,Commercial,e-referral,academic,18-44,1,5,filled,,2026-05-07
+1424,2026-06-14,Medicare,e-referral,community,65+,0,5,filled,,2026-06-30
+1425,2026-05-21,Medicaid,fax,community,18-44,0,1,lost,Missing insurance details,2026-06-08
+1426,2026-04-23,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-04
+1427,2026-06-02,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-17
+1428,2026-02-13,Commercial,e-referral,academic,18-44,1,2,lost,Missing clinical documents,2026-03-28
+1429,2026-01-11,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-10
+1430,2026-07-26,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-08-25
+1431,2026-06-15,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-08-08
+1432,2026-08-26,Commercial,e-referral,academic,18-44,0,5,filled,,2026-09-15
+1433,2026-01-02,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-01-31
+1434,2026-05-17,Commercial,fax,community,18-44,0,3,lost,Appeal not filed,2026-07-04
+1435,2026-05-06,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-06-16
+1436,2026-03-29,Commercial,e-referral,academic,18-44,1,5,filled,,2026-04-20
+1437,2026-07-24,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-08-21
+1438,2026-05-15,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-07-06
+1439,2026-05-30,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-07-07
+1440,2026-08-25,Medicare,fax,academic,65+,0,5,filled,,2026-09-13
+1441,2026-03-07,Commercial,fax,academic,18-44,0,5,filled,,2026-03-29
+1442,2026-04-22,Commercial,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-05-31
+1443,2026-02-28,Commercial,fax,academic,18-44,1,2,lost,Missing clinical documents,2026-03-23
+1444,2026-04-05,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-05-03
+1445,2026-01-17,Commercial,e-referral,community,18-44,0,5,filled,,2026-02-06
+1446,2026-05-04,Medicaid,fax,academic,45-64,0,3,lost,Prior auth denied,2026-06-05
+1447,2026-08-08,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-09-19
+1448,2026-02-25,Medicare,e-referral,community,65+,0,5,filled,,2026-03-23
+1449,2026-01-15,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-22
+1450,2026-04-12,Medicare,e-referral,community,65+,0,5,filled,,2026-05-16
+1451,2026-05-10,Medicare,e-referral,community,65+,0,5,filled,,2026-05-24
+1452,2026-02-14,Commercial,e-referral,community,45-64,0,5,filled,,2026-03-23
+1453,2026-06-03,Commercial,fax,community,18-44,0,4,lost,Switched therapy,2026-07-13
+1454,2026-02-25,Commercial,fax,academic,45-64,1,5,filled,,2026-04-04
+1455,2026-04-27,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-06-03
+1456,2026-07-18,Medicare,fax,community,65+,0,5,filled,,2026-08-16
+1457,2026-01-18,Medicaid,fax,community,45-64,0,5,filled,,2026-03-07
+1458,2026-05-17,Commercial,e-referral,community,18-44,0,5,filled,,2026-06-12
+1459,2026-03-13,Commercial,e-referral,academic,18-44,1,3,lost,Appeal not filed,2026-04-17
+1460,2026-06-19,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-08-10
+1461,2026-02-02,Medicare,e-referral,community,65+,0,5,filled,,2026-03-04
+1462,2026-08-03,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-08-25
+1463,2026-05-13,Medicaid,fax,academic,45-64,0,5,filled,,2026-06-26
+1464,2026-04-04,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-04-25
+1465,2026-08-03,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-25
+1466,2026-01-31,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-13
+1467,2026-07-18,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-08-05
+1468,2026-05-04,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-06-01
+1469,2026-08-02,Medicaid,fax,academic,45-64,0,2,lost,Prescriber did not respond,2026-08-26
+1470,2026-03-08,Medicare,e-referral,community,65+,0,5,filled,,2026-03-31
+1471,2026-07-18,Medicare,e-referral,academic,65+,0,1,lost,Patient unreachable,2026-08-08
+1472,2026-03-13,Commercial,fax,community,45-64,1,1,lost,Patient unreachable,2026-04-25
+1473,2026-07-14,Commercial,fax,academic,45-64,0,1,lost,Patient unreachable,2026-08-05
+1474,2026-05-03,Commercial,fax,community,45-64,1,5,filled,,2026-05-20
+1475,2026-01-16,Medicare,fax,academic,65+,0,5,filled,,2026-02-02
+1476,2026-07-26,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-09-07
+1477,2026-05-28,Commercial,e-referral,academic,18-44,0,5,filled,,2026-06-13
+1478,2026-01-20,Commercial,fax,community,18-44,1,5,filled,,2026-02-12
+1479,2026-05-26,Commercial,fax,academic,18-44,0,3,lost,Appeal not filed,2026-06-16
+1480,2026-03-20,Medicare,fax,academic,65+,0,5,filled,,2026-04-12
+1481,2026-05-01,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-05-22
+1482,2026-02-04,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-16
+1483,2026-04-20,Commercial,fax,community,18-44,1,3,lost,Prior auth denied,2026-05-20
+1484,2026-07-24,Commercial,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-08-10
+1485,2026-05-13,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-06-07
+1486,2026-08-07,Commercial,e-referral,academic,45-64,0,4,lost,Switched therapy,2026-09-15
+1487,2026-03-28,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-20
+1488,2026-05-28,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-07-15
+1489,2026-07-22,Medicare,e-referral,academic,65+,0,1,lost,Patient unreachable,2026-08-05
+1490,2026-07-23,Medicare,fax,academic,65+,0,5,filled,,2026-08-07
+1491,2026-04-20,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-05-21
+1492,2026-02-26,Medicare,e-referral,community,65+,0,5,filled,,2026-03-27
+1493,2026-04-28,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-05-21
+1494,2026-04-07,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-09
+1495,2026-08-10,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-17
+1496,2026-08-03,Commercial,e-referral,community,18-44,0,5,filled,,2026-08-30
+1497,2026-04-01,Commercial,fax,community,45-64,1,5,filled,,2026-05-01
+1498,2026-05-10,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-08
+1499,2026-01-09,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-02-13
+1500,2026-01-21,Commercial,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-02-10
+1501,2026-06-21,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-07-17
+1502,2026-03-29,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-04-03
+1503,2026-02-16,Commercial,fax,academic,18-44,1,5,filled,,2026-03-01
+1504,2026-03-20,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-13
+1505,2026-07-20,Medicaid,fax,academic,18-44,0,2,lost,Missing clinical documents,2026-08-28
+1506,2026-05-03,Medicaid,e-referral,academic,45-64,0,2,lost,Missing clinical documents,2026-05-22
+1507,2026-01-21,Commercial,fax,community,45-64,1,5,filled,,2026-03-08
+1508,2026-05-22,Medicaid,fax,community,18-44,0,1,lost,Patient unreachable,2026-06-28
+1509,2026-02-25,Medicaid,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-04-12
+1510,2026-01-17,Medicare,fax,academic,65+,0,5,filled,,2026-02-18
+1511,2026-03-22,Commercial,e-referral,academic,18-44,1,5,filled,,2026-04-07
+1512,2026-01-13,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-03-02
+1513,2026-06-02,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-06-24
+1514,2026-06-26,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-08-01
+1515,2026-06-12,Medicare,e-referral,academic,65+,0,5,filled,,2026-07-09
+1516,2026-01-03,Medicare,fax,academic,65+,0,5,filled,,2026-01-30
+1517,2026-03-10,Commercial,e-referral,community,45-64,0,5,filled,,2026-04-09
+1518,2026-02-07,Commercial,fax,academic,18-44,0,1,lost,Missing insurance details,2026-02-26
+1519,2026-04-18,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-08
+1520,2026-03-26,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-05-14
+1521,2026-04-10,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-05-24
+1522,2026-08-01,Medicare,e-referral,community,65+,0,5,filled,,2026-08-25
+1523,2026-07-06,Medicare,fax,academic,65+,0,5,filled,,2026-07-25
+1524,2026-04-15,Commercial,e-referral,community,18-44,0,4,lost,Patient declined therapy,2026-05-12
+1525,2026-04-08,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-05-21
+1526,2026-07-06,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-26
+1527,2026-03-30,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-01
+1528,2026-03-24,Commercial,e-referral,academic,18-44,1,5,filled,,2026-04-17
+1529,2026-04-14,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-09
+1530,2026-06-13,Medicare,e-referral,community,65+,0,5,filled,,2026-07-06
+1531,2026-07-23,Commercial,fax,academic,18-44,1,5,filled,,2026-08-12
+1532,2026-08-17,Commercial,e-referral,community,18-44,0,5,filled,,2026-09-12
+1533,2026-07-30,Commercial,e-referral,community,18-44,0,1,lost,Patient unreachable,2026-08-26
+1534,2026-08-14,Commercial,e-referral,academic,18-44,0,5,filled,,2026-09-07
+1535,2026-06-14,Commercial,e-referral,community,45-64,1,3,lost,Appeal not filed,2026-07-04
+1536,2026-05-10,Medicare,e-referral,community,65+,0,5,filled,,2026-06-03
+1537,2026-06-14,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-07
+1538,2026-07-24,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-08-22
+1539,2026-07-16,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-04
+1540,2026-05-17,Commercial,fax,community,45-64,1,5,filled,,2026-06-17
+1541,2026-07-11,Medicare,fax,community,65+,0,5,filled,,2026-08-09
+1542,2026-03-18,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-04-18
+1543,2026-04-06,Commercial,e-referral,academic,45-64,0,5,filled,,2026-05-05
+1544,2026-05-06,Commercial,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-06-20
+1545,2026-07-22,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-09-01
+1546,2026-01-22,Commercial,e-referral,community,18-44,1,1,lost,Patient unreachable,2026-02-06
+1547,2026-08-22,Commercial,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-09-10
+1548,2026-07-29,Commercial,e-referral,academic,45-64,1,5,filled,,2026-08-27
+1549,2026-06-21,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-07-23
+1550,2026-02-12,Commercial,e-referral,community,18-44,0,4,lost,Patient declined therapy,2026-03-31
+1551,2026-06-29,Medicaid,fax,community,45-64,0,5,filled,,2026-08-10
+1552,2026-05-22,Commercial,fax,academic,18-44,1,5,filled,,2026-06-16
+1553,2026-03-08,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-21
+1554,2026-01-12,Medicaid,e-referral,community,45-64,0,5,filled,,2026-02-05
+1555,2026-02-07,Medicare,e-referral,community,65+,0,5,filled,,2026-03-01
+1556,2026-03-18,Medicare,e-referral,community,65+,0,5,filled,,2026-04-13
+1557,2026-01-30,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-15
+1558,2026-01-18,Commercial,e-referral,community,45-64,0,5,filled,,2026-02-18
+1559,2026-04-05,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-09
+1560,2026-08-13,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-13
+1561,2026-04-16,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-05-21
+1562,2026-05-23,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-20
+1563,2026-03-25,Medicaid,e-referral,community,45-64,0,1,lost,Missing insurance details,2026-04-20
+1564,2026-03-01,Medicare,fax,academic,65+,0,5,filled,,2026-03-25
+1565,2026-01-01,Commercial,fax,academic,45-64,1,5,filled,,2026-02-05
+1566,2026-07-03,Commercial,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-07-30
+1567,2026-05-25,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-07-08
+1568,2026-05-16,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-06
+1569,2026-06-02,Medicaid,fax,academic,45-64,0,5,filled,,2026-07-15
+1570,2026-05-22,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-06-12
+1571,2026-06-07,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-07-21
+1572,2026-06-03,Commercial,e-referral,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-06-25
+1573,2026-03-07,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-04-11
+1574,2026-01-08,Commercial,fax,academic,45-64,1,2,lost,Missing clinical documents,2026-01-23
+1575,2026-04-17,Commercial,fax,community,45-64,0,1,lost,Missing insurance details,2026-05-21
+1576,2026-05-04,Medicare,e-referral,community,65+,0,5,filled,,2026-05-27
+1577,2026-01-05,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-01-28
+1578,2026-04-03,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-30
+1579,2026-04-12,Commercial,e-referral,academic,18-44,0,5,filled,,2026-04-29
+1580,2026-06-14,Medicare,e-referral,community,65+,0,5,filled,,2026-07-07
+1581,2026-08-05,Commercial,e-referral,academic,45-64,1,1,lost,Missing insurance details,2026-08-12
+1582,2026-02-28,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-03-29
+1583,2026-06-03,Commercial,e-referral,community,45-64,1,3,lost,Appeal not filed,2026-07-03
+1584,2026-02-03,Medicare,e-referral,community,65+,0,5,filled,,2026-02-22
+1585,2026-03-20,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-13
+1586,2026-02-27,Commercial,e-referral,academic,18-44,0,5,filled,,2026-03-15
+1587,2026-06-27,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-27
+1588,2026-06-23,Medicaid,fax,community,18-44,0,5,filled,,2026-07-22
+1589,2026-05-16,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-06-06
+1590,2026-03-24,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-05-05
+1591,2026-07-19,Commercial,fax,community,45-64,1,5,filled,,2026-08-10
+1592,2026-01-14,Commercial,fax,community,45-64,0,5,filled,,2026-02-14
+1593,2026-06-25,Medicaid,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-08-15
+1594,2026-07-24,Commercial,fax,community,18-44,1,5,filled,,2026-08-27
+1595,2026-07-29,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-26
+1596,2026-02-08,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-03-08
+1597,2026-04-06,Commercial,e-referral,community,18-44,1,5,filled,,2026-04-28
+1598,2026-06-06,Medicaid,e-referral,academic,45-64,0,1,lost,Missing insurance details,2026-07-01
+1599,2026-03-01,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-03-11
+1600,2026-08-12,Commercial,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-09-11
+1601,2026-04-02,Medicare,fax,community,65+,0,5,filled,,2026-04-28
+1602,2026-08-06,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-08-29
+1603,2026-05-02,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-06-18
+1604,2026-02-10,Commercial,e-referral,community,18-44,0,5,filled,,2026-03-11
+1605,2026-04-13,Commercial,fax,academic,18-44,1,3,lost,Prior auth denied,2026-05-08
+1606,2026-04-08,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-05-08
+1607,2026-03-19,Commercial,fax,community,45-64,1,2,lost,Prescriber did not respond,2026-04-12
+1608,2026-07-14,Commercial,e-referral,community,45-64,1,5,filled,,2026-08-02
+1609,2026-01-27,Medicare,fax,community,65+,0,5,filled,,2026-02-20
+1610,2026-05-21,Medicare,fax,community,65+,0,5,filled,,2026-06-17
+1611,2026-01-21,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-20
+1612,2026-05-14,Medicare,fax,community,65+,0,5,filled,,2026-06-07
+1613,2026-06-18,Commercial,fax,academic,18-44,1,5,filled,,2026-08-04
+1614,2026-02-02,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-23
+1615,2026-03-19,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-04-04
+1616,2026-01-09,Commercial,e-referral,academic,18-44,0,5,filled,,2026-02-05
+1617,2026-07-28,Commercial,fax,community,18-44,0,2,lost,Prescriber did not respond,2026-08-12
+1618,2026-01-12,Commercial,e-referral,academic,18-44,1,3,lost,Appeal not filed,2026-02-18
+1619,2026-02-10,Medicaid,e-referral,community,18-44,0,5,filled,,2026-03-02
+1620,2026-01-18,Commercial,e-referral,academic,45-64,1,5,filled,,2026-02-09
+1621,2026-06-08,Commercial,e-referral,academic,45-64,1,4,lost,Patient declined therapy,2026-07-12
+1622,2026-02-12,Commercial,e-referral,community,45-64,1,2,lost,Prescriber did not respond,2026-03-13
+1623,2026-01-21,Medicaid,e-referral,community,18-44,0,5,filled,,2026-02-14
+1624,2026-07-18,Medicaid,e-referral,community,45-64,0,5,filled,,2026-08-19
+1625,2026-07-15,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-08-18
+1626,2026-08-02,Medicaid,e-referral,community,45-64,0,5,filled,,2026-09-08
+1627,2026-06-29,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-07-11
+1628,2026-04-03,Commercial,fax,community,18-44,0,5,filled,,2026-04-26
+1629,2026-03-02,Medicaid,fax,community,45-64,0,2,lost,Prescriber did not respond,2026-04-04
+1630,2026-08-24,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-10-09
+1631,2026-01-24,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-01
+1632,2026-02-28,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-24
+1633,2026-08-29,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-10-10
+1634,2026-02-02,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-02-27
+1635,2026-07-17,Commercial,e-referral,community,45-64,0,2,lost,Prescriber did not respond,2026-08-13
+1636,2026-04-07,Medicare,e-referral,community,65+,0,5,filled,,2026-05-07
+1637,2026-08-16,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-09-07
+1638,2026-01-18,Commercial,fax,community,45-64,0,2,lost,Missing clinical documents,2026-02-02
+1639,2026-05-04,Medicare,e-referral,community,65+,0,5,filled,,2026-05-27
+1640,2026-03-12,Medicare,e-referral,community,65+,0,5,filled,,2026-03-27
+1641,2026-01-27,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-21
+1642,2026-08-24,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-10-14
+1643,2026-05-08,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-13
+1644,2026-08-15,Medicaid,e-referral,community,18-44,0,5,filled,,2026-09-04
+1645,2026-05-06,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-05-28
+1646,2026-04-27,Medicare,fax,academic,65+,0,2,lost,Missing clinical documents,2026-06-02
+1647,2026-02-11,Commercial,e-referral,academic,45-64,0,4,lost,Patient declined therapy,2026-03-21
+1648,2026-02-28,Medicare,e-referral,community,65+,0,5,filled,,2026-04-01
+1649,2026-02-23,Commercial,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-03-16
+1650,2026-04-20,Medicare,e-referral,community,65+,0,5,filled,,2026-05-04
+1651,2026-04-27,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-23
+1652,2026-06-23,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-07-23
+1653,2026-03-26,Commercial,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-04-14
+1654,2026-06-30,Commercial,e-referral,community,45-64,0,5,filled,,2026-08-09
+1655,2026-06-12,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-08
+1656,2026-07-29,Commercial,e-referral,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-09-06
+1657,2026-06-01,Commercial,fax,community,18-44,0,5,filled,,2026-07-13
+1658,2026-02-18,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-06
+1659,2026-05-16,Medicare,fax,academic,65+,0,5,filled,,2026-06-22
+1660,2026-08-24,Commercial,fax,community,18-44,1,5,filled,,2026-09-20
+1661,2026-08-28,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-10-06
+1662,2026-05-20,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-06-18
+1663,2026-08-30,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-10-24
+1664,2026-03-01,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-01
+1665,2026-04-29,Medicare,fax,academic,65+,0,5,filled,,2026-05-28
+1666,2026-06-23,Commercial,e-referral,community,18-44,0,3,lost,Appeal not filed,2026-07-29
+1667,2026-06-18,Medicaid,fax,academic,45-64,0,5,filled,,2026-07-27
+1668,2026-05-22,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-07-02
+1669,2026-03-14,Commercial,e-referral,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-04-03
+1670,2026-02-08,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-03-15
+1671,2026-05-22,Medicare,e-referral,community,65+,0,4,lost,Switched therapy,2026-06-26
+1672,2026-03-14,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-04-11
+1673,2026-07-16,Commercial,fax,community,45-64,1,5,filled,,2026-08-14
+1674,2026-04-07,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-04-27
+1675,2026-04-29,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-18
+1676,2026-02-19,Commercial,e-referral,community,18-44,0,4,lost,Patient declined therapy,2026-03-19
+1677,2026-01-15,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-10
+1678,2026-05-21,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-09
+1679,2026-06-30,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-07-30
+1680,2026-04-29,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-15
+1681,2026-06-07,Commercial,fax,academic,18-44,1,4,lost,Patient declined therapy,2026-07-26
+1682,2026-01-07,Medicare,e-referral,community,65+,0,5,filled,,2026-01-31
+1683,2026-04-30,Medicaid,fax,community,18-44,0,5,filled,,2026-05-27
+1684,2026-06-07,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-07-02
+1685,2026-07-31,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-09-02
+1686,2026-01-14,Commercial,e-referral,academic,45-64,1,5,filled,,2026-02-08
+1687,2026-01-04,Commercial,fax,community,18-44,1,1,lost,Patient unreachable,2026-02-23
+1688,2026-08-11,Commercial,fax,academic,45-64,0,2,lost,Prescriber did not respond,2026-08-30
+1689,2026-02-12,Commercial,e-referral,academic,45-64,0,5,filled,,2026-03-22
+1690,2026-07-22,Commercial,fax,academic,18-44,0,5,filled,,2026-08-27
+1691,2026-06-18,Commercial,fax,academic,45-64,1,5,filled,,2026-07-20
+1692,2026-03-09,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-24
+1693,2026-04-06,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-10
+1694,2026-02-20,Commercial,fax,community,45-64,0,5,filled,,2026-03-28
+1695,2026-07-22,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-08-27
+1696,2026-04-25,Medicare,fax,community,65+,0,5,filled,,2026-05-16
+1697,2026-08-02,Medicare,e-referral,community,65+,0,5,filled,,2026-08-25
+1698,2026-03-13,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-05-12
+1699,2026-05-29,Commercial,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-07-12
+1700,2026-08-16,Commercial,fax,academic,45-64,1,5,filled,,2026-09-24
+1701,2026-03-01,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-04-23
+1702,2026-06-12,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-07-18
+1703,2026-05-23,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-06-22
+1704,2026-08-07,Commercial,fax,community,18-44,1,5,filled,,2026-08-29
+1705,2026-05-09,Commercial,e-referral,academic,45-64,1,5,filled,,2026-05-31
+1706,2026-02-23,Medicaid,e-referral,community,18-44,0,5,filled,,2026-03-28
+1707,2026-04-25,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-06-06
+1708,2026-03-29,Commercial,fax,academic,45-64,1,5,filled,,2026-04-24
+1709,2026-03-30,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-02
+1710,2026-05-29,Medicare,fax,academic,65+,0,5,filled,,2026-07-09
+1711,2026-04-28,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-06-07
+1712,2026-02-23,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-03-19
+1713,2026-01-03,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-01-31
+1714,2026-01-22,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-02-26
+1715,2026-04-19,Commercial,fax,community,18-44,1,5,filled,,2026-05-07
+1716,2026-04-28,Commercial,fax,community,18-44,1,5,filled,,2026-05-25
+1717,2026-08-17,Medicare,e-referral,community,65+,0,5,filled,,2026-09-18
+1718,2026-08-27,Commercial,e-referral,community,45-64,1,5,filled,,2026-10-03
+1719,2026-02-22,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-23
+1720,2026-07-08,Medicaid,e-referral,academic,18-44,0,1,lost,Missing insurance details,2026-07-21
+1721,2026-08-02,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-09-03
+1722,2026-07-29,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-08-29
+1723,2026-02-22,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-03-23
+1724,2026-07-29,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-08-30
+1725,2026-06-04,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-25
+1726,2026-02-09,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-03-11
+1727,2026-05-06,Medicaid,e-referral,community,45-64,0,2,lost,Prescriber did not respond,2026-05-30
+1728,2026-05-03,Medicare,fax,academic,65+,0,5,filled,,2026-05-28
+1729,2026-05-07,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-30
+1730,2026-08-07,Commercial,fax,academic,18-44,0,5,filled,,2026-09-04
+1731,2026-06-04,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-10
+1732,2026-04-14,Commercial,e-referral,community,18-44,0,5,filled,,2026-05-12
+1733,2026-08-06,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-09-19
+1734,2026-02-24,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-29
+1735,2026-03-03,Medicare,fax,community,65+,0,5,filled,,2026-03-20
+1736,2026-01-28,Medicare,e-referral,community,65+,0,5,filled,,2026-02-20
+1737,2026-06-29,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-13
+1738,2026-07-01,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-08-12
+1739,2026-06-23,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-07-15
+1740,2026-05-14,Commercial,fax,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-07-05
+1741,2026-03-25,Medicare,fax,academic,65+,0,5,filled,,2026-04-17
+1742,2026-07-28,Medicaid,fax,community,45-64,0,2,lost,Prescriber did not respond,2026-08-28
+1743,2026-02-01,Commercial,e-referral,academic,45-64,0,4,lost,Patient declined therapy,2026-03-08
+1744,2026-02-13,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-04-18
+1745,2026-07-30,Commercial,fax,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-09-09
+1746,2026-07-08,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-07-31
+1747,2026-03-31,Commercial,fax,community,18-44,1,5,filled,,2026-04-30
+1748,2026-04-17,Medicaid,e-referral,community,18-44,0,1,lost,Patient unreachable,2026-05-10
+1749,2026-07-06,Commercial,fax,community,18-44,0,1,lost,Missing insurance details,2026-08-18
+1750,2026-01-19,Medicaid,fax,community,45-64,0,1,lost,Missing insurance details,2026-02-09
+1751,2026-04-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-27
+1752,2026-02-17,Commercial,fax,academic,45-64,0,3,lost,Prior auth denied,2026-03-24
+1753,2026-05-21,Medicaid,e-referral,academic,18-44,0,1,lost,Missing insurance details,2026-06-06
+1754,2026-04-16,Medicare,fax,academic,65+,0,5,filled,,2026-05-16
+1755,2026-07-16,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-17
+1756,2026-01-10,Medicare,fax,community,65+,0,5,filled,,2026-02-13
+1757,2026-05-02,Commercial,fax,community,45-64,1,5,filled,,2026-05-28
+1758,2026-08-24,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-09-14
+1759,2026-04-06,Commercial,fax,community,18-44,0,1,lost,Patient unreachable,2026-04-10
+1760,2026-07-18,Medicare,fax,community,65+,0,5,filled,,2026-08-08
+1761,2026-07-24,Commercial,fax,community,18-44,1,5,filled,,2026-08-15
+1762,2026-08-02,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-09-21
+1763,2026-04-25,Commercial,e-referral,academic,18-44,1,5,filled,,2026-05-14
+1764,2026-04-23,Commercial,e-referral,academic,45-64,1,4,lost,Patient declined therapy,2026-05-28
+1765,2026-05-06,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-03
+1766,2026-02-22,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-04-28
+1767,2026-01-06,Medicaid,fax,community,45-64,0,5,filled,,2026-01-31
+1768,2026-07-16,Commercial,e-referral,academic,45-64,0,5,filled,,2026-08-09
+1769,2026-03-01,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-26
+1770,2026-08-23,Medicaid,e-referral,community,45-64,0,5,filled,,2026-10-01
+1771,2026-02-07,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-03-18
+1772,2026-05-10,Commercial,fax,community,18-44,1,5,filled,,2026-05-31
+1773,2026-07-13,Medicare,e-referral,community,65+,0,5,filled,,2026-08-07
+1774,2026-08-29,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-09-18
+1775,2026-05-28,Medicare,fax,community,65+,0,5,filled,,2026-06-25
+1776,2026-04-24,Commercial,e-referral,community,18-44,0,5,filled,,2026-05-20
+1777,2026-05-09,Medicare,e-referral,community,65+,0,5,filled,,2026-06-06
+1778,2026-05-16,Commercial,e-referral,academic,18-44,1,5,filled,,2026-06-01
+1779,2026-01-01,Medicaid,e-referral,community,45-64,0,1,lost,Patient unreachable,2026-01-08
+1780,2026-08-14,Commercial,e-referral,community,18-44,0,5,filled,,2026-09-09
+1781,2026-06-13,Medicare,fax,academic,65+,0,5,filled,,2026-07-09
+1782,2026-07-16,Commercial,fax,community,45-64,0,5,filled,,2026-08-01
+1783,2026-06-05,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-07-15
+1784,2026-05-28,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-27
+1785,2026-08-21,Medicare,fax,academic,65+,0,5,filled,,2026-09-19
+1786,2026-02-04,Medicare,e-referral,community,65+,0,5,filled,,2026-03-03
+1787,2026-07-04,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-07-25
+1788,2026-02-01,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-02-20
+1789,2026-08-23,Commercial,fax,community,45-64,0,5,filled,,2026-09-22
+1790,2026-04-14,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-04-30
+1791,2026-07-16,Medicare,fax,academic,65+,0,5,filled,,2026-08-12
+1792,2026-04-01,Commercial,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-05-25
+1793,2026-06-13,Commercial,e-referral,community,18-44,0,5,filled,,2026-07-06
+1794,2026-02-15,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-03-08
+1795,2026-02-01,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-03-07
+1796,2026-04-10,Commercial,fax,academic,18-44,1,5,filled,,2026-05-12
+1797,2026-02-01,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-02-20
+1798,2026-03-29,Medicaid,e-referral,community,18-44,0,5,filled,,2026-05-05
+1799,2026-06-10,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-07-04
+1800,2026-08-15,Commercial,fax,academic,18-44,0,5,filled,,2026-09-27
+1801,2026-06-12,Commercial,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-07-11
+1802,2026-05-09,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-06-25
+1803,2026-05-02,Medicare,fax,community,65+,0,5,filled,,2026-05-27
+1804,2026-07-11,Medicare,e-referral,community,65+,0,5,filled,,2026-08-19
+1805,2026-01-02,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-01-20
+1806,2026-06-30,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-24
+1807,2026-01-25,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-03-01
+1808,2026-02-22,Commercial,e-referral,academic,45-64,1,5,filled,,2026-03-20
+1809,2026-01-24,Medicare,fax,community,65+,0,5,filled,,2026-02-14
+1810,2026-01-24,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-02-16
+1811,2026-05-06,Commercial,e-referral,community,18-44,1,2,lost,Missing clinical documents,2026-05-22
+1812,2026-01-04,Medicaid,e-referral,community,45-64,0,5,filled,,2026-02-04
+1813,2026-06-22,Commercial,fax,academic,45-64,1,1,lost,Patient unreachable,2026-07-22
+1814,2026-07-21,Medicaid,fax,community,18-44,0,5,filled,,2026-08-21
+1815,2026-04-03,Commercial,e-referral,academic,45-64,0,5,filled,,2026-04-19
+1816,2026-05-29,Medicaid,e-referral,community,45-64,0,5,filled,,2026-06-14
+1817,2026-07-01,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-23
+1818,2026-05-27,Medicaid,e-referral,community,45-64,0,5,filled,,2026-06-29
+1819,2026-01-19,Commercial,fax,community,45-64,0,5,filled,,2026-02-21
+1820,2026-07-11,Commercial,e-referral,academic,45-64,1,2,lost,Prescriber did not respond,2026-07-21
+1821,2026-04-09,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-05
+1822,2026-02-16,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-09
+1823,2026-04-03,Medicaid,e-referral,academic,45-64,0,1,lost,Patient unreachable,2026-04-14
+1824,2026-06-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-08
+1825,2026-08-30,Medicare,fax,community,65+,0,5,filled,,2026-09-25
+1826,2026-07-26,Commercial,e-referral,community,45-64,0,5,filled,,2026-08-20
+1827,2026-04-24,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-05-21
+1828,2026-06-03,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-06-30
+1829,2026-05-04,Commercial,fax,community,18-44,0,5,filled,,2026-05-26
+1830,2026-07-27,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-01
+1831,2026-04-21,Commercial,e-referral,academic,45-64,0,3,lost,Appeal not filed,2026-07-01
+1832,2026-02-04,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-20
+1833,2026-03-18,Commercial,e-referral,academic,45-64,1,1,lost,Patient unreachable,2026-04-26
+1834,2026-03-02,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-26
+1835,2026-04-15,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-05-07
+1836,2026-05-26,Commercial,fax,community,18-44,0,4,lost,Switched therapy,2026-07-01
+1837,2026-05-10,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-07-08
+1838,2026-06-24,Commercial,e-referral,academic,18-44,0,5,filled,,2026-07-11
+1839,2026-02-17,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-04-01
+1840,2026-03-04,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-26
+1841,2026-06-10,Commercial,fax,community,18-44,0,5,filled,,2026-07-11
+1842,2026-06-03,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-09-08
+1843,2026-07-23,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-08-22
+1844,2026-02-21,Medicaid,e-referral,community,18-44,0,5,filled,,2026-03-19
+1845,2026-04-24,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-05-29
+1846,2026-03-12,Commercial,fax,academic,18-44,1,5,filled,,2026-04-08
+1847,2026-02-01,Commercial,e-referral,community,18-44,0,5,filled,,2026-02-26
+1848,2026-07-08,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-09-04
+1849,2026-04-25,Commercial,e-referral,academic,18-44,0,5,filled,,2026-05-22
+1850,2026-05-31,Medicare,e-referral,community,65+,0,5,filled,,2026-06-25
+1851,2026-02-20,Medicare,e-referral,community,65+,0,5,filled,,2026-03-09
+1852,2026-02-01,Medicare,fax,community,65+,0,5,filled,,2026-03-05
+1853,2026-03-14,Commercial,e-referral,academic,18-44,1,1,lost,Patient unreachable,2026-03-26
+1854,2026-07-25,Commercial,fax,academic,45-64,0,2,lost,Prescriber did not respond,2026-08-09
+1855,2026-04-17,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-05-22
+1856,2026-06-24,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-18
+1857,2026-06-15,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-07-09
+1858,2026-08-29,Commercial,fax,academic,18-44,0,5,filled,,2026-09-21
+1859,2026-03-14,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-03-24
+1860,2026-08-14,Medicare,e-referral,community,65+,0,5,filled,,2026-09-06
+1861,2026-06-03,Commercial,e-referral,academic,18-44,0,5,filled,,2026-06-25
+1862,2026-06-06,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-07-16
+1863,2026-08-29,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-11-01
+1864,2026-07-22,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-08-14
+1865,2026-06-30,Commercial,fax,community,18-44,1,5,filled,,2026-07-17
+1866,2026-08-22,Commercial,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-09-29
+1867,2026-01-18,Medicare,e-referral,community,65+,0,5,filled,,2026-02-10
+1868,2026-03-06,Commercial,e-referral,academic,45-64,1,5,filled,,2026-03-28
+1869,2026-07-25,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-08-19
+1870,2026-04-19,Medicare,fax,community,65+,0,5,filled,,2026-05-13
+1871,2026-08-03,Commercial,fax,community,45-64,1,5,filled,,2026-09-04
+1872,2026-08-30,Commercial,e-referral,academic,18-44,1,5,filled,,2026-09-20
+1873,2026-04-25,Commercial,fax,community,45-64,1,5,filled,,2026-05-15
+1874,2026-04-18,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-05-23
+1875,2026-01-29,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-13
+1876,2026-08-11,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-09-10
+1877,2026-01-15,Commercial,e-referral,academic,45-64,1,5,filled,,2026-02-07
+1878,2026-02-06,Medicaid,e-referral,community,18-44,0,5,filled,,2026-02-18
+1879,2026-04-17,Medicare,fax,community,65+,0,5,filled,,2026-05-21
+1880,2026-04-29,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-27
+1881,2026-04-27,Commercial,fax,community,45-64,1,3,lost,Appeal not filed,2026-05-24
+1882,2026-05-31,Commercial,e-referral,community,45-64,0,5,filled,,2026-06-23
+1883,2026-08-11,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-09-04
+1884,2026-06-17,Commercial,fax,community,45-64,1,1,lost,Patient unreachable,2026-06-27
+1885,2026-07-29,Commercial,e-referral,community,45-64,0,1,lost,Patient unreachable,2026-08-15
+1886,2026-01-01,Commercial,e-referral,academic,18-44,1,5,filled,,2026-01-17
+1887,2026-04-29,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-06-01
+1888,2026-04-22,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-14
+1889,2026-04-05,Medicare,fax,academic,65+,0,5,filled,,2026-05-11
+1890,2026-02-18,Commercial,e-referral,community,45-64,0,4,lost,Switched therapy,2026-04-04
+1891,2026-04-06,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-04-24
+1892,2026-01-29,Commercial,fax,community,45-64,0,5,filled,,2026-02-26
+1893,2026-07-08,Medicare,e-referral,community,65+,0,5,filled,,2026-07-25
+1894,2026-05-31,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-06-27
+1895,2026-08-03,Medicare,fax,community,65+,0,2,lost,Prescriber did not respond,2026-09-01
+1896,2026-01-19,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-01
+1897,2026-06-08,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-03
+1898,2026-05-14,Medicare,e-referral,community,65+,0,5,filled,,2026-05-28
+1899,2026-03-31,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-04-25
+1900,2026-08-17,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-08-30
+1901,2026-04-25,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-05-17
+1902,2026-01-10,Medicaid,e-referral,community,45-64,0,5,filled,,2026-02-17
+1903,2026-02-15,Commercial,e-referral,community,18-44,1,1,lost,Missing insurance details,2026-03-02
+1904,2026-01-02,Commercial,fax,community,18-44,0,5,filled,,2026-01-28
+1905,2026-07-22,Commercial,e-referral,academic,45-64,1,5,filled,,2026-08-15
+1906,2026-03-16,Medicare,e-referral,community,65+,0,5,filled,,2026-04-07
+1907,2026-08-29,Commercial,e-referral,academic,18-44,1,5,filled,,2026-09-15
+1908,2026-01-22,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-16
+1909,2026-04-12,Commercial,e-referral,academic,45-64,0,5,filled,,2026-04-26
+1910,2026-04-22,Commercial,e-referral,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-05-23
+1911,2026-08-22,Medicaid,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-09-06
+1912,2026-01-16,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-02-14
+1913,2026-04-11,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-02
+1914,2026-01-08,Medicare,fax,community,65+,0,5,filled,,2026-02-06
+1915,2026-03-03,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-04-18
+1916,2026-03-30,Medicaid,e-referral,community,18-44,0,5,filled,,2026-05-11
+1917,2026-06-29,Medicaid,fax,community,45-64,0,5,filled,,2026-07-31
+1918,2026-08-15,Medicare,e-referral,community,65+,0,1,lost,Missing insurance details,2026-08-28
+1919,2026-06-07,Commercial,fax,community,18-44,1,5,filled,,2026-07-01
+1920,2026-04-06,Commercial,fax,academic,18-44,1,5,filled,,2026-05-11
+1921,2026-03-02,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-13
+1922,2026-07-10,Commercial,e-referral,academic,18-44,0,5,filled,,2026-08-04
+1923,2026-07-13,Commercial,fax,academic,45-64,1,3,lost,Prior auth denied,2026-08-10
+1924,2026-04-30,Medicare,fax,academic,65+,0,4,lost,Patient declined therapy,2026-07-13
+1925,2026-03-20,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-05-02
+1926,2026-08-04,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-08-14
+1927,2026-05-29,Medicare,fax,community,65+,0,5,filled,,2026-06-25
+1928,2026-05-13,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-02
+1929,2026-03-13,Medicaid,e-referral,community,18-44,0,5,filled,,2026-04-01
+1930,2026-03-28,Commercial,e-referral,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-05-09
+1931,2026-07-15,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-08-22
+1932,2026-02-02,Commercial,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-02-25
+1933,2026-01-30,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-27
+1934,2026-06-18,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-07-22
+1935,2026-03-03,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-04-16
+1936,2026-01-14,Medicare,fax,community,65+,0,5,filled,,2026-02-08
+1937,2026-06-28,Commercial,fax,community,45-64,1,1,lost,Missing insurance details,2026-07-21
+1938,2026-07-24,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-08-20
+1939,2026-01-04,Commercial,fax,community,45-64,1,5,filled,,2026-01-29
+1940,2026-03-08,Commercial,e-referral,academic,45-64,1,5,filled,,2026-03-30
+1941,2026-08-04,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-09-02
+1942,2026-06-13,Medicare,fax,academic,65+,0,5,filled,,2026-07-06
+1943,2026-05-11,Commercial,fax,community,18-44,1,2,lost,Prescriber did not respond,2026-06-17
+1944,2026-03-11,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-03-28
+1945,2026-03-22,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-05-13
+1946,2026-01-09,Commercial,e-referral,academic,18-44,1,5,filled,,2026-01-25
+1947,2026-06-09,Commercial,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-07-11
+1948,2026-01-28,Medicare,fax,community,65+,0,5,filled,,2026-02-26
+1949,2026-02-13,Medicare,fax,academic,65+,0,5,filled,,2026-04-02
+1950,2026-02-16,Medicare,e-referral,community,65+,0,5,filled,,2026-03-08
+1951,2026-05-20,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-06-17
+1952,2026-01-06,Commercial,fax,community,18-44,1,5,filled,,2026-01-28
+1953,2026-08-04,Medicare,fax,community,65+,0,5,filled,,2026-08-30
+1954,2026-06-12,Commercial,fax,community,45-64,1,5,filled,,2026-06-28
+1955,2026-04-01,Commercial,fax,community,45-64,0,4,lost,Patient declined therapy,2026-05-29
+1956,2026-02-11,Commercial,fax,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-03-15
+1957,2026-02-01,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-03-04
+1958,2026-03-16,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-04-28
+1959,2026-02-28,Commercial,e-referral,academic,18-44,0,5,filled,,2026-03-21
+1960,2026-08-26,Commercial,fax,community,45-64,0,3,lost,Prior auth denied,2026-09-06
+1961,2026-06-09,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-24
+1962,2026-08-22,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-09-30
+1963,2026-01-01,Medicare,e-referral,academic,65+,0,4,lost,Switched therapy,2026-02-11
+1964,2026-02-03,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-02-28
+1965,2026-01-04,Medicare,e-referral,community,65+,0,5,filled,,2026-02-01
+1966,2026-05-07,Medicaid,fax,community,45-64,0,3,lost,Prior auth denied,2026-06-24
+1967,2026-03-05,Commercial,e-referral,academic,45-64,1,5,filled,,2026-03-25
+1968,2026-08-22,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-09-07
+1969,2026-04-19,Medicaid,fax,academic,18-44,0,2,lost,Prescriber did not respond,2026-05-15
+1970,2026-04-28,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-06-02
+1971,2026-03-10,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-04-03
+1972,2026-07-25,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-06
+1973,2026-08-07,Medicaid,fax,academic,18-44,0,3,lost,Prior auth denied,2026-09-02
+1974,2026-07-20,Commercial,fax,community,18-44,0,2,lost,Prescriber did not respond,2026-08-02
+1975,2026-08-22,Commercial,fax,community,45-64,1,1,lost,Missing insurance details,2026-09-10
+1976,2026-06-23,Commercial,e-referral,community,45-64,0,5,filled,,2026-07-19
+1977,2026-07-07,Medicaid,e-referral,community,45-64,0,2,lost,Prescriber did not respond,2026-07-28
+1978,2026-08-22,Commercial,fax,community,45-64,1,2,lost,Prescriber did not respond,2026-09-25
+1979,2026-04-06,Medicare,fax,community,65+,0,5,filled,,2026-05-01
+1980,2026-02-23,Commercial,fax,community,45-64,1,5,filled,,2026-03-22
+1981,2026-01-02,Commercial,fax,community,18-44,0,2,lost,Missing clinical documents,2026-01-25
+1982,2026-04-29,Commercial,fax,academic,18-44,0,5,filled,,2026-06-01
+1983,2026-04-13,Medicare,fax,academic,65+,0,1,lost,Missing insurance details,2026-05-13
+1984,2026-02-02,Medicaid,e-referral,community,45-64,0,5,filled,,2026-02-24
+1985,2026-05-23,Medicare,e-referral,community,65+,0,5,filled,,2026-06-18
+1986,2026-07-20,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-08-17
+1987,2026-08-18,Medicare,e-referral,community,65+,0,5,filled,,2026-09-02
+1988,2026-01-27,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-02-12
+1989,2026-04-27,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-20
+1990,2026-06-24,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-07-14
+1991,2026-06-01,Medicaid,e-referral,community,18-44,0,5,filled,,2026-06-22
+1992,2026-07-28,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-09-08
+1993,2026-08-23,Commercial,e-referral,community,45-64,1,3,lost,Appeal not filed,2026-09-25
+1994,2026-02-16,Medicare,fax,community,65+,0,5,filled,,2026-03-05
+1995,2026-01-14,Medicare,fax,community,65+,0,5,filled,,2026-02-06
+1996,2026-03-09,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-03
+1997,2026-04-23,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-15
+1998,2026-06-05,Medicare,e-referral,academic,65+,0,5,filled,,2026-07-10
+1999,2026-05-10,Medicaid,e-referral,community,45-64,0,5,filled,,2026-05-31
+2000,2026-03-30,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-19
+2001,2026-03-25,Medicare,fax,academic,65+,0,4,lost,Patient declined therapy,2026-04-25
+2002,2026-07-14,Medicare,e-referral,community,65+,0,1,lost,Missing insurance details,2026-08-06
+2003,2026-03-03,Commercial,fax,academic,45-64,0,3,lost,Prior auth denied,2026-04-16
+2004,2026-01-11,Medicaid,e-referral,academic,18-44,0,4,lost,Switched therapy,2026-02-25
+2005,2026-03-03,Commercial,e-referral,community,45-64,0,5,filled,,2026-04-08
+2006,2026-07-13,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-15
+2007,2026-04-25,Medicare,fax,academic,65+,0,5,filled,,2026-05-13
+2008,2026-03-20,Commercial,e-referral,community,18-44,0,5,filled,,2026-04-13
+2009,2026-02-18,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-03-20
+2010,2026-01-14,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-03
+2011,2026-07-29,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-27
+2012,2026-05-25,Medicare,fax,community,65+,0,5,filled,,2026-06-18
+2013,2026-01-15,Medicare,fax,community,65+,0,5,filled,,2026-02-07
+2014,2026-04-09,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-05-09
+2015,2026-07-13,Medicaid,fax,academic,18-44,0,5,filled,,2026-08-11
+2016,2026-05-29,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-06-27
+2017,2026-06-22,Commercial,fax,community,18-44,1,5,filled,,2026-07-03
+2018,2026-06-25,Commercial,e-referral,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-07-28
+2019,2026-05-05,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-06-04
+2020,2026-03-07,Commercial,fax,academic,45-64,1,1,lost,Missing insurance details,2026-03-29
+2021,2026-06-08,Commercial,fax,community,45-64,1,5,filled,,2026-07-04
+2022,2026-05-20,Medicare,e-referral,academic,65+,0,5,filled,,2026-06-12
+2023,2026-07-08,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-07-25
+2024,2026-08-20,Medicare,fax,community,65+,0,5,filled,,2026-09-18
+2025,2026-06-03,Medicare,e-referral,community,65+,0,5,filled,,2026-06-27
+2026,2026-08-31,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-09-30
+2027,2026-03-16,Medicare,e-referral,community,65+,0,5,filled,,2026-04-11
+2028,2026-07-03,Commercial,e-referral,academic,18-44,1,5,filled,,2026-08-10
+2029,2026-01-11,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-02-08
+2030,2026-08-22,Commercial,e-referral,academic,45-64,0,5,filled,,2026-09-18
+2031,2026-06-18,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-07-22
+2032,2026-05-25,Commercial,e-referral,academic,45-64,1,5,filled,,2026-06-12
+2033,2026-03-31,Commercial,e-referral,community,18-44,1,1,lost,Patient unreachable,2026-04-19
+2034,2026-08-23,Commercial,e-referral,academic,18-44,1,5,filled,,2026-09-14
+2035,2026-07-05,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-08-15
+2036,2026-03-15,Commercial,fax,academic,45-64,0,5,filled,,2026-04-17
+2037,2026-07-21,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-08-07
+2038,2026-06-11,Commercial,e-referral,community,18-44,0,4,lost,Switched therapy,2026-07-07
+2039,2026-02-25,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-07
+2040,2026-05-26,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-03
+2041,2026-05-06,Commercial,fax,community,45-64,1,5,filled,,2026-05-25
+2042,2026-07-15,Medicare,e-referral,community,65+,0,5,filled,,2026-08-07
+2043,2026-04-30,Commercial,e-referral,academic,18-44,1,5,filled,,2026-05-23
+2044,2026-07-29,Medicaid,fax,community,18-44,0,5,filled,,2026-09-11
+2045,2026-05-06,Commercial,fax,academic,18-44,1,5,filled,,2026-05-22
+2046,2026-05-04,Commercial,e-referral,academic,18-44,1,5,filled,,2026-05-25
+2047,2026-03-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-06
+2048,2026-07-01,Commercial,e-referral,academic,45-64,0,5,filled,,2026-07-26
+2049,2026-04-22,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-13
+2050,2026-05-16,Medicaid,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-06-18
+2051,2026-08-05,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-08-25
+2052,2026-07-21,Commercial,e-referral,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-09-14
+2053,2026-02-27,Commercial,fax,community,45-64,1,4,lost,Switched therapy,2026-04-26
+2054,2026-05-06,Commercial,fax,academic,18-44,1,5,filled,,2026-06-04
+2055,2026-07-29,Commercial,fax,community,18-44,1,5,filled,,2026-08-21
+2056,2026-02-21,Commercial,fax,community,45-64,1,5,filled,,2026-03-17
+2057,2026-01-20,Medicare,e-referral,academic,65+,0,4,lost,Patient declined therapy,2026-02-12
+2058,2026-03-04,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-06
+2059,2026-08-24,Medicare,fax,community,65+,0,5,filled,,2026-09-21
+2060,2026-04-02,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-19
+2061,2026-01-13,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-03
+2062,2026-07-23,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-08-27
+2063,2026-03-04,Commercial,fax,academic,45-64,0,5,filled,,2026-03-28
+2064,2026-07-18,Commercial,e-referral,community,18-44,0,1,lost,Patient unreachable,2026-07-29
+2065,2026-07-16,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-08-19
+2066,2026-06-29,Commercial,fax,community,18-44,0,5,filled,,2026-07-19
+2067,2026-04-04,Commercial,fax,academic,45-64,1,5,filled,,2026-04-27
+2068,2026-02-06,Commercial,fax,academic,18-44,1,5,filled,,2026-03-07
+2069,2026-01-28,Medicare,e-referral,academic,65+,0,5,filled,,2026-02-13
+2070,2026-07-14,Commercial,fax,academic,18-44,0,5,filled,,2026-08-17
+2071,2026-08-02,Medicare,e-referral,community,65+,0,5,filled,,2026-08-23
+2072,2026-04-17,Commercial,fax,community,18-44,0,1,lost,Patient unreachable,2026-05-02
+2073,2026-02-02,Commercial,e-referral,community,45-64,1,2,lost,Missing clinical documents,2026-03-05
+2074,2026-05-05,Medicare,fax,community,65+,0,5,filled,,2026-05-28
+2075,2026-03-30,Commercial,fax,community,18-44,1,3,lost,Appeal not filed,2026-04-26
+2076,2026-03-04,Medicaid,fax,community,45-64,0,5,filled,,2026-03-29
+2077,2026-06-05,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-15
+2078,2026-06-26,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-08-02
+2079,2026-06-20,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-07-18
+2080,2026-01-25,Commercial,fax,academic,18-44,0,5,filled,,2026-02-22
+2081,2026-02-19,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-03-23
+2082,2026-02-09,Commercial,fax,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-03-16
+2083,2026-06-29,Medicare,e-referral,community,65+,0,5,filled,,2026-07-25
+2084,2026-04-24,Commercial,fax,community,45-64,0,5,filled,,2026-05-07
+2085,2026-02-03,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-03-01
+2086,2026-07-04,Medicare,e-referral,community,65+,0,5,filled,,2026-08-14
+2087,2026-02-23,Medicare,e-referral,community,65+,0,5,filled,,2026-03-20
+2088,2026-06-30,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-08-13
+2089,2026-04-12,Medicaid,e-referral,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-06-04
+2090,2026-03-25,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-12
+2091,2026-03-29,Medicare,e-referral,academic,65+,0,5,filled,,2026-05-01
+2092,2026-08-14,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-18
+2093,2026-07-07,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-08-05
+2094,2026-07-12,Commercial,e-referral,community,18-44,0,5,filled,,2026-08-08
+2095,2026-05-19,Commercial,fax,community,18-44,0,3,lost,Prior auth denied,2026-06-14
+2096,2026-03-14,Commercial,fax,community,18-44,0,5,filled,,2026-04-06
+2097,2026-04-10,Commercial,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-05-18
+2098,2026-03-16,Medicaid,e-referral,community,45-64,0,5,filled,,2026-04-14
+2099,2026-08-27,Commercial,e-referral,academic,45-64,1,5,filled,,2026-09-21
+2100,2026-07-15,Medicaid,fax,academic,18-44,0,5,filled,,2026-08-18
+2101,2026-02-13,Medicare,e-referral,academic,65+,0,5,filled,,2026-03-03
+2102,2026-03-22,Medicare,e-referral,academic,65+,0,5,filled,,2026-04-08
+2103,2026-07-28,Medicare,fax,academic,65+,0,5,filled,,2026-08-16
+2104,2026-05-10,Medicaid,fax,community,18-44,0,5,filled,,2026-06-07
+2105,2026-06-09,Commercial,fax,academic,18-44,1,1,lost,Patient unreachable,2026-06-24
+2106,2026-08-07,Commercial,e-referral,academic,45-64,0,5,filled,,2026-08-28
+2107,2026-07-03,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-07-29
+2108,2026-02-25,Commercial,fax,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-03-25
+2109,2026-06-29,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-08-07
+2110,2026-08-18,Commercial,e-referral,community,18-44,1,2,lost,Missing clinical documents,2026-09-08
+2111,2026-04-25,Medicare,fax,community,65+,0,5,filled,,2026-05-25
+2112,2026-03-22,Commercial,e-referral,community,45-64,0,5,filled,,2026-04-20
+2113,2026-04-12,Commercial,fax,academic,45-64,1,5,filled,,2026-04-22
+2114,2026-06-20,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-07-26
+2115,2026-03-23,Commercial,fax,academic,45-64,1,5,filled,,2026-04-28
+2116,2026-07-22,Commercial,fax,community,18-44,0,5,filled,,2026-09-01
+2117,2026-08-19,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-09-08
+2118,2026-02-24,Commercial,fax,academic,45-64,1,3,lost,Prior auth denied,2026-04-11
+2119,2026-06-13,Commercial,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-07-25
+2120,2026-07-27,Commercial,e-referral,academic,45-64,1,5,filled,,2026-08-11
+2121,2026-08-05,Commercial,e-referral,academic,45-64,1,2,lost,Prescriber did not respond,2026-09-09
+2122,2026-06-03,Commercial,fax,community,18-44,1,5,filled,,2026-06-25
+2123,2026-04-11,Commercial,fax,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-05-29
+2124,2026-01-12,Commercial,e-referral,community,18-44,0,5,filled,,2026-02-11
+2125,2026-03-07,Commercial,e-referral,community,45-64,1,5,filled,,2026-04-12
+2126,2026-07-13,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-09-12
+2127,2026-05-13,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-06-06
+2128,2026-04-23,Commercial,e-referral,community,45-64,1,5,filled,,2026-06-07
+2129,2026-05-05,Commercial,fax,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-06-05
+2130,2026-02-18,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-03-11
+2131,2026-05-06,Commercial,fax,community,45-64,1,5,filled,,2026-06-07
+2132,2026-08-26,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-30
+2133,2026-03-22,Commercial,fax,academic,45-64,0,3,lost,Appeal not filed,2026-05-07
+2134,2026-05-28,Commercial,e-referral,community,45-64,0,5,filled,,2026-06-12
+2135,2026-05-21,Commercial,e-referral,community,45-64,0,5,filled,,2026-06-13
+2136,2026-06-13,Medicare,fax,community,65+,0,5,filled,,2026-07-04
+2137,2026-01-06,Commercial,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-02-16
+2138,2026-03-03,Medicare,e-referral,community,65+,0,5,filled,,2026-03-29
+2139,2026-03-08,Commercial,fax,community,18-44,0,1,lost,Missing insurance details,2026-04-01
+2140,2026-07-27,Commercial,fax,community,45-64,0,2,lost,Missing clinical documents,2026-09-10
+2141,2026-03-04,Medicare,fax,academic,65+,0,1,lost,Patient unreachable,2026-04-02
+2142,2026-07-02,Medicare,fax,community,65+,0,5,filled,,2026-07-22
+2143,2026-02-21,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-03-27
+2144,2026-07-09,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-08-16
+2145,2026-02-23,Commercial,fax,community,18-44,0,3,lost,Appeal not filed,2026-03-30
+2146,2026-03-23,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-04-14
+2147,2026-07-28,Commercial,fax,community,45-64,1,2,lost,Missing clinical documents,2026-09-02
+2148,2026-07-08,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-31
+2149,2026-03-27,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-04-28
+2150,2026-01-31,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-02-18
+2151,2026-06-17,Medicaid,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-07-20
+2152,2026-04-03,Commercial,fax,community,45-64,0,3,lost,Prior auth denied,2026-05-28
+2153,2026-06-21,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-07-19
+2154,2026-02-02,Medicaid,fax,community,18-44,0,1,lost,Missing insurance details,2026-03-23
+2155,2026-05-16,Commercial,fax,community,18-44,1,5,filled,,2026-06-08
+2156,2026-07-27,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-08-20
+2157,2026-02-19,Medicaid,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-03-13
+2158,2026-06-01,Medicare,fax,academic,65+,0,5,filled,,2026-07-23
+2159,2026-02-06,Medicaid,fax,academic,45-64,0,5,filled,,2026-02-28
+2160,2026-07-05,Medicare,e-referral,academic,65+,0,5,filled,,2026-07-22
+2161,2026-03-15,Commercial,e-referral,community,18-44,1,1,lost,Missing insurance details,2026-04-12
+2162,2026-07-05,Commercial,e-referral,community,45-64,1,5,filled,,2026-07-29
+2163,2026-04-16,Medicaid,e-referral,community,18-44,0,5,filled,,2026-05-12
+2164,2026-01-10,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-02-09
+2165,2026-02-01,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-03-02
+2166,2026-03-29,Medicare,e-referral,community,65+,0,4,lost,Patient declined therapy,2026-05-28
+2167,2026-01-05,Medicare,fax,academic,65+,0,2,lost,Missing clinical documents,2026-02-02
+2168,2026-03-10,Medicaid,e-referral,community,45-64,0,5,filled,,2026-04-19
+2169,2026-06-13,Commercial,fax,community,45-64,0,2,lost,Missing clinical documents,2026-07-09
+2170,2026-06-19,Medicare,fax,community,65+,0,5,filled,,2026-07-10
+2171,2026-02-18,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-03-26
+2172,2026-01-28,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-15
+2173,2026-05-19,Medicare,fax,community,65+,0,5,filled,,2026-06-22
+2174,2026-08-14,Medicare,e-referral,community,65+,0,4,lost,Switched therapy,2026-09-21
+2175,2026-04-24,Commercial,fax,community,45-64,1,5,filled,,2026-05-28
+2176,2026-07-21,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-08-28
+2177,2026-07-20,Commercial,e-referral,community,18-44,1,5,filled,,2026-08-12
+2178,2026-07-29,Commercial,fax,community,45-64,1,5,filled,,2026-08-18
+2179,2026-01-03,Commercial,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-02-10
+2180,2026-02-01,Commercial,e-referral,academic,45-64,1,5,filled,,2026-02-22
+2181,2026-07-16,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-07
+2182,2026-08-29,Medicaid,e-referral,academic,18-44,0,3,lost,Appeal not filed,2026-10-01
+2183,2026-01-31,Medicare,fax,community,65+,0,5,filled,,2026-02-18
+2184,2026-03-23,Commercial,e-referral,academic,45-64,1,5,filled,,2026-04-11
+2185,2026-03-08,Medicaid,e-referral,academic,18-44,0,3,lost,Prior auth denied,2026-05-16
+2186,2026-01-17,Commercial,fax,community,18-44,0,2,lost,Missing clinical documents,2026-02-06
+2187,2026-01-20,Commercial,e-referral,academic,18-44,1,5,filled,,2026-02-07
+2188,2026-02-10,Medicare,fax,community,65+,0,5,filled,,2026-03-07
+2189,2026-02-16,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-11
+2190,2026-04-11,Commercial,fax,academic,18-44,0,5,filled,,2026-05-02
+2191,2026-04-06,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-05-13
+2192,2026-05-20,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-05-27
+2193,2026-02-15,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-03-08
+2194,2026-08-30,Commercial,fax,community,45-64,1,5,filled,,2026-09-17
+2195,2026-07-05,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-08-26
+2196,2026-05-24,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-18
+2197,2026-04-09,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-05-09
+2198,2026-02-13,Commercial,fax,academic,45-64,0,4,lost,Out-of-pocket cost too high,2026-03-22
+2199,2026-04-17,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-05-09
+2200,2026-05-23,Medicare,e-referral,community,65+,0,5,filled,,2026-06-24
+2201,2026-08-12,Medicare,fax,academic,65+,0,5,filled,,2026-09-12
+2202,2026-02-10,Commercial,e-referral,community,18-44,1,5,filled,,2026-03-17
+2203,2026-02-17,Commercial,e-referral,community,18-44,1,2,lost,Missing clinical documents,2026-03-19
+2204,2026-01-18,Commercial,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-02-05
+2205,2026-02-21,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-03-26
+2206,2026-05-24,Medicare,fax,community,65+,0,5,filled,,2026-07-05
+2207,2026-04-16,Medicare,fax,academic,65+,0,3,lost,Appeal not filed,2026-06-08
+2208,2026-06-03,Commercial,fax,academic,45-64,0,5,filled,,2026-06-28
+2209,2026-04-19,Medicare,fax,academic,65+,0,5,filled,,2026-05-25
+2210,2026-05-10,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-26
+2211,2026-08-11,Medicare,e-referral,community,65+,0,5,filled,,2026-09-07
+2212,2026-07-31,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-08-26
+2213,2026-07-05,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-07-28
+2214,2026-07-15,Commercial,fax,community,45-64,0,5,filled,,2026-08-04
+2215,2026-03-23,Medicaid,fax,community,18-44,0,1,lost,Missing insurance details,2026-04-20
+2216,2026-01-11,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-02-16
+2217,2026-01-12,Commercial,e-referral,academic,45-64,0,5,filled,,2026-02-05
+2218,2026-06-12,Commercial,fax,community,18-44,1,5,filled,,2026-07-13
+2219,2026-05-03,Commercial,fax,community,18-44,1,5,filled,,2026-06-16
+2220,2026-02-24,Medicaid,fax,community,45-64,0,2,lost,Missing clinical documents,2026-03-17
+2221,2026-02-26,Medicare,e-referral,community,65+,0,5,filled,,2026-03-25
+2222,2026-02-24,Commercial,fax,academic,18-44,1,5,filled,,2026-03-20
+2223,2026-05-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-22
+2224,2026-03-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-22
+2225,2026-08-26,Medicaid,fax,academic,45-64,0,5,filled,,2026-09-29
+2226,2026-05-07,Medicare,e-referral,community,65+,0,5,filled,,2026-05-22
+2227,2026-05-09,Commercial,e-referral,community,45-64,0,5,filled,,2026-05-31
+2228,2026-06-02,Medicaid,fax,community,45-64,0,3,lost,Appeal not filed,2026-07-07
+2229,2026-06-23,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-15
+2230,2026-05-17,Medicaid,fax,academic,18-44,0,5,filled,,2026-07-22
+2231,2026-03-12,Commercial,e-referral,academic,18-44,1,5,filled,,2026-03-31
+2232,2026-02-08,Medicare,e-referral,academic,65+,0,3,lost,Prior auth denied,2026-03-04
+2233,2026-08-05,Commercial,e-referral,community,18-44,0,5,filled,,2026-08-29
+2234,2026-04-15,Medicaid,e-referral,academic,45-64,0,5,filled,,2026-05-13
+2235,2026-05-04,Medicare,fax,academic,65+,0,5,filled,,2026-05-20
+2236,2026-01-03,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-02-01
+2237,2026-05-20,Commercial,e-referral,academic,18-44,0,5,filled,,2026-06-22
+2238,2026-01-10,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-01-20
+2239,2026-07-20,Commercial,fax,community,45-64,1,5,filled,,2026-08-19
+2240,2026-07-01,Commercial,fax,community,18-44,1,2,lost,Missing clinical documents,2026-07-25
+2241,2026-02-24,Commercial,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-04-08
+2242,2026-06-08,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-07-30
+2243,2026-08-04,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-09-21
+2244,2026-01-29,Commercial,e-referral,academic,45-64,1,5,filled,,2026-02-24
+2245,2026-03-11,Commercial,e-referral,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-04-21
+2246,2026-01-14,Commercial,fax,academic,18-44,0,5,filled,,2026-02-09
+2247,2026-06-08,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-26
+2248,2026-01-17,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-03-17
+2249,2026-06-03,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-06-27
+2250,2026-07-24,Medicaid,e-referral,community,45-64,0,5,filled,,2026-08-28
+2251,2026-04-25,Commercial,e-referral,community,18-44,1,5,filled,,2026-05-13
+2252,2026-03-31,Medicare,fax,academic,65+,0,5,filled,,2026-05-09
+2253,2026-08-16,Commercial,e-referral,academic,45-64,0,5,filled,,2026-09-13
+2254,2026-02-01,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-03-17
+2255,2026-05-14,Medicare,fax,academic,65+,0,5,filled,,2026-06-05
+2256,2026-08-22,Medicare,fax,academic,65+,0,5,filled,,2026-09-21
+2257,2026-03-06,Commercial,fax,academic,18-44,0,5,filled,,2026-03-31
+2258,2026-08-30,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-18
+2259,2026-03-11,Commercial,fax,community,45-64,0,4,lost,Out-of-pocket cost too high,2026-04-08
+2260,2026-06-13,Medicaid,e-referral,academic,18-44,0,4,lost,Out-of-pocket cost too high,2026-08-13
+2261,2026-08-03,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-09-26
+2262,2026-04-03,Commercial,e-referral,academic,18-44,0,5,filled,,2026-04-18
+2263,2026-06-28,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-07-21
+2264,2026-04-25,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-05-22
+2265,2026-03-10,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-04-17
+2266,2026-05-17,Commercial,fax,academic,18-44,1,1,lost,Missing insurance details,2026-05-25
+2267,2026-05-30,Commercial,fax,community,18-44,1,5,filled,,2026-07-05
+2268,2026-06-29,Medicaid,e-referral,community,45-64,0,5,filled,,2026-07-24
+2269,2026-06-05,Medicare,e-referral,community,65+,0,2,lost,Missing clinical documents,2026-06-22
+2270,2026-08-09,Commercial,fax,community,45-64,1,5,filled,,2026-09-08
+2271,2026-05-06,Medicaid,fax,community,18-44,0,3,lost,Appeal not filed,2026-06-03
+2272,2026-02-23,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-04-04
+2273,2026-02-13,Commercial,e-referral,academic,18-44,1,3,lost,Prior auth denied,2026-03-31
+2274,2026-01-27,Medicare,e-referral,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-03-26
+2275,2026-07-27,Commercial,e-referral,community,18-44,0,5,filled,,2026-08-15
+2276,2026-07-25,Commercial,e-referral,community,45-64,0,5,filled,,2026-08-04
+2277,2026-08-24,Medicaid,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-10-03
+2278,2026-01-15,Medicare,e-referral,academic,65+,0,3,lost,Appeal not filed,2026-02-15
+2279,2026-08-15,Commercial,e-referral,community,45-64,1,5,filled,,2026-09-18
+2280,2026-06-01,Medicare,fax,academic,65+,0,5,filled,,2026-06-25
+2281,2026-01-25,Medicare,fax,community,65+,0,2,lost,Missing clinical documents,2026-02-09
+2282,2026-04-21,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-06-01
+2283,2026-06-09,Medicaid,e-referral,academic,45-64,0,2,lost,Prescriber did not respond,2026-06-26
+2284,2026-03-22,Medicare,fax,academic,65+,0,2,lost,Missing clinical documents,2026-05-08
+2285,2026-06-30,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-07-24
+2286,2026-03-13,Commercial,fax,community,45-64,0,5,filled,,2026-04-09
+2287,2026-05-03,Medicare,e-referral,community,65+,0,5,filled,,2026-05-21
+2288,2026-05-18,Commercial,fax,community,18-44,1,5,filled,,2026-06-10
+2289,2026-02-13,Medicare,e-referral,community,65+,0,5,filled,,2026-03-02
+2290,2026-07-18,Medicaid,e-referral,academic,18-44,0,5,filled,,2026-08-12
+2291,2026-02-01,Medicaid,fax,community,18-44,0,5,filled,,2026-03-08
+2292,2026-08-30,Medicare,e-referral,community,65+,0,3,lost,Appeal not filed,2026-10-13
+2293,2026-08-27,Medicare,fax,academic,65+,0,4,lost,Out-of-pocket cost too high,2026-10-14
+2294,2026-07-14,Medicare,e-referral,community,65+,0,3,lost,Prior auth denied,2026-08-21
+2295,2026-03-07,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-21
+2296,2026-07-26,Medicare,e-referral,community,65+,0,5,filled,,2026-08-15
+2297,2026-04-22,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-05-20
+2298,2026-07-23,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-08-22
+2299,2026-07-31,Medicare,e-referral,community,65+,0,1,lost,Patient unreachable,2026-08-15
+2300,2026-04-04,Medicare,fax,community,65+,0,1,lost,Missing insurance details,2026-05-03
+2301,2026-04-28,Medicaid,e-referral,community,45-64,0,5,filled,,2026-05-31
+2302,2026-07-31,Commercial,fax,academic,45-64,1,5,filled,,2026-08-20
+2303,2026-04-10,Medicare,fax,community,65+,0,5,filled,,2026-05-23
+2304,2026-04-29,Medicare,fax,community,65+,0,5,filled,,2026-05-29
+2305,2026-03-07,Commercial,e-referral,community,45-64,0,5,filled,,2026-03-31
+2306,2026-06-06,Commercial,e-referral,community,18-44,1,5,filled,,2026-06-16
+2307,2026-08-01,Commercial,e-referral,academic,45-64,1,1,lost,Patient unreachable,2026-08-27
+2308,2026-06-22,Commercial,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-07-19
+2309,2026-03-09,Medicaid,e-referral,community,18-44,0,2,lost,Prescriber did not respond,2026-03-18
+2310,2026-06-04,Commercial,fax,academic,18-44,0,1,lost,Missing insurance details,2026-07-02
+2311,2026-05-23,Commercial,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-06-25
+2312,2026-06-11,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-07-27
+2313,2026-04-24,Commercial,fax,community,18-44,1,4,lost,Patient declined therapy,2026-06-12
+2314,2026-08-09,Medicaid,fax,academic,45-64,0,2,lost,Missing clinical documents,2026-09-12
+2315,2026-01-05,Commercial,e-referral,academic,18-44,1,5,filled,,2026-01-29
+2316,2026-01-20,Commercial,e-referral,community,45-64,1,5,filled,,2026-02-14
+2317,2026-05-30,Commercial,e-referral,academic,45-64,1,5,filled,,2026-07-03
+2318,2026-06-27,Commercial,fax,academic,18-44,0,2,lost,Missing clinical documents,2026-08-01
+2319,2026-07-27,Medicaid,e-referral,community,45-64,0,2,lost,Missing clinical documents,2026-08-09
+2320,2026-02-10,Medicare,fax,community,65+,0,1,lost,Patient unreachable,2026-03-13
+2321,2026-08-05,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-09-03
+2322,2026-08-01,Medicare,fax,community,65+,0,3,lost,Appeal not filed,2026-10-19
+2323,2026-08-17,Medicare,e-referral,academic,65+,0,1,lost,Missing insurance details,2026-09-02
+2324,2026-07-13,Commercial,e-referral,academic,45-64,0,3,lost,Prior auth denied,2026-08-02
+2325,2026-07-13,Commercial,e-referral,community,45-64,0,5,filled,,2026-08-11
+2326,2026-07-31,Commercial,e-referral,academic,45-64,0,5,filled,,2026-08-27
+2327,2026-01-24,Medicaid,fax,community,45-64,0,1,lost,Missing insurance details,2026-02-08
+2328,2026-05-07,Medicaid,e-referral,community,45-64,0,3,lost,Appeal not filed,2026-06-09
+2329,2026-02-06,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-03-08
+2330,2026-02-26,Commercial,e-referral,community,18-44,0,2,lost,Missing clinical documents,2026-03-28
+2331,2026-04-28,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-05-27
+2332,2026-05-10,Medicaid,fax,community,18-44,0,5,filled,,2026-05-29
+2333,2026-03-18,Medicare,e-referral,academic,65+,0,2,lost,Missing clinical documents,2026-03-30
+2334,2026-02-20,Commercial,e-referral,community,45-64,1,5,filled,,2026-03-18
+2335,2026-07-17,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-08-20
+2336,2026-08-09,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-01
+2337,2026-03-23,Medicaid,fax,academic,18-44,0,5,filled,,2026-05-15
+2338,2026-08-09,Commercial,fax,community,45-64,1,3,lost,Prior auth denied,2026-10-02
+2339,2026-05-24,Medicaid,e-referral,community,45-64,0,2,lost,Prescriber did not respond,2026-06-18
+2340,2026-08-16,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-09-24
+2341,2026-03-12,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-03-30
+2342,2026-03-14,Medicaid,fax,community,18-44,0,3,lost,Prior auth denied,2026-04-21
+2343,2026-06-11,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-05
+2344,2026-03-30,Commercial,e-referral,community,18-44,1,3,lost,Appeal not filed,2026-04-19
+2345,2026-07-18,Commercial,e-referral,academic,45-64,0,2,lost,Prescriber did not respond,2026-08-20
+2346,2026-07-11,Medicare,e-referral,community,65+,0,2,lost,Prescriber did not respond,2026-09-02
+2347,2026-05-29,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-07-07
+2348,2026-04-04,Commercial,fax,community,45-64,0,5,filled,,2026-04-25
+2349,2026-08-17,Medicare,fax,community,65+,0,4,lost,Switched therapy,2026-09-28
+2350,2026-07-14,Medicare,e-referral,community,65+,0,5,filled,,2026-08-07
+2351,2026-01-03,Commercial,e-referral,community,18-44,1,5,filled,,2026-02-01
+2352,2026-05-08,Commercial,e-referral,community,45-64,1,5,filled,,2026-05-28
+2353,2026-08-15,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-06
+2354,2026-06-17,Medicare,fax,academic,65+,0,3,lost,Prior auth denied,2026-07-25
+2355,2026-02-10,Commercial,fax,community,18-44,0,5,filled,,2026-02-27
+2356,2026-04-24,Commercial,fax,community,45-64,0,5,filled,,2026-05-19
+2357,2026-02-19,Medicaid,fax,community,18-44,0,2,lost,Prescriber did not respond,2026-03-13
+2358,2026-04-19,Commercial,fax,community,18-44,1,2,lost,Prescriber did not respond,2026-05-18
+2359,2026-02-24,Commercial,fax,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-03-17
+2360,2026-07-07,Commercial,fax,community,18-44,1,4,lost,Out-of-pocket cost too high,2026-08-14
+2361,2026-04-01,Medicaid,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-05-02
+2362,2026-04-15,Commercial,e-referral,community,45-64,1,1,lost,Patient unreachable,2026-05-06
+2363,2026-06-11,Medicare,e-referral,community,65+,0,5,filled,,2026-07-02
+2364,2026-07-18,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-09-06
+2365,2026-02-09,Medicare,fax,community,65+,0,5,filled,,2026-03-14
+2366,2026-05-29,Commercial,e-referral,academic,45-64,0,4,lost,Patient declined therapy,2026-07-05
+2367,2026-01-10,Medicare,e-referral,community,65+,0,5,filled,,2026-02-25
+2368,2026-06-17,Medicare,e-referral,community,65+,0,5,filled,,2026-07-14
+2369,2026-08-27,Medicare,fax,community,65+,0,4,lost,Out-of-pocket cost too high,2026-10-03
+2370,2026-08-10,Medicare,e-referral,academic,65+,0,5,filled,,2026-09-04
+2371,2026-04-21,Medicare,e-referral,community,65+,0,4,lost,Out-of-pocket cost too high,2026-06-12
+2372,2026-06-03,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-07-27
+2373,2026-01-13,Medicare,fax,academic,65+,0,5,filled,,2026-01-28
+2374,2026-08-31,Commercial,fax,community,45-64,1,1,lost,Patient unreachable,2026-09-27
+2375,2026-05-01,Medicare,e-referral,academic,65+,0,1,lost,Patient unreachable,2026-05-24
+2376,2026-07-21,Medicare,fax,community,65+,0,5,filled,,2026-08-20
+2377,2026-06-12,Commercial,e-referral,community,18-44,1,5,filled,,2026-07-09
+2378,2026-08-06,Commercial,e-referral,community,18-44,1,3,lost,Prior auth denied,2026-08-31
+2379,2026-06-16,Commercial,fax,academic,18-44,1,3,lost,Prior auth denied,2026-08-05
+2380,2026-02-11,Medicare,fax,community,65+,0,5,filled,,2026-02-27
+2381,2026-04-24,Medicaid,e-referral,community,18-44,0,3,lost,Prior auth denied,2026-05-28
+2382,2026-02-21,Medicare,fax,academic,65+,0,2,lost,Missing clinical documents,2026-03-19
+2383,2026-08-25,Commercial,e-referral,community,18-44,1,5,filled,,2026-09-20
+2384,2026-05-10,Medicaid,fax,community,18-44,0,1,lost,Patient unreachable,2026-06-09
+2385,2026-06-04,Medicare,e-referral,community,65+,0,4,lost,Switched therapy,2026-07-17
+2386,2026-07-18,Commercial,fax,community,45-64,0,5,filled,,2026-08-11
+2387,2026-03-20,Commercial,e-referral,community,45-64,1,3,lost,Prior auth denied,2026-05-09
+2388,2026-08-18,Medicare,fax,community,65+,0,3,lost,Prior auth denied,2026-10-15
+2389,2026-06-25,Medicare,fax,academic,65+,0,5,filled,,2026-08-03
+2390,2026-07-14,Medicare,e-referral,academic,65+,0,5,filled,,2026-08-03
+2391,2026-04-07,Medicare,e-referral,academic,65+,0,2,lost,Prescriber did not respond,2026-05-05
+2392,2026-04-25,Commercial,e-referral,community,18-44,0,5,filled,,2026-05-03
+2393,2026-01-23,Commercial,fax,community,18-44,0,4,lost,Out-of-pocket cost too high,2026-03-06
+2394,2026-01-14,Commercial,e-referral,community,18-44,0,4,lost,Patient declined therapy,2026-03-06
+2395,2026-05-31,Medicare,fax,academic,65+,0,5,filled,,2026-06-16
+2396,2026-06-29,Medicare,fax,community,65+,0,4,lost,Patient declined therapy,2026-08-11
+2397,2026-07-01,Medicaid,e-referral,community,45-64,0,3,lost,Prior auth denied,2026-08-02
+2398,2026-01-14,Commercial,fax,community,18-44,1,5,filled,,2026-02-24
+2399,2026-05-26,Commercial,e-referral,academic,45-64,1,3,lost,Prior auth denied,2026-07-23
+2400,2026-04-26,Commercial,fax,community,45-64,0,5,filled,,2026-05-26

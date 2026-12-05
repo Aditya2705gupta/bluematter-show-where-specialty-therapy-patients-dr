@@ -4,50 +4,174 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Show where specialty-therapy patients drop out before their first fill</title>
+  <title>Where patients drop out before their first fill</title>
   <style>
-    :root { --page: #f0f2f5; --panel: #fff; --text: #1c1e21; --text-2: #65676b; --line: #e4e6eb; --blue: #0866ff; }
+    :root {
+      --page: #f4f5f7; --panel: #fff; --text: #1d2228; --text-2: #5b6470; --line: #dfe3e8;
+      --bar: #9aa4b1; --accent: #1f5fbf; --amber: #b45309; --amber-bg: #fdf3e7;
+    }
     * { box-sizing: border-box; }
-    body { font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; color: var(--text); background: var(--page); }
-    header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    body { font: 15px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif; margin: 0; color: var(--text); background: var(--page); }
+    header, main, footer { max-width: 980px; margin: 0 auto; padding: 0 20px; }
     header { display: flex; align-items: center; gap: 12px; padding-top: 24px; }
-    h1 { font-size: 22px; margin: 0; flex: 1; }
-    .panel { background: var(--panel); border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,.12); padding: 20px; margin: 16px 0; }
-    .btn { border: 0; border-radius: 6px; padding: 8px 12px; font: 600 14px system-ui, sans-serif; background: var(--line); cursor: pointer; }
-    .btn-blue { background: var(--blue); color: #fff; }
+    h1 { font-size: 21px; margin: 0; flex: 1; }
+    h2 { font-size: 16px; margin: 0 0 12px; }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 20px; margin: 16px 0; }
+    .btn { border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; font: 600 14px inherit; font-family: inherit; background: var(--panel); color: var(--text); cursor: pointer; }
+    .btn-blue { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .filters { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: end; }
+    .filters label { display: grid; gap: 4px; font-size: 13px; color: var(--text-2); }
+    select { font: inherit; padding: 6px 8px; border: 1px solid #b9c0c8; border-radius: 6px; background: #fff; color: var(--text); min-width: 150px; }
+    .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+    .kpi { border-top: 3px solid var(--line); padding-top: 8px; }
+    .kpi.alert { border-top-color: var(--amber); }
+    .kpi b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; }
+    .kpi span { font-size: 13px; color: var(--text-2); }
+    .stage { display: grid; grid-template-columns: 190px 1fr 92px 92px 92px; gap: 12px; align-items: center; padding: 10px 8px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+    .stage.head { font-size: 12px; color: var(--text-2); border-bottom-width: 2px; padding-top: 0; }
+    .stage.head div:nth-child(n+3), .stage .num { text-align: right; }
+    .stage.worst { background: var(--amber-bg); }
+    .stage.worst .lost { color: var(--amber); font-weight: 700; }
+    .track { height: 14px; background: #eef0f3; border-radius: 0 4px 4px 0; }
+    .fill { height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; transition: width .25s; }
+    .name small { display: block; color: var(--text-2); font-size: 12px; }
+    .what-if { display: grid; grid-template-columns: 1fr auto; gap: 8px 20px; align-items: center; }
+    .what-if label { font-size: 14px; }
+    input[type=range] { width: 100%; accent-color: var(--accent); }
+    .result b { font-size: 26px; font-variant-numeric: tabular-nums; }
+    .result { text-align: right; }
+    .result span { display: block; font-size: 13px; color: var(--text-2); }
+    .empty { color: var(--text-2); padding: 12px 0; }
     footer { color: var(--text-2); font-size: 13px; padding-bottom: 32px; }
-    dialog { border: 0; border-radius: 10px; padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-sizing: border-box; box-shadow: 0 8px 30px rgba(0,0,0,.2); }
+    dialog { border: 0; border-radius: 8px; padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-shadow: 0 8px 30px rgba(0,0,0,.2); }
     dialog dt { font-weight: 600; margin-top: 10px; } dialog dd { margin: 2px 0 0; color: var(--text-2); }
-    :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    @media (max-width: 720px) {
+      .kpis { grid-template-columns: 1fr 1fr; }
+      .kpi:first-child { grid-column: 1 / -1; }
+      .stage { grid-template-columns: 1fr 1fr 1fr; gap: 6px 10px; }
+      .stage .name, .stage .track { grid-column: 1 / -1; }
+      .stage.head { display: none; }
+      .stage .num { text-align: left; font-size: 13px; }
+      .stage .num::before { content: attr(data-label); display: block; font-size: 11px; color: var(--text-2); }
+      .what-if { grid-template-columns: 1fr; }
+      .result { text-align: left; }
+    }
+    @media (prefers-reduced-motion: reduce) { .fill { transition: none; } }
   </style>
 </head>
 <body>
   <header>
-    <h1>Show where specialty-therapy patients drop out before their first fill</h1>
+    <h1>Where patients drop out before their first fill</h1>
     <button class="btn" id="about">About</button>
   </header>
   <main>
-    <section class="panel" id="app">
-      <!-- The prototype: one screen, real inputs that recompute results from the data in this folder. -->
+    <section class="panel" aria-label="Filters and summary">
+      <div class="filters">
+        <label>Payer type <select id="payer"><option value="">All payers</option><option>Commercial</option><option>Medicare</option><option>Medicaid</option></select></label>
+        <label>Referral channel <select id="channel"><option value="">All channels</option><option value="e-referral">E-referral</option><option value="fax">Fax</option></select></label>
+        <label>Prescriber setting <select id="setting"><option value="">All settings</option><option value="community">Community practice</option><option value="academic">Academic centre</option></select></label>
+      </div>
+      <div class="kpis" aria-live="polite">
+        <div class="kpi"><b id="k-enrolled">–</b><span>patients enrolled at the hub</span></div>
+        <div class="kpi"><b id="k-filled">–</b><span id="k-filled-sub">reached first fill</span></div>
+        <div class="kpi alert"><b id="k-worst">–</b><span id="k-worst-sub">lost at the worst stage</span></div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="funnel-title">
+      <h2 id="funnel-title">Stage by stage</h2>
+      <div class="stage head" aria-hidden="true"><div>Stage</div><div>Patients reaching it</div><div>Of enrolled</div><div>Median days here</div><div>Lost here</div></div>
+      <div id="funnel"><div class="empty" style="height:290px">Loading patient journeys.</div></div>
+    </section>
+
+    <section class="panel" aria-labelledby="whatif-title">
+      <h2 id="whatif-title">If the worst stage improves</h2>
+      <div class="what-if">
+        <label for="lift">Raise conversion at <b id="w-stage">the worst stage</b> by <b id="lift-out">10</b> points</label>
+        <div class="result" aria-live="polite"><b id="recovered">–</b><span>more patients reach first fill</span></div>
+        <input type="range" id="lift" min="0" max="25" step="1" value="10">
+      </div>
     </section>
   </main>
-  <footer>Independent prototype built for BlueMatter by Aditya Gupta. Not affiliated with BlueMatter. Synthetic data.</footer>
+  <footer>Independent prototype built for BlueMatter by Aditya Gupta. Not affiliated with BlueMatter. Synthetic data for one fictional oncology therapy, patients enrolled Jan to Aug 2026.</footer>
 
   <dialog id="intro" aria-labelledby="intro-title">
-    <h2 id="intro-title" style="margin:0 0 4px;font-size:18px">Show where specialty-therapy patients drop out before their first fill</h2>
+    <h2 id="intro-title" style="margin:0 0 4px;font-size:18px">Where patients drop out before their first fill</h2>
     <dl id="intro-body"></dl>
     <form method="dialog" style="margin-top:16px"><button class="btn btn-blue">Try it</button></form>
   </dialog>
   <script>
-    // Intro dialog from project.json (copied next to this page by check.sh); shown once per browser.
     const intro = document.getElementById("intro");
     fetch("project.json").then((r) => r.json()).then(({ intro: i }) => {
       const rows = [["The problem", i.problem], ["Evidence", i.evidence], ["What this does", i.solution], ["Try first", i.tryFirst]];
-      document.getElementById("intro-body").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd></dd>`).join("");
+      document.getElementById("intro-body").innerHTML = rows.map(([k]) => `<dt>${k}</dt><dd></dd>`).join("");
       document.querySelectorAll("#intro-body dd").forEach((dd, n) => (dd.textContent = rows[n][1]));
       if (!localStorage.getItem("introSeen")) { intro.showModal(); localStorage.setItem("introSeen", "1"); }
     }).catch(() => {});
     document.getElementById("about").onclick = () => intro.showModal();
+
+    // Same funnel logic as analysis.py: patient rows are [payer, channel, setting, lastStage, daysInEachStage[], daysStalledIfLost].
+    const $ = (id) => document.getElementById(id);
+    const median = (a) => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+    const pct = (a, b) => (b ? (100 * a) / b : 0);
+    const fmt = (n) => n.toLocaleString("en-US");
+    let DATA;
+
+    function compute() {
+      const [payer, channel, setting] = [$("payer").value, $("channel").value, $("setting").value];
+      const rows = DATA.patients.filter((r) => (!payer || r[0] === payer) && (!channel || r[1] === channel) && (!setting || r[2] === setting));
+      const stages = DATA.stages.map((name, i) => {
+        const n = i + 1;
+        const reached = rows.filter((r) => r[3] >= n);
+        const lost = reached.filter((r) => r[3] === n && r[5] !== null);
+        return { name, reached: reached.length, lost: lost.length,
+                 daysToNext: median(reached.filter((r) => r[4].length >= n).map((r) => r[4][i])),
+                 daysStalled: median(lost.map((r) => r[5])) };
+      });
+      return { rows, stages };
+    }
+
+    function render() {
+      const { rows, stages } = compute();
+      const enrolled = stages[0].reached, filled = stages[4].reached;
+      $("k-enrolled").textContent = fmt(enrolled);
+      if (!enrolled) {
+        $("funnel").innerHTML = '<div class="empty">No patients match these filters. Set one filter back to "All".</div>';
+        ["k-filled", "k-worst", "recovered"].forEach((id) => ($(id).textContent = "–"));
+        return;
+      }
+      const wi = stages.reduce((b, s, i) => (s.lost > stages[b].lost ? i : b), 0);
+      const w = stages[wi];
+      $("k-filled").textContent = `${pct(filled, enrolled).toFixed(1)}%`;
+      $("k-filled-sub").textContent = `reached first fill (${fmt(filled)} patients)`;
+      $("k-worst").textContent = w.lost ? `${pct(w.lost, enrolled).toFixed(1)}%` : "0%";
+      $("k-worst-sub").textContent = w.lost
+        ? `lost after ${w.name.toLowerCase()}, stalled a median ${w.daysStalled} days`
+        : "no patients lost";
+
+      $("funnel").innerHTML = stages.map((s, i) => `
+        <div class="stage${s.lost && i === wi ? " worst" : ""}">
+          <div class="name">${s.name}${i ? `<small>${pct(s.reached, stages[i - 1].reached).toFixed(1)}% of the stage before</small>` : ""}</div>
+          <div class="track" title="${fmt(s.reached)} patients reached ${s.name.toLowerCase()}"><div class="fill" style="width:${pct(s.reached, enrolled)}%"></div></div>
+          <div class="num" data-label="Of enrolled">${pct(s.reached, enrolled).toFixed(1)}%</div>
+          <div class="num" data-label="Median days here">${s.daysToNext ?? "–"}</div>
+          <div class="num lost" data-label="Lost here">${i < 4 ? fmt(s.lost) : "–"}</div>
+        </div>`).join("");
+
+      // What-if: conversion out of the worst stage rises by `lift` points; later stages convert as they do now.
+      const lift = +$("lift").value;
+      $("lift-out").textContent = lift;
+      $("w-stage").textContent = w.lost ? `"${w.name}"` : "the worst stage";
+      const next = stages[wi + 1];
+      const downstream = next && next.reached ? filled / next.reached : 0;
+      const headroom = w.reached - (next ? next.reached : w.reached);
+      $("recovered").textContent = w.lost ? fmt(Math.round(Math.min(w.reached * lift / 100, headroom) * downstream)) : "0";
+    }
+
+    fetch("data.json").then((r) => r.json()).then((d) => { DATA = d; render(); })
+      .catch(() => ($("funnel").innerHTML = '<div class="empty">Could not load data.json. Serve this folder over http, not file://.</div>'));
+    ["payer", "channel", "setting", "lift"].forEach((id) => $(id).addEventListener("input", render));
   </script>
 </body>
 </html>

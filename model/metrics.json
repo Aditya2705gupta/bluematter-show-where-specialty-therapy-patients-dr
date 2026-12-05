@@ -1,0 +1,22 @@
+{
+  "test_patients": 720,
+  "test_dropouts": 334,
+  "flagged": 216,
+  "flagged_pct": 30.0,
+  "baseline_recall_pct": 35.3,
+  "model_recall_pct": 36.2,
+  "baseline_precision_pct": 54.6,
+  "model_precision_pct": 56.0,
+  "overall_dropout_pct": 46.4,
+  "baseline_auc": 0.567,
+  "model_auc": 0.598,
+  "odds_ratios": {
+    "payer_type_Medicaid": 1.54,
+    "prescriber_setting_community": 1.23,
+    "referral_channel_fax": 1.08,
+    "payer_type_Medicare": 1.06,
+    "age_band_65+": 1.06,
+    "age_band_45-64": 0.94,
+    "copay_assist_1": 0.59
+  }
+}
