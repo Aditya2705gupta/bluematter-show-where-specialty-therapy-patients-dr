@@ -3,7 +3,7 @@
 An independent project on **BlueMatter**, built with public information by Aditya Gupta, B.Tech, NSUT.
 It is not affiliated with or endorsed by BlueMatter.
 
-**Live prototype:** {{LIVE_URL}}  ·  **Report:** [report/report.pdf](report/report.pdf)
+**Live prototype:** https://bluematter-show-where-specialty-the.vercel.app  ·  **Report:** [report/report.pdf](report/report.pdf)
 
 > Synthetic data, generated to match public facts. Findings are illustrative, not the company's real numbers.
 
