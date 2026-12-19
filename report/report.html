@@ -109,9 +109,19 @@
     baseline, on a 70/30 stratified split.</p>
 
   <h3>Prototype</h3>
-  <p>One static screen: payer, channel and setting filters recompute the five-stage funnel in the browser, the worst stage
-    is shaded amber with its loss and stall time in the top row, and a slider shows how many more patients reach first fill
-    if that stage improves.</p>
+  <p>One page with two views behind a switch. The customer view is the brand's patient-services lead in a simple tool: four
+    taps go from "starts are below forecast" to the stage that loses the most patients, why they were lost, the size of the
+    fix, and assigning it to the hub, with today's single fill rate to compare. The Blue Matter team view is the analyst's
+    funnel: payer, channel and setting filters recompute the five stages in the browser, the worst stage is shaded amber, a
+    slider sizes the gain, and each number links to its SQL query and CSV.</p>
+  <figure>
+    <img src="screens/prototype-customer.png" alt="Customer view: the tool shows prior auth submitted losing 504 patients, and 162 of them closed with no appeal filed">
+    <figcaption>Customer view, second tap: the stage that loses the most patients and why. Synthetic data.</figcaption>
+  </figure>
+  <figure>
+    <img src="screens/prototype-team.png" alt="Team view: filters, 2,400 enrolled, 53.7% reached first fill, 21.0% lost after prior auth submitted, stage table and what-if slider at 172 patients">
+    <figcaption>Blue Matter team view: the funnel, the what-if and the links to the SQL. Synthetic data.</figcaption>
+  </figure>
 
   <h2 class="page">5. Findings</h2>
   <figure>

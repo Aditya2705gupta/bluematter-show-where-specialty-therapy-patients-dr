@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,33 +7,157 @@
   <title>Where patients drop out before their first fill</title>
   <style>
     :root {
-      --page: #f4f5f7; --panel: #fff; --text: #1d2228; --text-2: #5b6470; --line: #dfe3e8;
-      --bar: #9aa4b1; --accent: #1f5fbf; --amber: #b45309; --amber-bg: #fdf3e7;
+      --page: #f3f4f7; --panel: #fff; --text: #1b2330; --text-2: #5c6575; --line: #e1e4ea;
+      --accent: #1f4f9c; --accent-ink: #fff; --accent-bg: #e7eef9; --accent-text: #1f4f9c;
+      --green: #1d7a46; --green-bg: #e5f4eb; --amber: #8f5600; --amber-bg: #fdf1dc; --red: #b3261e; --red-bg: #fbe9e8;
+      --slate: #2c3440; --slate-bg: #eceff3; --panel-line: #d5dbe3; --track: #e6e8ec; --bar: #8a919c;
+      --howto-bg: #fff8e6; --howto-line: #f0d28a; --track-off: #c3cad3; --frame: #1b1d22;
+      /* the phone keeps the tool's own light look in both themes */
+      --app-bg: #f3f5f9; --app-card: #fff; --app-text: #1b2330; --app-text-2: #5c6575; --app-line: #e3e6ec;
+      --app-navy: #1f4f9c; --app-green: #1d7a46; --app-green-bg: #e5f4eb; --app-amber: #8f5600; --app-amber-bg: #fdf1dc;
+      --app-red: #b3261e; --app-red-bg: #fbe9e8; --app-bar: #9aa4b1;
+    }
+    [data-theme="dark"] {
+      color-scheme: dark;
+      --page: #111318; --panel: #1b1e24; --text: #e8e9ec; --text-2: #a6abb5; --line: #32363e;
+      --accent: #5b8ee6; --accent-ink: #0c1424; --accent-bg: #1b2740; --accent-text: #a9c4f5;
+      --green: #5cc985; --green-bg: #17301f; --amber: #e8bd6a; --amber-bg: #2f2711; --red: #ff8a80; --red-bg: #3a1c1c;
+      --slate: #0a0c10; --slate-bg: #16191e; --panel-line: #2b2f37; --track: #2a2e36; --bar: #7d8592;
+      --howto-bg: #2f2711; --howto-line: #6b5520; --track-off: #3a3e46; --frame: #000;
     }
     * { box-sizing: border-box; }
-    body { font: 15px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif; margin: 0; color: var(--text); background: var(--page); }
-    header, main, footer { max-width: 980px; margin: 0 auto; padding: 0 20px; }
-    header { display: flex; align-items: center; gap: 12px; padding-top: 24px; }
+    body { font: 15px/1.45 "Segoe UI", "Helvetica Neue", Arial, sans-serif; margin: 0; color: var(--text); background: var(--page); }
+    header, main, footer, .story, .switchbar, .live { max-width: 1120px; margin-left: auto; margin-right: auto; padding: 0 20px; }
+    header { display: flex; align-items: center; gap: 14px; padding-top: 22px; }
     h1 { font-size: 21px; margin: 0; flex: 1; }
-    h2 { font-size: 16px; margin: 0 0 12px; }
-    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 20px; margin: 16px 0; }
-    .btn { border: 1px solid var(--line); border-radius: 6px; padding: 7px 12px; font: 600 14px inherit; font-family: inherit; background: var(--panel); color: var(--text); cursor: pointer; }
-    .btn-blue { background: var(--accent); border-color: var(--accent); color: #fff; }
+    h2 { font-size: 16px; margin: 0 0 10px; }
+    main { margin-top: 10px; }
+    .btn { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; font: 600 14px/1.2 inherit; font-family: inherit; background: var(--panel); color: var(--text); cursor: pointer; }
+    .btn-accent { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    footer { color: var(--text-2); font-size: 13px; padding-top: 20px; padding-bottom: 32px; }
+    .muted { color: var(--text-2); font-size: 13px; }
+
+    /* flowchart */
+    .story { margin-top: 14px; }
+    .story-in { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 18px; display: flex; flex-direction: column; gap: 10px; }
+    .flow-row { display: flex; align-items: center; gap: 12px; }
+    .flow-label { flex: none; width: 52px; font-size: 13px; font-weight: 700; color: var(--red); }
+    .flow-label.fix { color: var(--green); }
+    .flow { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 0; }
+    .flow li { position: relative; font-size: 13px; padding: 5px 10px; border-radius: 999px; background: var(--slate-bg); white-space: nowrap; }
+    .flow li + li { margin-left: 22px; }
+    .flow li + li::before { content: ""; position: absolute; left: -16px; top: 50%; width: 10px; border-top: 1.5px solid var(--text-2); }
+    .flow li + li::after { content: ""; position: absolute; left: -9px; top: calc(50% - 3px); border: 3.5px solid transparent; border-left: 4px solid var(--text-2); }
+    .flow .bad { background: var(--red-bg); color: var(--red); }
+    .flow .new { background: var(--accent); color: var(--accent-ink); font-weight: 600; }
+    .flow .good { background: var(--green-bg); color: var(--green); font-weight: 600; }
+    .flow-note { margin: 0; font-size: 13px; color: var(--text-2); }
+    @media (max-width: 600px) { .flow-row { flex-direction: column; align-items: flex-start; gap: 4px; } .flow li { white-space: normal; } }
+
+    /* switches */
+    .switchbar { margin-top: 18px; }
+    .viewswitch { display: inline-flex; align-items: center; gap: 12px; background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 8px 16px; }
+    .viewswitch .side { font-weight: 700; font-size: 15px; color: var(--text-2); cursor: pointer; user-select: none; }
+    .viewswitch .side.on { color: var(--text); }
+    .switch { position: relative; width: 56px; height: 30px; flex: none; border: 0; border-radius: 999px; background: var(--accent); cursor: pointer; padding: 0; }
+    .switch[aria-checked="true"] { background: var(--slate); box-shadow: inset 0 0 0 1px var(--track-off); }
+    .switch .knob { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+    .switch[aria-checked="true"] .knob { transform: translateX(26px); }
+    .theme { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; color: var(--text-2); }
+    .theme .switch { width: 44px; height: 24px; background: var(--track-off); }
+    .theme .switch .knob { width: 18px; height: 18px; }
+    .theme .switch[aria-checked="true"] { background: var(--accent); box-shadow: none; }
+    .theme .switch[aria-checked="true"] .knob { transform: translateX(20px); }
+    @media (prefers-reduced-motion: no-preference) { .switch, .switch .knob { transition: all .2s; } }
+    .live { margin-top: 14px; font-size: 14px; display: flex; align-items: center; gap: 8px; }
+    .live b { white-space: nowrap; color: var(--green); }
+    .live-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #1fa34a; }
+    @media (prefers-reduced-motion: no-preference) { .live-dot { animation: live 1.6s ease-out infinite; } }
+    @keyframes live { 0% { box-shadow: 0 0 0 0 rgba(31,163,74,.5); } 100% { box-shadow: 0 0 0 8px rgba(31,163,74,0); } }
+
+    /* the two sides */
+    .side-tag { display: inline-block; font-size: 13px; font-weight: 700; border-radius: 999px; padding: 3px 10px; margin-bottom: 8px; }
+    .cust .side-tag { background: var(--accent-bg); color: var(--accent-text); }
+    .team .side-tag { background: var(--line); color: var(--text); }
+    .cust { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+    .cust:not([hidden]) { display: grid; grid-template-columns: 1fr 360px; gap: 28px; align-items: start; }
+    .team { background: var(--slate-bg); border-radius: 14px; padding: 16px; }
+    .howto { background: var(--howto-bg); border: 1px solid var(--howto-line); border-radius: 10px; padding: 10px 12px; font-size: 14px; margin: 12px 0; }
+    .howto b { display: block; margin-bottom: 2px; }
+
+    /* segmented control */
+    .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+    .seg input { position: absolute; opacity: 0; pointer-events: none; }
+    .seg label { padding: 7px 12px; cursor: pointer; font-size: 14px; border-left: 1px solid var(--line); }
+    .seg label:first-of-type { border-left: 0; }
+    .seg input:checked + label { background: var(--accent); color: var(--accent-ink); }
+    .seg input:focus-visible + label { outline: 2px solid var(--accent); outline-offset: -2px; }
+
+    /* the client's question, step by step */
+    .clock { list-style: none; margin: 14px 0 0; padding: 0; }
+    .clock li { display: grid; grid-template-columns: 26px 1fr; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--text-2); }
+    .clock li b { font-weight: 600; }
+    .clock li.past { color: var(--text); }
+    .clock li.now { color: var(--text); background: var(--accent-bg); margin: 0 -8px; padding: 8px; border-radius: 6px; border-top-color: transparent; }
+    .clock li.now b { color: var(--accent-text); }
+    .next-row { display: flex; gap: 10px; align-items: center; margin-top: 12px; flex-wrap: wrap; }
+    @media (prefers-reduced-motion: no-preference) { .pulse { animation: nudge 1.6s ease-in-out infinite; } }
+    @keyframes nudge { 0%, 100% { box-shadow: 0 0 0 0 rgba(31,79,156,.5); } 50% { box-shadow: 0 0 0 6px rgba(31,79,156,0); } }
+
+    /* phone: the client's patient-services tool, neutral style with the firm's name */
+    .phone { border: 8px solid var(--frame); border-radius: 30px; overflow: hidden; background: var(--app-bg); color: var(--app-text); }
+    .appbar { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; background: var(--app-navy); color: #fff; }
+    .appbar .wordmark { font-weight: 700; font-size: 16px; }
+    .appbar span:last-child { font-size: 13px; opacity: .85; }
+    .screen { padding: 14px 12px 16px; display: grid; gap: 12px; min-height: 520px; align-content: start; }
+    .acard { background: var(--app-card); border-radius: 12px; padding: 14px; display: grid; gap: 6px; }
+    .acard h3 { margin: 0; font-size: 15px; }
+    .acard p { margin: 0; font-size: 13.5px; color: var(--app-text-2); }
+    .big { display: flex; gap: 18px; }
+    .big b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+    .big span { font-size: 12.5px; color: var(--app-text-2); }
+    .status { border-radius: 12px; padding: 14px; display: grid; gap: 6px; }
+    .status strong { font-size: 15px; }
+    .status p { margin: 0; font-size: 13.5px; }
+    .st-wait { background: var(--app-card); }
+    .st-ok { background: var(--app-green-bg); color: var(--app-green); }
+    .st-risk { background: var(--app-amber-bg); color: var(--app-amber); }
+    .st-bad { background: var(--app-red-bg); color: var(--app-red); }
+    .mini { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 13px; }
+    .mini li { display: grid; grid-template-columns: 1fr 48px; gap: 2px 8px; align-items: center; font-variant-numeric: tabular-nums; }
+    .mini li span:nth-child(2) { text-align: right; }
+    .mini .mtrack { grid-column: 1 / -1; height: 8px; background: var(--app-line); border-radius: 4px; overflow: hidden; }
+    .mini .mfill { height: 100%; background: var(--app-bar); }
+    .mini .hot { color: var(--app-amber); font-weight: 700; }
+    .mini .hot .mfill { background: var(--app-amber); }
+    .abtn { border: 0; border-radius: 10px; padding: 12px; font: 600 15px inherit; font-family: inherit; background: var(--app-navy); color: #fff; cursor: pointer; width: 100%; }
+    .phone :focus-visible { outline: 2px solid var(--app-navy); outline-offset: 2px; }
+
+    /* team view */
+    .team .panel { background: var(--panel); border: 1px solid var(--panel-line); border-radius: 10px; overflow: hidden; }
+    .team .panel + .panel { margin-top: 16px; }
+    .panel-bar { background: var(--slate); color: #fff; padding: 10px 18px; font-weight: 600; font-size: 14px; display: flex; justify-content: space-between; }
+    .panel-bar span { font-weight: 400; opacity: .75; }
+    .panel-body { padding: 18px; }
+    .src-note { margin: 0 0 14px; padding: 8px 10px; background: var(--amber-bg); color: var(--amber); border-radius: 6px; font-size: 13px; }
     .filters { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: end; }
     .filters label { display: grid; gap: 4px; font-size: 13px; color: var(--text-2); }
-    select { font: inherit; padding: 6px 8px; border: 1px solid #b9c0c8; border-radius: 6px; background: #fff; color: var(--text); min-width: 150px; }
+    select { font: inherit; padding: 6px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); color: var(--text); min-width: 150px; }
     .kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
     .kpi { border-top: 3px solid var(--line); padding-top: 8px; }
     .kpi.alert { border-top-color: var(--amber); }
     .kpi b { display: block; font-size: 26px; font-variant-numeric: tabular-nums; }
+    .kpi.alert b { color: var(--amber); }
     .kpi span { font-size: 13px; color: var(--text-2); }
     .stage { display: grid; grid-template-columns: 190px 1fr 92px 92px 92px; gap: 12px; align-items: center; padding: 10px 8px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
     .stage.head { font-size: 12px; color: var(--text-2); border-bottom-width: 2px; padding-top: 0; }
     .stage.head div:nth-child(n+3), .stage .num { text-align: right; }
     .stage.worst { background: var(--amber-bg); }
     .stage.worst .lost { color: var(--amber); font-weight: 700; }
-    .track { height: 14px; background: #eef0f3; border-radius: 0 4px 4px 0; }
+    .track { height: 14px; background: var(--track); border-radius: 0 4px 4px 0; }
     .fill { height: 100%; background: var(--bar); border-radius: 0 4px 4px 0; transition: width .25s; }
+    .stage.worst .fill { background: var(--amber); }
     .name small { display: block; color: var(--text-2); font-size: 12px; }
     .what-if { display: grid; grid-template-columns: 1fr auto; gap: 8px 20px; align-items: center; }
     .what-if label { font-size: 14px; }
@@ -42,10 +166,17 @@
     .result { text-align: right; }
     .result span { display: block; font-size: 13px; color: var(--text-2); }
     .empty { color: var(--text-2); padding: 12px 0; }
-    footer { color: var(--text-2); font-size: 13px; padding-bottom: 32px; }
-    dialog { border: 0; border-radius: 8px; padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-shadow: 0 8px 30px rgba(0,0,0,.2); }
+    .verify p { margin: 0 0 8px; font-size: 14px; color: var(--text-2); }
+    .verify ul { margin: 0; padding-left: 18px; font-size: 14px; }
+    .verify li { margin-bottom: 4px; }
+    .verify a { color: var(--accent-text); font-weight: 600; }
+    dialog { background: var(--panel); color: var(--text); border: 0; border-radius: 10px; padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-shadow: 0 8px 30px rgba(0,0,0,.25); }
     dialog dt { font-weight: 600; margin-top: 10px; } dialog dd { margin: 2px 0 0; color: var(--text-2); }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    @media (max-width: 860px) {
+      .cust:not([hidden]) { grid-template-columns: 1fr; }
+      .phone { max-width: 360px; width: 100%; justify-self: center; }
+    }
     @media (max-width: 720px) {
       .kpis { grid-template-columns: 1fr 1fr; }
       .kpi:first-child { grid-column: 1 / -1; }
@@ -57,57 +188,156 @@
       .what-if { grid-template-columns: 1fr; }
       .result { text-align: left; }
     }
+    @media (max-width: 600px) { header { flex-wrap: wrap; } header h1 { flex-basis: 100%; } .theme { margin-right: auto; } }
+    @media (max-width: 480px) {
+      .viewswitch { gap: 8px; padding: 8px 12px; }
+      .viewswitch .side { font-size: 14px; }
+      select { min-width: 0; width: 100%; }
+      .filters label { flex: 1 1 100%; }
+    }
     @media (prefers-reduced-motion: reduce) { .fill { transition: none; } }
   </style>
+  <script>
+    // Live site only (*.vercel.app): usage goes to PostHog. Locally and in ./check.sh nothing is tracked.
+    const live = location.hostname.endsWith(".vercel.app");
+    window.track = () => {};
+    if (live) {
+      const s = document.createElement("script");
+      s.src = "https://us.i.posthog.com/static/array.js";
+      s.async = true;
+      s.onload = () => {
+        window.posthog.init("phc_tyJh4sL4Merm9C9ewi76XCGo4HarQcCXthbJfKyQY4tc", { api_host: "https://us.i.posthog.com", person_profiles: "identified_only", autocapture: false });
+        window.track = (event, props = {}) => window.posthog.capture(event, { project: document.title, ...props });
+        window.track("screen_viewed");
+      };
+      document.head.append(s);
+    }
+    // Theme before first paint, so the page does not flash: dark unless the visitor chose light.
+    document.documentElement.dataset.theme = localStorage.getItem("theme") === "light" ? "light" : "dark";
+  </script>
 </head>
 <body>
   <header>
     <h1>Where patients drop out before their first fill</h1>
+    <span class="theme">Dark theme <button class="switch" id="themetoggle" role="switch" aria-checked="true" aria-label="Dark theme"><span class="knob"></span></button></span>
+    <button class="btn btn-accent" id="g-start">Guide me</button>
     <button class="btn" id="about">About</button>
   </header>
+
+  <section class="story" aria-label="The problem and the fix">
+    <div class="story-in">
+      <div class="flow-row">
+        <span class="flow-label">Today</span>
+        <ol class="flow">
+          <li>Starts below forecast</li><li>Hub and pharmacy files joined</li><li>One fill rate: 53.7%</li><li class="bad">"Which step?"</li><li class="bad">Analysis rebuilt by hand</li>
+        </ol>
+      </div>
+      <div class="flow-row">
+        <span class="flow-label fix">Fix</span>
+        <ol class="flow">
+          <li>Starts below forecast</li><li>Hub and pharmacy files joined</li><li class="new">Stage view: prior auth loses 21.0%</li><li>Appeal every PA denial</li><li class="good">About 172 more first fills</li>
+        </ol>
+      </div>
+      <p class="flow-note">Synthetic data: 2,400 sample patients for one fictional oncology therapy.</p>
+    </div>
+  </section>
+
+  <div class="switchbar">
+    <div class="viewswitch">
+      <span class="side side-c on" data-view="cust">Customer view</span>
+      <button class="switch" id="viewtoggle" role="switch" aria-checked="false" aria-label="Show the Blue Matter team view"><span class="knob"></span></button>
+      <span class="side side-t" data-view="team">Blue Matter team view</span>
+    </div>
+  </div>
+  <p class="live"><span class="live-dot" aria-hidden="true"></span><b>Live prototype</b> <span id="live-hint">Tap the button in the phone to follow the client's question.</span></p>
+
   <main>
-    <section class="panel" aria-label="Filters and summary">
-      <div class="filters">
-        <label>Payer type <select id="payer"><option value="">All payers</option><option>Commercial</option><option>Medicare</option><option>Medicaid</option></select></label>
-        <label>Referral channel <select id="channel"><option value="">All channels</option><option value="e-referral">E-referral</option><option value="fax">Fax</option></select></label>
-        <label>Prescriber setting <select id="setting"><option value="">All settings</option><option value="community">Community practice</option><option value="academic">Academic centre</option></select></label>
+    <section class="cust" id="cust" aria-labelledby="cust-title">
+      <div>
+        <span class="side-tag">Customer view</span>
+        <h2 id="cust-title">The brand's patient-services lead asks why starts are low</h2>
+        <div class="seg" role="radiogroup" aria-label="Version of the tool">
+          <input type="radio" name="mode" id="m-today" value="today"><label for="m-today">Today's fill report</label>
+          <input type="radio" name="mode" id="m-new" value="new" checked><label for="m-new">With the stage view</label>
+        </div>
+        <div class="howto" id="howto" aria-live="polite"></div>
+        <ol class="clock" id="clock"></ol>
+        <div class="next-row">
+          <button class="btn" id="restart">Start over</button>
+        </div>
       </div>
-      <div class="kpis" aria-live="polite">
-        <div class="kpi"><b id="k-enrolled">–</b><span>patients enrolled at the hub</span></div>
-        <div class="kpi"><b id="k-filled">–</b><span id="k-filled-sub">reached first fill</span></div>
-        <div class="kpi alert"><b id="k-worst">–</b><span id="k-worst-sub">lost at the worst stage</span></div>
+      <div class="phone">
+        <div class="appbar"><span class="wordmark">Blue Matter</span><span>Patient starts</span></div>
+        <div class="screen" id="screen" aria-live="polite"><div class="acard"><p>Loading patient journeys.</p></div></div>
       </div>
     </section>
 
-    <section class="panel" aria-labelledby="funnel-title">
-      <h2 id="funnel-title">Stage by stage</h2>
-      <div class="stage head" aria-hidden="true"><div>Stage</div><div>Patients reaching it</div><div>Of enrolled</div><div>Median days here</div><div>Lost here</div></div>
-      <div id="funnel"><div class="empty" style="height:290px">Loading patient journeys.</div></div>
-    </section>
+    <section class="team" id="team" aria-labelledby="funnel-title" hidden>
+      <span class="side-tag">Blue Matter team view</span>
+      <div class="panel">
+        <div class="panel-bar">Funnel from hub enrolment to first fill <span>internal</span></div>
+        <div class="panel-body">
+          <h2 id="funnel-title">Stage by stage</h2>
+          <p class="src-note" id="src-note">Synthetic data, not a real brand's patients.</p>
+          <div class="filters">
+            <label>Payer type <select id="payer"><option value="">All payers</option><option>Commercial</option><option>Medicare</option><option>Medicaid</option></select></label>
+            <label>Referral channel <select id="channel"><option value="">All channels</option><option value="e-referral">E-referral</option><option value="fax">Fax</option></select></label>
+            <label>Prescriber setting <select id="setting"><option value="">All settings</option><option value="community">Community practice</option><option value="academic">Academic centre</option></select></label>
+          </div>
+          <div class="kpis" aria-live="polite">
+            <div class="kpi"><b id="k-enrolled">–</b><span>patients enrolled at the hub</span></div>
+            <div class="kpi"><b id="k-filled">–</b><span id="k-filled-sub">reached first fill</span></div>
+            <div class="kpi alert"><b id="k-worst">–</b><span id="k-worst-sub">lost at the worst stage</span></div>
+          </div>
+          <div class="stage head" aria-hidden="true" style="margin-top:16px"><div>Stage</div><div>Patients reaching it</div><div>Of enrolled</div><div>Median days here</div><div>Lost here</div></div>
+          <div id="funnel"><div class="empty" style="height:290px">Loading patient journeys.</div></div>
+        </div>
+      </div>
 
-    <section class="panel" aria-labelledby="whatif-title">
-      <h2 id="whatif-title">If the worst stage improves</h2>
-      <div class="what-if">
-        <label for="lift">Raise conversion at <b id="w-stage">the worst stage</b> by <b id="lift-out">10</b> points</label>
-        <div class="result" aria-live="polite"><b id="recovered">–</b><span>more patients reach first fill</span></div>
-        <input type="range" id="lift" min="0" max="25" step="1" value="10">
+      <div class="panel">
+        <div class="panel-bar">If the worst stage improves <span>internal</span></div>
+        <div class="panel-body">
+          <div class="what-if">
+            <label for="lift">Raise conversion at <b id="w-stage">the worst stage</b> by <b id="lift-out">10</b> points</label>
+            <div class="result" aria-live="polite"><b id="recovered">–</b><span>more patients reach first fill</span></div>
+            <input type="range" id="lift" min="0" max="25" step="1" value="10">
+          </div>
+          <p class="muted">Later stages are assumed to convert as they do today.</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-bar">Check the numbers <span>source</span></div>
+        <div class="panel-body verify">
+          <p>The sample patients are in the CSV files; these SQL queries count them.</p>
+          <ul>
+            <li><a href="https://github.com/Aditya2705gupta/bluematter-show-where-specialty-therapy-patients-dr/blob/main/sql/queries.sql#L5-L17" target="_blank" rel="noopener">Funnel SQL</a> (patients reaching each stage, lost here)</li>
+            <li><a href="https://github.com/Aditya2705gupta/bluematter-show-where-specialty-therapy-patients-dr/blob/main/sql/queries.sql#L19-L32" target="_blank" rel="noopener">Days in each stage SQL</a> (median days here)</li>
+            <li><a href="https://github.com/Aditya2705gupta/bluematter-show-where-specialty-therapy-patients-dr/blob/main/sql/queries.sql#L34-L57" target="_blank" rel="noopener">Worst stage SQL</a> (lost patients and median days stalled)</li>
+            <li><a href="https://github.com/Aditya2705gupta/bluematter-show-where-specialty-therapy-patients-dr/blob/main/sql/queries.sql#L72-L79" target="_blank" rel="noopener">Exit reasons SQL</a> (denied vs appeal not filed)</li>
+            <li><a href="https://github.com/Aditya2705gupta/bluematter-show-where-specialty-therapy-patients-dr/blob/main/sql/queries.sql#L109-L123" target="_blank" rel="noopener">Prior auth approval by payer SQL</a></li>
+            <li><a href="https://github.com/Aditya2705gupta/bluematter-show-where-specialty-therapy-patients-dr/blob/main/data/patients.csv" target="_blank" rel="noopener">data/patients.csv</a> (one row per patient) and <a href="https://github.com/Aditya2705gupta/bluematter-show-where-specialty-therapy-patients-dr/blob/main/data/stage_events.csv" target="_blank" rel="noopener">data/stage_events.csv</a> (one row per stage reached)</li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>
-  <footer>Independent prototype built for BlueMatter by Aditya Gupta. Not affiliated with BlueMatter. Synthetic data for one fictional oncology therapy, patients enrolled Jan to Aug 2026.</footer>
+  <footer>Independent prototype by Aditya Gupta. Not affiliated with Blue Matter. The name and colours belong to Blue Matter and are used only to illustrate the idea; the screens are mock-ups. Synthetic data for one fictional oncology therapy, patients enrolled Jan to Aug 2026.</footer>
 
   <dialog id="intro" aria-labelledby="intro-title">
     <h2 id="intro-title" style="margin:0 0 4px;font-size:18px">Where patients drop out before their first fill</h2>
     <dl id="intro-body"></dl>
-    <form method="dialog" style="margin-top:16px"><button class="btn btn-blue">Try it</button></form>
+    <form method="dialog" style="margin-top:16px"><button class="btn btn-accent">Try it</button></form>
   </dialog>
   <script>
+    // Intro dialog from project.json (copied next to this page by check.sh); shown once per browser.
     const intro = document.getElementById("intro");
     fetch("project.json").then((r) => r.json()).then(({ intro: i }) => {
       const rows = [["The problem", i.problem], ["Evidence", i.evidence], ["What this does", i.solution], ["Try first", i.tryFirst]];
-      document.getElementById("intro-body").innerHTML = rows.map(([k]) => `<dt>${k}</dt><dd></dd>`).join("");
+      document.getElementById("intro-body").innerHTML = rows.map(() => "<dt></dt><dd></dd>").join("");
+      document.querySelectorAll("#intro-body dt").forEach((dt, n) => (dt.textContent = rows[n][0]));
       document.querySelectorAll("#intro-body dd").forEach((dd, n) => (dd.textContent = rows[n][1]));
-      if (!localStorage.getItem("introSeen")) { intro.showModal(); localStorage.setItem("introSeen", "1"); }
+      if (!navigator.webdriver && !localStorage.getItem("introSeen")) { intro.showModal(); localStorage.setItem("introSeen", "1"); }
     }).catch(() => {});
     document.getElementById("about").onclick = () => intro.showModal();
 
@@ -118,8 +348,7 @@
     const fmt = (n) => n.toLocaleString("en-US");
     let DATA;
 
-    function compute() {
-      const [payer, channel, setting] = [$("payer").value, $("channel").value, $("setting").value];
+    function compute(payer = "", channel = "", setting = "") {
       const rows = DATA.patients.filter((r) => (!payer || r[0] === payer) && (!channel || r[1] === channel) && (!setting || r[2] === setting));
       const stages = DATA.stages.map((name, i) => {
         const n = i + 1;
@@ -129,11 +358,91 @@
                  daysToNext: median(reached.filter((r) => r[4].length >= n).map((r) => r[4][i])),
                  daysStalled: median(lost.map((r) => r[5])) };
       });
-      return { rows, stages };
+      const wi = stages.reduce((b, s, i) => (s.lost > stages[b].lost ? i : b), 0);
+      return { stages, wi };
+    }
+    // What-if: conversion out of the worst stage rises by `lift` points; later stages convert as they do now.
+    function recover({ stages, wi }, lift) {
+      const w = stages[wi], next = stages[wi + 1], filled = stages[4].reached;
+      if (!w.lost || !next) return 0;
+      const downstream = next.reached ? filled / next.reached : 0;
+      return Math.round(Math.min(w.reached * lift / 100, w.reached - next.reached) * downstream);
     }
 
+    // ---- Customer view: the client's lead in a simple Blue Matter tool, one tap at a time. ----
+    // Exit reasons for patients lost after prior auth submitted, from the exit_reasons query (not in data.json).
+    const PA_DENIED = 342, NO_APPEAL = 162;
+    const STEPS = {
+      new: ["Starts come in below forecast", "See the stage that loses the most patients", "See why they were lost", "Size the fix", "Assign the fix to the hub"],
+      today: ["Starts come in below forecast", "Ask the analyst which step", "Get the answer back"],
+    };
+    const BUTTONS = { new: ["Show where patients are lost", "Show why they were lost", "Size the fix", "Assign the fix to the hub"], today: ["Ask which step loses patients", "Open the answer"] };
+    let mode = "new", t = 0;
+
+    function headline(all) {
+      const e = all.stages[0].reached, f = all.stages[4].reached;
+      return `<div class="acard"><h3>Oral oncology therapy, Jan to Aug enrolments</h3>
+        <div class="big"><div><b>${fmt(e)}</b><span>enrolled at hub</span></div><div><b>${fmt(f)}</b><span>first fills</span></div><div><b>${pct(f, e).toFixed(1)}%</b><span>fill rate</span></div></div></div>`;
+    }
+    function phone() {
+      const all = compute(), s = all.stages, w = s[all.wi], e = s[0].reached;
+      const btn = BUTTONS[mode][t];
+      let body = headline(all);
+      if (mode === "today") {
+        if (t === 0) body += `<div class="status st-wait"><strong>Starts are below forecast</strong><p>This report shows one total. It does not say where patients stop.</p></div>`;
+        if (t === 1) body += `<div class="status st-wait"><strong>Request sent to your Blue Matter analyst</strong><p>The hub and specialty pharmacy files are being joined again.</p></div>`;
+        if (t === 2) body += `<div class="status st-bad"><strong>The answer: ${pct(s[4].reached, e).toFixed(1)}% reached first fill</strong><p>Still one total. No stage, no days stalled, no size of the fix. The next question starts the rebuild again.</p></div>`;
+      } else {
+        if (t === 0) body += `<div class="status st-wait"><strong>Starts are below forecast</strong><p>Find the step between hub enrolment and first fill that loses the most patients.</p></div>`;
+        if (t >= 1) body += `<div class="acard"><h3>Lost at each stage</h3><ul class="mini">${s.slice(0, 4).map((x, i) => `<li class="${i === all.wi ? "hot" : ""}"><span>${x.name}</span><span>${fmt(x.lost)}</span><div class="mtrack"><div class="mfill" style="width:${pct(x.lost, w.lost)}%"></div></div></li>`).join("")}</ul></div>`;
+        if (t === 1) body += `<div class="status st-risk"><strong>${w.name}: ${pct(w.lost, e).toFixed(1)}% of enrolled lost</strong><p>${fmt(w.lost)} patients stalled a median ${w.daysStalled} days before the case closed.</p></div>`;
+        if (t === 2) body += `<div class="status st-risk"><strong>1 in 3 closed with no appeal filed</strong><p>${fmt(PA_DENIED)} prior auths denied, ${fmt(NO_APPEAL)} closed as "Appeal not filed": a step the hub controls.</p></div>`;
+        if (t === 3) body += `<div class="status st-ok"><strong>${fmt(recover(all, 10))} more first fills</strong><p>If prior auth approval rises 10 points, from ${pct(s[3].reached, s[2].reached).toFixed(1)}% to ${(pct(s[3].reached, s[2].reached) + 10).toFixed(1)}%.</p></div>`;
+        if (t === 4) body += `<div class="status st-ok"><strong>Fix assigned to the hub services lead</strong><p>Appeal every prior auth denial within 3 business days. Test it for 8 weeks; median days to first fill must not rise.</p></div>`;
+      }
+      return body + (btn ? `<button class="abtn pulse" id="act">${btn}</button>` : "");
+    }
     function render() {
-      const { rows, stages } = compute();
+      if (!DATA) return;
+      $("screen").innerHTML = phone();
+      $("clock").innerHTML = STEPS[mode].map((txt, i) => `<li class="${i < t ? "past" : i === t ? "now" : ""}"><b>${i + 1}</b><span>${txt}</span></li>`).join("");
+      const btn = BUTTONS[mode][t];
+      const tip = btn ? `You are the brand's patient-services lead. Tap "${btn}" in the phone.`
+        : mode === "new" ? "One screen took you from the gap to the step to fix and its size. Now try \"Today's fill report\" above to compare, or open the Blue Matter team view."
+        : "Today the question goes back to the analyst and returns as one number. Switch to \"With the stage view\" above to compare.";
+      $("howto").innerHTML = "<b>How to try it</b>";
+      $("howto").append(tip);
+      if ($("act")) $("act").onclick = () => { t++; track("step_done", { step: `${mode}_${t}` }); render(); };
+    }
+    $("restart").onclick = () => { t = 0; render(); };
+    document.querySelectorAll("input[name=mode]").forEach((r) => (r.onchange = () => { mode = r.value; t = 0; track("step_done", { step: `mode_${mode}` }); render(); }));
+
+    // ---- One switch between the customer view (default) and the Blue Matter team view. ----
+    function showView(which) {
+      const team = which === "team";
+      $("cust").hidden = team; $("team").hidden = !team;
+      $("viewtoggle").setAttribute("aria-checked", team);
+      document.querySelector(".side-c").classList.toggle("on", !team);
+      document.querySelector(".side-t").classList.toggle("on", team);
+      $("live-hint").textContent = team ? "Change a filter or the slider: every number recomputes from the sample patients." : "Tap the button in the phone to follow the client's question.";
+      track("feature_used", { feature: "switch_view", view: which });
+    }
+    $("viewtoggle").onclick = () => showView($("team").hidden ? "team" : "cust");
+    document.querySelectorAll(".viewswitch .side").forEach((e) => (e.onclick = () => showView(e.dataset.view)));
+    if (location.hash === "#team") showView("team");   // direct link to the team view
+
+    // ---- Dark theme by default, remembered per browser. ----
+    function setTheme(dark) {
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      $("themetoggle").setAttribute("aria-checked", dark);
+      localStorage.setItem("theme", dark ? "dark" : "light");
+    }
+    $("themetoggle").onclick = () => setTheme(document.documentElement.dataset.theme !== "dark");
+    setTheme(document.documentElement.dataset.theme === "dark");
+
+    // ---- Team view: the analyst's funnel with filters and the what-if. ----
+    function renderTeam() {
+      const res = compute($("payer").value, $("channel").value, $("setting").value), { stages, wi } = res;
       const enrolled = stages[0].reached, filled = stages[4].reached;
       $("k-enrolled").textContent = fmt(enrolled);
       if (!enrolled) {
@@ -141,15 +450,11 @@
         ["k-filled", "k-worst", "recovered"].forEach((id) => ($(id).textContent = "–"));
         return;
       }
-      const wi = stages.reduce((b, s, i) => (s.lost > stages[b].lost ? i : b), 0);
       const w = stages[wi];
       $("k-filled").textContent = `${pct(filled, enrolled).toFixed(1)}%`;
       $("k-filled-sub").textContent = `reached first fill (${fmt(filled)} patients)`;
       $("k-worst").textContent = w.lost ? `${pct(w.lost, enrolled).toFixed(1)}%` : "0%";
-      $("k-worst-sub").textContent = w.lost
-        ? `lost after ${w.name.toLowerCase()}, stalled a median ${w.daysStalled} days`
-        : "no patients lost";
-
+      $("k-worst-sub").textContent = w.lost ? `lost after ${w.name.toLowerCase()}, stalled a median ${w.daysStalled} days` : "no patients lost";
       $("funnel").innerHTML = stages.map((s, i) => `
         <div class="stage${s.lost && i === wi ? " worst" : ""}">
           <div class="name">${s.name}${i ? `<small>${pct(s.reached, stages[i - 1].reached).toFixed(1)}% of the stage before</small>` : ""}</div>
@@ -158,20 +463,38 @@
           <div class="num" data-label="Median days here">${s.daysToNext ?? "–"}</div>
           <div class="num lost" data-label="Lost here">${i < 4 ? fmt(s.lost) : "–"}</div>
         </div>`).join("");
-
-      // What-if: conversion out of the worst stage rises by `lift` points; later stages convert as they do now.
       const lift = +$("lift").value;
       $("lift-out").textContent = lift;
       $("w-stage").textContent = w.lost ? `"${w.name}"` : "the worst stage";
-      const next = stages[wi + 1];
-      const downstream = next && next.reached ? filled / next.reached : 0;
-      const headroom = w.reached - (next ? next.reached : w.reached);
-      $("recovered").textContent = w.lost ? fmt(Math.round(Math.min(w.reached * lift / 100, headroom) * downstream)) : "0";
+      $("recovered").textContent = fmt(recover(res, lift));
     }
+    ["payer", "channel", "setting", "lift"].forEach((id) => $(id).addEventListener("input", () => { renderTeam(); track("step_done", { step: `team_${id}` }); }));
 
-    fetch("data.json").then((r) => r.json()).then((d) => { DATA = d; render(); })
-      .catch(() => ($("funnel").innerHTML = '<div class="empty">Could not load data.json. Serve this folder over http, not file://.</div>'));
-    ["payer", "channel", "setting", "lift"].forEach((id) => $(id).addEventListener("input", render));
+    fetch("data.json").then((r) => r.json()).then((d) => {
+      DATA = d;
+      $("src-note").textContent = `Synthetic data, not a real brand's patients: ${fmt(d.patients.length)} sample patients for one fictional oncology therapy, enrolled Jan to Aug 2026. The five stages follow the hub-to-specialty-pharmacy path; pass rates and wait times are my assumptions.`;
+      render(); renderTeam();
+    }).catch(() => ($("screen").innerHTML = $("funnel").innerHTML = '<div class="empty">Could not load data.json. Serve this folder over http, not file://.</div>'));
+  </script>
+  <script src="guide.js"></script>
+  <script>
+    // ---- Guide: one step at a time, it rings the next thing to tap and moves on when the visitor does it. ----
+    const G = [
+      { el: "#act", text: "Tap \"Show where patients are lost\" in the phone", why: "You are the brand's patient-services lead, and starts are below forecast.", done: () => mode === "new" && t >= 1 },
+      { el: "#act", text: "Tap \"Show why they were lost\"", why: "Prior auth is the stage that loses the most patients.", done: () => t >= 2 },
+      { el: "#act", text: "Tap \"Size the fix\"", why: "One in three prior auth losses had no appeal filed.", done: () => t >= 3 },
+      { el: "#act", text: "Tap \"Assign the fix to the hub\"", why: "A 10-point better approval rate means more patients start therapy.", done: () => mode === "new" && t >= 4 },
+      { el: "label[for=m-today]", text: "Now tap \"Today's fill report\" to compare", why: "The same question with only a total fill rate.", done: () => mode === "today" },
+      { el: "#act", text: "Tap the button in the phone until the answer comes back", why: "Today the question goes back to the analyst.", done: () => mode === "today" && t >= 2, count: () => `${t} of 2 taps` },
+      { el: "#viewtoggle", text: "Flip this switch to the Blue Matter team view", why: "The analyst's funnel behind the client's screen.", done: () => !$("team").hidden },
+      { el: "#payer", text: "Pick a payer type", why: "Every number recomputes. Medicaid loses the most at prior auth.", done: () => $("payer").value !== "" },
+      { el: ".verify", text: "Every number links to its SQL and CSV here", why: "That's the whole prototype. Tap \"Guide me\" any time to go again.", finish: true },
+    ];
+    Guide.init({
+      reset: () => { showView("cust"); $("m-new").checked = true; mode = "new"; t = 0; render();
+        $("payer").value = ""; $("channel").value = ""; $("setting").value = ""; $("lift").value = 10; if (DATA) renderTeam(); },
+      steps: G,
+    });
   </script>
 </body>
 </html>

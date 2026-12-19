@@ -118,14 +118,21 @@ All in `sql/queries.sql`, run on Neon Postgres by `helpers.py`.
 
 ## Walkthrough
 
-Open the prototype. The top row shows 2,400 patients enrolled, 53.7% reaching first fill and **21.0% lost after
-prior auth submitted, stalled a median 21.5 days** (amber, because it needs attention). The table below shows each
-stage with a bar, its share of enrolled, median days there and patients lost there; the worst stage is shaded.
+Open the prototype (dark theme by default; "Guide me" in the header walks you through it). A Today/Fix flowchart at the
+top shows the problem and the fix. A switch below it flips between the customer view and the Blue Matter team view.
 
-1. Set **Payer type** to Medicaid: the worst-stage loss rises to 30.7% and the "Prior auth approved" row shows 59.5% of the stage before.
-2. Set **Referral channel** to Fax with payer back on All: the first row's loss grows, and the fill rate drops.
-3. Move the **Raise conversion** slider: at 10 points it shows 172 more patients reaching first fill for the full
-   cohort; it recomputes for whatever filters are set.
+**Customer view** (the brand's patient-services lead in a simple tool, opens first). Tap the pulsing button in the phone:
+
+1. **Show where patients are lost:** prior auth submitted loses 504 patients, 21.0% of enrolled, stalled a median 21.5 days.
+2. **Show why they were lost:** 342 prior auths denied and 162 closed as "Appeal not filed".
+3. **Size the fix:** a 10-point better approval rate (74.9% → 84.9%) gives 172 more first fills.
+4. **Assign the fix to the hub:** appeal every denial within 3 business days, with days to first fill as the guardrail.
+5. Tap **Today's fill report** to compare: the same question comes back as one number, 53.7%.
+
+**Blue Matter team view** (the analyst's funnel). The top row shows 2,400 patients enrolled, 53.7% reaching first fill
+and **21.0% lost after prior auth submitted** (amber). Set **Payer type** to Medicaid: the loss rises to 30.7% and the
+"Prior auth approved" row shows 59.5% of the stage before. Move the **Raise conversion** slider; it recomputes for
+whatever filters are set. "Check the numbers" links each figure to its SQL query and the CSV files.
 
 ## Tested with
 
